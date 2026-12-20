@@ -18,12 +18,14 @@ frontend/.env
 
 # Databases, Backups, Uploads & Logs
 *.db
+*.db.*
 *.db-journal
 *.db-shm
 *.db-wal
 *.sqlite
 *.sqlite3
 *.sql
+*.bak
 *.log
 backend/backups/
 backups/
