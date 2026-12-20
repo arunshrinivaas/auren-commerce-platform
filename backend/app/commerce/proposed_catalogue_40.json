@@ -1,0 +1,1076 @@
+{
+  "categories": {
+    "sneakers": "Minimalist leather and suede sneakers built on clean architectural cup soles.",
+    "loafers-and-derbies": "Tailored calfskin loafers and plain-toe derbies for unhurried formalwear.",
+    "boots-and-sandals": "Structured Chelsea and chukka boots alongside vegetable-tanned sandals.",
+    "jewellery": "Understated 925 sterling silver chains, rings, and cuffs.",
+    "bags-and-carry": "Structured leather totes, backpacks, weekender duffels, and travel organisers.",
+    "eyewear": "Hand-finished cellulose acetate and minimal metal optical & sun frames.",
+    "leather-objects": "Slim vegetable-tanned wallets, cardholders, passport sleeves, and key organisers.",
+    "everyday-accessories": "Caps, merino and cashmere-blend scarves, gloves, cufflinks, and reversible belts."
+  },
+  "items": [
+    {
+      "slug": "minimal-leather-sneaker",
+      "sku_prefix": "AUR-FW-SNK-001",
+      "name": "Minimal Leather Sneaker",
+      "subtitle": "Proposed Concept · Sneakers",
+      "description": "Low-profile court sneaker in full-grain calfskin with tonal cup sole and clean blind-stitched quarters. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: full-grain calfskin upper, tonal stitched rubber cup sole (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Warm White, Black | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1450000,
+      "department_slug": "footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "colors": [
+        [
+          "Warm White",
+          "#F2EFE9"
+        ],
+        [
+          "Black",
+          "#141414"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "suede-court-sneaker",
+      "sku_prefix": "AUR-FW-SNK-002",
+      "name": "Suede Court Sneaker",
+      "subtitle": "Proposed Concept · Sneakers",
+      "description": "Minimalist court silhouette in water-resistant Italian-style split suede with tonal Margom-style sole. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: brushed suede upper, leather lining, tonal rubber cup sole (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Stone, Charcoal | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1490000,
+      "department_slug": "footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "colors": [
+        [
+          "Stone",
+          "#C8C1B6"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "retro-runner-sneaker",
+      "sku_prefix": "AUR-FW-SNK-003",
+      "name": "Retro Runner Sneaker",
+      "subtitle": "Proposed Concept · Sneakers",
+      "description": "Architectural 1970s-inspired runner pairing matte suede overlays with breathable technical nylon mesh. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: suede and nylon upper, EVA midsole, lugged rubber outsole (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Muted Grey, Black | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1550000,
+      "department_slug": "footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "colors": [
+        [
+          "Muted Grey",
+          "#8C8B85"
+        ],
+        [
+          "Black",
+          "#141414"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "leather-low-top-sneaker",
+      "sku_prefix": "AUR-FW-SNK-004",
+      "name": "Leather Low-Top Sneaker",
+      "subtitle": "Proposed Concept · Sneakers",
+      "description": "Streamlined everyday low-top sneaker with minimal paneling, waxed cotton laces, and cushioned calfskin footbed. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: smooth nappa leather upper, calfskin lining (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Warm White | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1390000,
+      "department_slug": "footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Warm White",
+          "#F2EFE9"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "penny-loafer",
+      "sku_prefix": "AUR-FW-LOF-001",
+      "name": "Penny Loafer",
+      "subtitle": "Proposed Concept · Loafers & Dress Shoes",
+      "description": "Unlined-feel tailored penny loafer in box calfskin with hand-stitched apron and stacked leather heel. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: box calfskin upper, Blake-stitched leather sole (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Oxblood | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1850000,
+      "department_slug": "footwear",
+      "category_slug": "loafers-and-derbies",
+      "category_name": "Loafers & Dress Shoes",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Oxblood",
+          "#5E2429"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "suede-driving-loafer",
+      "sku_prefix": "AUR-FW-LOF-002",
+      "name": "Suede Driving Loafer",
+      "subtitle": "Proposed Concept · Loafers & Dress Shoes",
+      "description": "Supple unlined suede moccasin driving loafer with flexible pebble rubber sole for travel and warm weather. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: soft split suede upper, tubular moccasin construction (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Stone, Espresso | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1590000,
+      "department_slug": "footwear",
+      "category_slug": "loafers-and-derbies",
+      "category_name": "Loafers & Dress Shoes",
+      "colors": [
+        [
+          "Stone",
+          "#C8C1B6"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "minimal-derby-shoe",
+      "sku_prefix": "AUR-FW-DRB-001",
+      "name": "Minimal Derby Shoe",
+      "subtitle": "Proposed Concept · Loafers & Dress Shoes",
+      "description": "Plain-toe architectural derby in matte full-grain calfskin with storm-welted profile and sleek rounded last. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: full-grain calfskin, storm-welted rubber/leather sole (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Charcoal | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1950000,
+      "department_slug": "footwear",
+      "category_slug": "loafers-and-derbies",
+      "category_name": "Loafers & Dress Shoes",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "leather-chelsea-boot",
+      "sku_prefix": "AUR-FW-BOT-001",
+      "name": "Leather Chelsea Boot",
+      "subtitle": "Proposed Concept · Boots & Sandals",
+      "description": "Wholecut-inspired Chelsea boot in smooth calfskin with tonal elastic gussets and clean ankle silhouette. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: smooth calfskin upper, Goodyear/Blake-welted sole (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Espresso | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 2150000,
+      "department_slug": "footwear",
+      "category_slug": "boots-and-sandals",
+      "category_name": "Boots & Sandals",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "suede-chukka-boot",
+      "sku_prefix": "AUR-FW-BOT-002",
+      "name": "Suede Chukka Boot",
+      "subtitle": "Proposed Concept · Boots & Sandals",
+      "description": "Two-eyelet desert chukka boot in water-repellent suede on a natural crepe or tonal rubber sole. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: reverse-calf suede upper, cushioned leather insole (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Stone, Charcoal | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 1890000,
+      "department_slug": "footwear",
+      "category_slug": "boots-and-sandals",
+      "category_name": "Boots & Sandals",
+      "colors": [
+        [
+          "Stone",
+          "#C8C1B6"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "minimal-leather-sandal",
+      "sku_prefix": "AUR-FW-SND-001",
+      "name": "Minimal Leather Sandal",
+      "subtitle": "Proposed Concept · Boots & Sandals",
+      "description": "Architectural double-strap slide sandal in vegetable-tanned calfskin with contoured suede-lined footbed. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: vegetable-tanned calfskin straps, moulded cork/EVA footbed (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Espresso | UK 7, UK 8, UK 9, UK 10, UK 11. Proposed estimate only.",
+      "price_paise": 980000,
+      "department_slug": "footwear",
+      "category_slug": "boots-and-sandals",
+      "category_name": "Boots & Sandals",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ]
+    },
+    {
+      "slug": "fine-curb-chain",
+      "sku_prefix": "AUR-ACC-JWL-001",
+      "name": "Fine Curb Chain",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "Understated 3mm flat-cut curb chain necklace in recycled 925 sterling silver with custom box clasp. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 925 sterling silver, rhodium/anti-tarnish finish (pending assay & vendor sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | 50cm, 55cm. Proposed estimate only.",
+      "price_paise": 650000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "50cm",
+        "55cm"
+      ]
+    },
+    {
+      "slug": "box-chain-necklace",
+      "sku_prefix": "AUR-ACC-JWL-002",
+      "name": "Box Chain Necklace",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "Architectural 2.5mm square-link Venetian box chain necklace engineered to sit flat against knitwear or shirting. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 925 sterling silver, lobster clasp (pending assay & vendor sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | 50cm, 55cm. Proposed estimate only.",
+      "price_paise": 680000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "50cm",
+        "55cm"
+      ]
+    },
+    {
+      "slug": "figaro-chain",
+      "sku_prefix": "AUR-ACC-JWL-003",
+      "name": "Figaro Chain",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "Classic alternating-link Figaro chain in brushed sterling silver with minimal 3:1 rhythm. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 925 sterling silver, brushed finish (pending assay & vendor sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | 50cm, 55cm. Proposed estimate only.",
+      "price_paise": 720000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "50cm",
+        "55cm"
+      ]
+    },
+    {
+      "slug": "minimal-signet-ring",
+      "sku_prefix": "AUR-ACC-JWL-004",
+      "name": "Minimal Signet Ring",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "Clean oval-bezel signet ring in solid 925 sterling silver with softly brushed satin top face. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: solid 925 sterling silver, comfort-fit inner band (pending assay sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | R7, R8, R9, R10, R11. Proposed estimate only.",
+      "price_paise": 590000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11"
+      ]
+    },
+    {
+      "slug": "brushed-silver-band-ring",
+      "sku_prefix": "AUR-ACC-JWL-005",
+      "name": "Brushed Silver Band Ring",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "4mm flat-profile architectural band ring with fine circumferential brushed texture. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: solid 925 sterling silver, 4mm width (pending assay sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | R7, R8, R9, R10, R11. Proposed estimate only.",
+      "price_paise": 480000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11"
+      ]
+    },
+    {
+      "slug": "sculpted-ring",
+      "sku_prefix": "AUR-ACC-JWL-006",
+      "name": "Sculpted Ring",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "Organic-architectural tapered band ring cast in solid sterling silver with polished inner bevel. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: solid 925 sterling silver, lost-wax cast (pending assay sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | R7, R8, R9, R10, R11. Proposed estimate only.",
+      "price_paise": 620000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11"
+      ]
+    },
+    {
+      "slug": "minimal-cuff-bracelet",
+      "sku_prefix": "AUR-ACC-JWL-007",
+      "name": "Minimal Cuff Bracelet",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "Open architectural torque cuff bracelet in brushed 925 sterling silver with chamfered ends. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: solid 925 sterling silver, malleable open cuff (pending assay sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | S/M, M/L. Proposed estimate only.",
+      "price_paise": 740000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "S/M",
+        "M/L"
+      ]
+    },
+    {
+      "slug": "link-bracelet",
+      "sku_prefix": "AUR-ACC-JWL-008",
+      "name": "Link Bracelet",
+      "subtitle": "Proposed Concept · Jewellery",
+      "description": "Medium-weight rectangular link bracelet in 925 sterling silver with integrated concealed clasp. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 925 sterling silver, integrated box clasp (pending assay sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | 19cm, 21cm. Proposed estimate only.",
+      "price_paise": 790000,
+      "department_slug": "accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "19cm",
+        "21cm"
+      ]
+    },
+    {
+      "slug": "structured-leather-tote",
+      "sku_prefix": "AUR-ACC-BAG-001",
+      "name": "Structured Leather Tote",
+      "subtitle": "Proposed Concept · Bags & Carry",
+      "description": "Vertical architectural tote in full-grain pebble calfskin with padded 16-inch laptop sleeve and bridle handles. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: full-grain calfskin, cotton twill lining (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Charcoal | OS. Proposed estimate only.",
+      "price_paise": 1850000,
+      "department_slug": "accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "minimal-crossbody-bag",
+      "sku_prefix": "AUR-ACC-BAG-002",
+      "name": "Minimal Crossbody Bag",
+      "subtitle": "Proposed Concept · Bags & Carry",
+      "description": "Slim rectangular crossbody pouch in smooth calfskin with concealed zip closure and adjustable webbing strap. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: smooth calfskin, YKK Excella zip (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Stone | OS. Proposed estimate only.",
+      "price_paise": 1250000,
+      "department_slug": "accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Stone",
+          "#C8C1B6"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "everyday-leather-backpack",
+      "sku_prefix": "AUR-ACC-BAG-003",
+      "name": "Everyday Leather Backpack",
+      "subtitle": "Proposed Concept · Bags & Carry",
+      "description": "Clean-lined commuter backpack in matte grained leather with concealed side laptop access and tonal hardware. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: grained calfskin, padded mesh back panel (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Charcoal | OS. Proposed estimate only.",
+      "price_paise": 2250000,
+      "department_slug": "accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "weekender-duffel",
+      "sku_prefix": "AUR-ACC-BAG-004",
+      "name": "Weekender Duffel",
+      "subtitle": "Proposed Concept · Bags & Carry",
+      "description": "Cabin-sized overnight duffel in full-grain leather and heavy cotton canvas with detachable shoulder strap. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: full-grain leather trim, 18oz cotton canvas body (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Espresso | OS. Proposed estimate only.",
+      "price_paise": 2650000,
+      "department_slug": "accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "compact-sling-bag",
+      "sku_prefix": "AUR-ACC-BAG-005",
+      "name": "Compact Sling Bag",
+      "subtitle": "Proposed Concept · Bags & Carry",
+      "description": "Ergonomic technical-nylon and leather-trimmed sling bag sized for daily essentials and transit. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: water-repellent Cordura-style nylon + calfskin trim (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Muted Grey | OS. Proposed estimate only.",
+      "price_paise": 980000,
+      "department_slug": "accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Muted Grey",
+          "#8C8B85"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "travel-organiser-pouch",
+      "sku_prefix": "AUR-ACC-BAG-006",
+      "name": "Travel Organiser Pouch",
+      "subtitle": "Proposed Concept · Bags & Carry",
+      "description": "Zip-around dopp & tech organiser pouch in water-resistant coated canvas with structured leather base. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: coated cotton canvas, leather base & pull (pending supplier sign-off).",
+      "fit_notes": "Planned configurations: Black, Charcoal | OS. Proposed estimate only.",
+      "price_paise": 720000,
+      "department_slug": "accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "classic-acetate-sunglasses",
+      "sku_prefix": "AUR-ACC-EYE-001",
+      "name": "Classic Acetate Sunglasses",
+      "subtitle": "Proposed Concept · Eyewear",
+      "description": "Architectural square-frame sunglasses hand-finished in plant-based cellulose acetate with five-barrel hinges. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: Mazzucchelli-grade acetate, CR-39 UV400 lenses (pending optical lab sign-off).",
+      "fit_notes": "Planned configurations: Black, Charcoal | OS. Proposed estimate only.",
+      "price_paise": 890000,
+      "department_slug": "accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "tortoiseshell-sunglasses",
+      "sku_prefix": "AUR-ACC-EYE-002",
+      "name": "Tortoiseshell Sunglasses",
+      "subtitle": "Proposed Concept · Eyewear",
+      "description": "Keyhole-bridge rounded sunglasses in warm dark tortoiseshell acetate with tonal green-grey UV400 lenses. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: cellulose acetate frame, CR-39 UV400 polarised option (pending optical lab sign-off).",
+      "fit_notes": "Planned configurations: Tortoiseshell | OS. Proposed estimate only.",
+      "price_paise": 890000,
+      "department_slug": "accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "colors": [
+        [
+          "Tortoiseshell",
+          "#6B4226"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "minimal-metal-sunglasses",
+      "sku_prefix": "AUR-ACC-EYE-003",
+      "name": "Minimal Metal Sunglasses",
+      "subtitle": "Proposed Concept · Eyewear",
+      "description": "Lightweight titanium-feel wire-frame sunglasses with subtle geometric bridge and anti-reflective lenses. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: brushed stainless/titanium alloy, UV400 lenses (pending optical lab sign-off).",
+      "fit_notes": "Planned configurations: Brushed Steel, Black | OS. Proposed estimate only.",
+      "price_paise": 950000,
+      "department_slug": "accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "colors": [
+        [
+          "Brushed Steel",
+          "#9A9C9E"
+        ],
+        [
+          "Black",
+          "#141414"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "everyday-optical-frames",
+      "sku_prefix": "AUR-ACC-EYE-004",
+      "name": "Everyday Optical Frames",
+      "subtitle": "Proposed Concept · Eyewear",
+      "description": "Prescription-ready rectangular acetate optical frames with blue-light-ready demo lenses and sculpted nose pads. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: cellulose acetate, 5-barrel metal hinges (pending optical lab sign-off).",
+      "fit_notes": "Planned configurations: Black, Tortoiseshell | OS. Proposed estimate only.",
+      "price_paise": 850000,
+      "department_slug": "accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Tortoiseshell",
+          "#6B4226"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "slim-leather-wallet",
+      "sku_prefix": "AUR-ACC-LTH-001",
+      "name": "Slim Leather Wallet",
+      "subtitle": "Proposed Concept · Leather Objects",
+      "description": "Six-slot bifold wallet in vegetable-tanned full-grain calfskin with skived edges for minimal pocket bulk. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 1.0mm vegetable-tanned calfskin, hand-painted edges (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Black, Espresso | OS. Proposed estimate only.",
+      "price_paise": 480000,
+      "department_slug": "accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "leather-cardholder",
+      "sku_prefix": "AUR-ACC-LTH-002",
+      "name": "Leather Cardholder",
+      "subtitle": "Proposed Concept · Leather Objects",
+      "description": "Five-pocket everyday cardholder in fine-grain calfskin with central folded-note compartment. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: grained calfskin, tonal edge paint (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Black, Oxblood | OS. Proposed estimate only.",
+      "price_paise": 340000,
+      "department_slug": "accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Oxblood",
+          "#5E2429"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "passport-holder",
+      "sku_prefix": "AUR-ACC-LTH-003",
+      "name": "Passport Holder",
+      "subtitle": "Proposed Concept · Leather Objects",
+      "description": "Travel passport sleeve in supple calfskin with two boarding-pass and card slots. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: full-grain calfskin, microsuede lining (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Black, Charcoal | OS. Proposed estimate only.",
+      "price_paise": 460000,
+      "department_slug": "accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Charcoal",
+          "#363634"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "leather-key-organiser",
+      "sku_prefix": "AUR-ACC-LTH-004",
+      "name": "Leather Key Organiser",
+      "subtitle": "Proposed Concept · Leather Objects",
+      "description": "Silent wrap-around key organiser holding up to six keys in vegetable-tanned leather with brushed steel post. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: vegetable-tanned leather + stainless steel screw post (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Black, Espresso | OS. Proposed estimate only.",
+      "price_paise": 290000,
+      "department_slug": "accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "minimal-money-clip",
+      "sku_prefix": "AUR-ACC-LTH-005",
+      "name": "Minimal Money Clip",
+      "subtitle": "Proposed Concept · Leather Objects",
+      "description": "Brushed stainless steel tension money clip wrapped in a slim calfskin grip. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 316L brushed steel + calfskin sleeve (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Brushed Steel, Black | OS. Proposed estimate only.",
+      "price_paise": 320000,
+      "department_slug": "accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "colors": [
+        [
+          "Brushed Steel",
+          "#9A9C9E"
+        ],
+        [
+          "Black",
+          "#141414"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "premium-cotton-cap",
+      "sku_prefix": "AUR-ACC-EVD-001",
+      "name": "Premium Cotton Cap",
+      "subtitle": "Proposed Concept · Everyday Accessories",
+      "description": "Unstructured six-panel cap in high-density brushed cotton twill with tonal leather strap and brushed clasp. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 100% brushed cotton twill, leather back strap (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Stone, Black | OS. Proposed estimate only.",
+      "price_paise": 260000,
+      "department_slug": "accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "colors": [
+        [
+          "Stone",
+          "#C8C1B6"
+        ],
+        [
+          "Black",
+          "#141414"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "merino-wool-scarf",
+      "sku_prefix": "AUR-ACC-EVD-002",
+      "name": "Merino Wool Scarf",
+      "subtitle": "Proposed Concept · Everyday Accessories",
+      "description": "Fine-woven extra-fine merino wool scarf with clean eyelash fringe and generous drape. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 100% extra-fine merino wool (pending mill sign-off).",
+      "fit_notes": "Planned configurations: Charcoal, Stone | OS. Proposed estimate only.",
+      "price_paise": 460000,
+      "department_slug": "accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "colors": [
+        [
+          "Charcoal",
+          "#363634"
+        ],
+        [
+          "Stone",
+          "#C8C1B6"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "cashmere-blend-scarf",
+      "sku_prefix": "AUR-ACC-EVD-003",
+      "name": "Cashmere-Blend Scarf",
+      "subtitle": "Proposed Concept · Everyday Accessories",
+      "description": "Double-faced brushed cashmere-merino scarf offering lightweight warmth in restrained neutral tones. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: cashmere/merino wool blend (pending mill composition sign-off).",
+      "fit_notes": "Planned configurations: Muted Grey, Oxblood | OS. Proposed estimate only.",
+      "price_paise": 780000,
+      "department_slug": "accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "colors": [
+        [
+          "Muted Grey",
+          "#8C8B85"
+        ],
+        [
+          "Oxblood",
+          "#5E2429"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "leather-gloves",
+      "sku_prefix": "AUR-ACC-EVD-004",
+      "name": "Leather Gloves",
+      "subtitle": "Proposed Concept · Everyday Accessories",
+      "description": "Supple lambskin dress gloves lined in fine-gauge merino knit with clean tonal wrist vent. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: lambskin leather shell, merino knit lining (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Black, Espresso | S, M, L. Proposed estimate only.",
+      "price_paise": 680000,
+      "department_slug": "accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "slug": "minimal-tie-bar",
+      "sku_prefix": "AUR-ACC-EVD-005",
+      "name": "Minimal Tie Bar",
+      "subtitle": "Proposed Concept · Everyday Accessories",
+      "description": "50mm flat architectural tie bar in brushed 925 sterling silver or PVD gunmetal steel. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: brushed sterling silver / stainless steel (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Brushed Steel, Black | OS. Proposed estimate only.",
+      "price_paise": 350000,
+      "department_slug": "accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "colors": [
+        [
+          "Brushed Steel",
+          "#9A9C9E"
+        ],
+        [
+          "Black",
+          "#141414"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "sculpted-cufflinks",
+      "sku_prefix": "AUR-ACC-EVD-006",
+      "name": "Sculpted Cufflinks",
+      "subtitle": "Proposed Concept · Everyday Accessories",
+      "description": "Geometric bar cufflinks in brushed sterling silver with T-bar swivel mechanism. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: 925 sterling silver, brushed finish (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Sterling Silver | OS. Proposed estimate only.",
+      "price_paise": 520000,
+      "department_slug": "accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "colors": [
+        [
+          "Sterling Silver",
+          "#C8CACB"
+        ]
+      ],
+      "sizes": [
+        "OS"
+      ]
+    },
+    {
+      "slug": "reversible-leather-belt",
+      "sku_prefix": "AUR-ACC-EVD-007",
+      "name": "Reversible Leather Belt",
+      "subtitle": "Proposed Concept · Everyday Accessories",
+      "description": "30mm reversible calfskin dress belt switching between matte black and espresso with a twist-pivot steel buckle. (Proposed concept — not confirmed production inventory.)",
+      "fabric_and_care": "Proposed spec: two-tone calfskin, brushed steel pivot buckle (pending vendor sign-off).",
+      "fit_notes": "Planned configurations: Black, Espresso | 30, 32, 34, 36. Proposed estimate only.",
+      "price_paise": 540000,
+      "department_slug": "accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "colors": [
+        [
+          "Black",
+          "#141414"
+        ],
+        [
+          "Espresso",
+          "#3B2820"
+        ]
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ]
+    }
+  ]
+}

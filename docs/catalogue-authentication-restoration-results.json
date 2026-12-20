@@ -1,0 +1,56 @@
+{
+  "restoration_id": "auren-catalogue-authentication-restoration",
+  "date": "2026-12-19",
+  "catalogue_counts": {
+    "clothing": 35,
+    "accessories": 30,
+    "rituals": 20,
+    "footwear": 10,
+    "form": 5,
+    "total": 100,
+    "pages_at_24_per_page": 5,
+    "unique_products_retrieved": 100
+  },
+  "files_changed": [
+    "backend/app/core/security.py",
+    "frontend/app/api/commerce/[...path]/route.ts",
+    "frontend/app/shop/page.tsx"
+  ],
+  "database_changes": {
+    "migrations_added": 0,
+    "records_modified": 0,
+    "demo_accounts_re_enabled": false,
+    "ephemeral_e2e_customer_cleaned_up": true
+  },
+  "verification": {
+    "backend_pytest": {
+      "files": [
+        "tests/test_catalogue_100.py",
+        "tests/test_catalogue_60.py",
+        "tests/test_commerce_api.py",
+        "tests/test_merchandising_m17_1.py",
+        "tests/test_tryon_m18_2.py",
+        "tests/test_digital_wardrobe_m13_1.py",
+        "tests/test_mhr_live_pipeline_m18_5_2.py"
+      ],
+      "passed": 19,
+      "failed": 0
+    },
+    "frontend_typecheck": { "command": "npx tsc --noEmit", "exit_code": 0 },
+    "frontend_lint": { "command": "npm run lint", "errors": 0, "warnings": 13 },
+    "frontend_build": { "command": "npm run build", "exit_code": 0 },
+    "production_e2e_checks": {
+      "ui_100_pagination_unique_products": 100,
+      "ui_register_201_cookie_persisted": true,
+      "duplicate_register_status": 409,
+      "tryon_body_model_authenticated_status": 200,
+      "wardrobe_items_authenticated_status": 200,
+      "after_logout_me_status": 401,
+      "wrong_password_login_status": 401,
+      "after_login_me_status": 200,
+      "unauthenticated_protected_endpoints_status": 401,
+      "invalid_jwt_status": 401,
+      "non_argon2_hash_verify_password_returns_false": true
+    }
+  }
+}

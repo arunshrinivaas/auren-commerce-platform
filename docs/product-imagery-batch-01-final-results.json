@@ -1,0 +1,152 @@
+{
+  "closure_id": "auren-batch-01-final-closure",
+  "batch": "BATCH-01",
+  "status": "CLOSED_8_OF_8_PUBLISHED",
+  "closed_at_utc": "2026-12-19T13:05:55Z",
+  "backups": {
+    "sqlite_pre_batch01_pub": "backend/backups/auren_commerce_pre_batch01_pub_20261219_125358.db",
+    "sqlite_pre_scarf_pub": "backend/backups/auren_commerce_pre_scarf_pub_20261219_130555.db",
+    "held_scarf_original": "backend/backups/fine-merino-scarf_front_held_original_20261219_130555.jpg",
+    "held_scarf_original_sha256": "9c3790af62514cb3aff462feda12857aea01603735b940360418035ae8a6f980"
+  },
+  "final_database_counts": {
+    "products": 100,
+    "product_variants": 536,
+    "product_images_total": 81,
+    "product_images_non_concept": 50,
+    "product_images_concept": 31,
+    "batch_01_published_count": 8
+  },
+  "items": [
+    {
+      "slug": "architectural-leather-tote",
+      "sku": "AUR-AC-002-BLA-OS",
+      "product_id": "7d73cd58-067c-4050-a60a-24b26f269665",
+      "product_image_id": "ed32a045-3554-4ddc-9e7d-066bdd705ff4",
+      "image_path": "/images/concepts/architectural-leather-tote/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "file_bytes": 556927,
+      "sha256": "d220d00bde361156336f27afb6dca43676363be08a0a60af045c80ff42cb786e",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    },
+    {
+      "slug": "fine-merino-scarf",
+      "sku": "AUR-AC-003-CHA-OS",
+      "product_id": "fba32841-4613-4a08-a1ec-fdc1ff57507c",
+      "product_image_id": "464ab6a3-16eb-4cca-af73-1b47f8a8da98",
+      "image_path": "/images/concepts/fine-merino-scarf/front.jpg",
+      "color_name": "Charcoal",
+      "dimensions": "864x1152",
+      "file_bytes": 310137,
+      "sha256": "bbe0973554b79b8e7e8829ced1a2050738c002f02310e8b21225abffa070065e",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    },
+    {
+      "slug": "minimal-cardholder",
+      "sku": "AUR-AC-005-BLA-OS",
+      "product_id": "d6b3888d-d6e0-41ef-aacf-0c660f5ce7c0",
+      "product_image_id": "898b77dd-ceaa-4a63-9628-8b06489bb0e7",
+      "image_path": "/images/concepts/minimal-cardholder/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "file_bytes": 615333,
+      "sha256": "ad155ad4ba11b138b5c1a1d0b0d1a5d58b4a2198f5264594b11072d7bd026b94",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    },
+    {
+      "slug": "structured-wool-cap",
+      "sku": "AUR-AC-004-BLA-OS",
+      "product_id": "69ef2b96-92a7-463b-a001-260004100843",
+      "product_image_id": "86b6f729-6c40-4fe1-950b-f05733d3b460",
+      "image_path": "/images/concepts/structured-wool-cap/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "file_bytes": 482939,
+      "sha256": "26a09d392b929ee66afc410477b9e9dcd806409da79ae195de5e47d8d7cc8ece",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    },
+    {
+      "slug": "ecru-bull-denim-jean",
+      "sku": "AUR-DN-003-STO-28",
+      "product_id": "1fd68d32-2129-4efd-9040-ba266843357f",
+      "product_image_id": "7eece301-b1b3-4c88-95cc-613777d83ade",
+      "image_path": "/images/concepts/ecru-bull-denim-jean/front.jpg",
+      "color_name": "Stone",
+      "dimensions": "864x1152",
+      "file_bytes": 476335,
+      "sha256": "3d3ec358ea1352f5d6f3bb376ccecd5c6d8c83f37706113ce7afb103935d7e26",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    },
+    {
+      "slug": "pleated-wide-denim-trouser",
+      "sku": "AUR-DN-004-BLA-28",
+      "product_id": "bac10b81-b2eb-4988-8ff6-242a2da97b9e",
+      "product_image_id": "d0d99274-3540-428a-8498-014a67643da9",
+      "image_path": "/images/concepts/pleated-wide-denim-trouser/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "file_bytes": 465863,
+      "sha256": "4e08f49486a5c174b30e977bb701e1369b30cd31947c1d6363b946eda85ff5d2",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    },
+    {
+      "slug": "raw-rinse-cropped-jean",
+      "sku": "AUR-DN-005-BLA-28",
+      "product_id": "813d3503-f339-4633-bebe-c290e6a775cc",
+      "product_image_id": "98c6d303-ea07-4c19-8b82-bfa43d8a7b94",
+      "image_path": "/images/concepts/raw-rinse-cropped-jean/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "file_bytes": 474947,
+      "sha256": "bd1b7eacae66e8592524c86a4325e52c239b855e73ba0830488b5c28f0065741",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    },
+    {
+      "slug": "cashmere-blend-polo-knit",
+      "sku": "AUR-KN-005-BLA-L",
+      "product_id": "9fafa400-da31-4451-8105-8c447916642a",
+      "product_image_id": "c1d59a48-1472-4571-9d8c-ae134f08c0ab",
+      "image_path": "/images/concepts/cashmere-blend-polo-knit/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "file_bytes": 506247,
+      "sha256": "c380b0d822619d88103567caec5d7ab64c25799ee1ad46bf97464e7656e2a262",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200
+    }
+  ],
+  "verification": {
+    "sqlite_integrity_check": "ok",
+    "sqlite_foreign_key_issues": 0,
+    "duplicate_product_image_paths": 0,
+    "multiple_primary_images_per_product": 0,
+    "api_products_verified": 8,
+    "backend_pytest": {
+      "files": [
+        "tests/test_catalogue_100.py",
+        "tests/test_catalogue_60.py",
+        "tests/test_commerce_api.py",
+        "tests/test_merchandising_m17_1.py"
+      ],
+      "passed": 13,
+      "failed": 0
+    },
+    "frontend_typecheck": {
+      "command": "npx tsc --noEmit",
+      "exit_code": 0
+    }
+  },
+  "limitations": [
+    "BATCH-01 covers primary front images only; secondary angles and secondary colourways remain for subsequent batches.",
+    "ecru-bull-denim-jean uses mid-torso-to-shoe framing whereas pleated-wide-denim-trouser and raw-rinse-cropped-jean use full-body framing.",
+    "BATCH-02 has not been started."
+  ]
+}

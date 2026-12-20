@@ -1,0 +1,25 @@
+{
+  "volunteer_id": "VOLUNTEER_01",
+  "consent_signed": true,
+  "consent_timestamp_iso": "2026-12-18T12:00:00Z",
+  "face_identity_consent": false,
+  "clothing_note": "Fitted monochrome base layer, even indoor lighting",
+  "height_cm": 178.0,
+  "tape_measurements_cm": {
+    "shoulder_width_cm": null,
+    "chest_circumference_cm": null,
+    "waist_circumference_cm": null,
+    "hip_circumference_cm": null,
+    "neck_circumference_cm": null,
+    "arm_length_cm": null,
+    "inseam_cm": null,
+    "thigh_circumference_cm": null
+  },
+  "media": {
+    "front_image": null,
+    "left_image": null,
+    "right_image": null,
+    "rear_image": null,
+    "turnaround_video": null
+  }
+}

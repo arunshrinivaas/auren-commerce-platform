@@ -1,0 +1,358 @@
+{
+  "primary_multiview_fit": {
+    "glb_path": "/Users/arun/Documents/Projects/AUREN - ECommerce/experiments/digital-human-poc/output/mhr_identity_fitted.glb",
+    "glb_size_bytes": 664732,
+    "fit_time_s": 6.02,
+    "views_used": [
+      "front",
+      "side_left",
+      "rear",
+      "side_right"
+    ],
+    "scale_factor": 0.9653,
+    "identity_cosine_similarity": 0.121,
+    "loss_history": [
+      {
+        "step": 0,
+        "total_loss": 89.4015,
+        "sil_loss": 25.5376,
+        "lm_loss": 0.0132
+      },
+      {
+        "step": 22,
+        "total_loss": 55.0228,
+        "sil_loss": 15.422,
+        "lm_loss": 0.2364
+      },
+      {
+        "step": 74,
+        "total_loss": 13.4114,
+        "sil_loss": 3.6131,
+        "lm_loss": 0.1985
+      }
+    ],
+    "comparison": {
+      "height_cm": {
+        "gt_cm": 172.67,
+        "pred_cm": 172.58,
+        "signed_error_cm": -0.09,
+        "abs_error_cm": 0.09,
+        "rel_error_pct": 0.05
+      },
+      "shoulder_width_cm": {
+        "gt_cm": 52.09,
+        "pred_cm": 41.43,
+        "signed_error_cm": -10.66,
+        "abs_error_cm": 10.66,
+        "rel_error_pct": 20.46
+      },
+      "chest_circumference_cm": {
+        "gt_cm": 106.66,
+        "pred_cm": 117.5,
+        "signed_error_cm": 10.84,
+        "abs_error_cm": 10.84,
+        "rel_error_pct": 10.16
+      },
+      "waist_circumference_cm": {
+        "gt_cm": 110.51,
+        "pred_cm": 106.6,
+        "signed_error_cm": -3.91,
+        "abs_error_cm": 3.91,
+        "rel_error_pct": 3.54
+      },
+      "hip_circumference_cm": {
+        "gt_cm": 103.49,
+        "pred_cm": 97.27,
+        "signed_error_cm": -6.22,
+        "abs_error_cm": 6.22,
+        "rel_error_pct": 6.01
+      },
+      "inseam_cm": {
+        "gt_cm": 83.17,
+        "pred_cm": 80.28,
+        "signed_error_cm": -2.89,
+        "abs_error_cm": 2.89,
+        "rel_error_pct": 3.47
+      },
+      "arm_length_cm": {
+        "gt_cm": 52.68,
+        "pred_cm": 50.85,
+        "signed_error_cm": -1.83,
+        "abs_error_cm": 1.83,
+        "rel_error_pct": 3.47
+      }
+    }
+  },
+  "robustness_tests": {
+    "dim_lighting_45pct": {
+      "valid_views": 4,
+      "comparison": {
+        "height_cm": {
+          "gt_cm": 172.67,
+          "pred_cm": 172.41,
+          "signed_error_cm": -0.26,
+          "abs_error_cm": 0.26,
+          "rel_error_pct": 0.15
+        },
+        "shoulder_width_cm": {
+          "gt_cm": 52.09,
+          "pred_cm": 43.01,
+          "signed_error_cm": -9.08,
+          "abs_error_cm": 9.08,
+          "rel_error_pct": 17.43
+        },
+        "chest_circumference_cm": {
+          "gt_cm": 106.66,
+          "pred_cm": 126.22,
+          "signed_error_cm": 19.56,
+          "abs_error_cm": 19.56,
+          "rel_error_pct": 18.34
+        },
+        "waist_circumference_cm": {
+          "gt_cm": 110.51,
+          "pred_cm": 123.94,
+          "signed_error_cm": 13.43,
+          "abs_error_cm": 13.43,
+          "rel_error_pct": 12.15
+        },
+        "hip_circumference_cm": {
+          "gt_cm": 103.49,
+          "pred_cm": 112.71,
+          "signed_error_cm": 9.22,
+          "abs_error_cm": 9.22,
+          "rel_error_pct": 8.91
+        },
+        "inseam_cm": {
+          "gt_cm": 83.17,
+          "pred_cm": 81.11,
+          "signed_error_cm": -2.06,
+          "abs_error_cm": 2.06,
+          "rel_error_pct": 2.48
+        },
+        "arm_length_cm": {
+          "gt_cm": 52.68,
+          "pred_cm": 51.38,
+          "signed_error_cm": -1.3,
+          "abs_error_cm": 1.3,
+          "rel_error_pct": 2.47
+        }
+      }
+    },
+    "angle_deviation_8deg": {
+      "valid_views": 4,
+      "comparison": {
+        "height_cm": {
+          "gt_cm": 172.67,
+          "pred_cm": 172.45,
+          "signed_error_cm": -0.22,
+          "abs_error_cm": 0.22,
+          "rel_error_pct": 0.13
+        },
+        "shoulder_width_cm": {
+          "gt_cm": 52.09,
+          "pred_cm": 44.48,
+          "signed_error_cm": -7.61,
+          "abs_error_cm": 7.61,
+          "rel_error_pct": 14.61
+        },
+        "chest_circumference_cm": {
+          "gt_cm": 106.66,
+          "pred_cm": 115.26,
+          "signed_error_cm": 8.6,
+          "abs_error_cm": 8.6,
+          "rel_error_pct": 8.06
+        },
+        "waist_circumference_cm": {
+          "gt_cm": 110.51,
+          "pred_cm": 109.87,
+          "signed_error_cm": -0.64,
+          "abs_error_cm": 0.64,
+          "rel_error_pct": 0.58
+        },
+        "hip_circumference_cm": {
+          "gt_cm": 103.49,
+          "pred_cm": 102.82,
+          "signed_error_cm": -0.67,
+          "abs_error_cm": 0.67,
+          "rel_error_pct": 0.65
+        },
+        "inseam_cm": {
+          "gt_cm": 83.17,
+          "pred_cm": 81.24,
+          "signed_error_cm": -1.93,
+          "abs_error_cm": 1.93,
+          "rel_error_pct": 2.32
+        },
+        "arm_length_cm": {
+          "gt_cm": 52.68,
+          "pred_cm": 51.46,
+          "signed_error_cm": -1.22,
+          "abs_error_cm": 1.22,
+          "rel_error_pct": 2.32
+        }
+      }
+    },
+    "partial_lower_occlusion": {
+      "valid_views": 4,
+      "comparison": {
+        "height_cm": {
+          "gt_cm": 172.67,
+          "pred_cm": 172.4,
+          "signed_error_cm": -0.27,
+          "abs_error_cm": 0.27,
+          "rel_error_pct": 0.16
+        },
+        "shoulder_width_cm": {
+          "gt_cm": 52.09,
+          "pred_cm": 43.99,
+          "signed_error_cm": -8.1,
+          "abs_error_cm": 8.1,
+          "rel_error_pct": 15.55
+        },
+        "chest_circumference_cm": {
+          "gt_cm": 106.66,
+          "pred_cm": 130.61,
+          "signed_error_cm": 23.95,
+          "abs_error_cm": 23.95,
+          "rel_error_pct": 22.45
+        },
+        "waist_circumference_cm": {
+          "gt_cm": 110.51,
+          "pred_cm": 124.09,
+          "signed_error_cm": 13.58,
+          "abs_error_cm": 13.58,
+          "rel_error_pct": 12.29
+        },
+        "hip_circumference_cm": {
+          "gt_cm": 103.49,
+          "pred_cm": 112.61,
+          "signed_error_cm": 9.12,
+          "abs_error_cm": 9.12,
+          "rel_error_pct": 8.81
+        },
+        "inseam_cm": {
+          "gt_cm": 83.17,
+          "pred_cm": 81.06,
+          "signed_error_cm": -2.11,
+          "abs_error_cm": 2.11,
+          "rel_error_pct": 2.54
+        },
+        "arm_length_cm": {
+          "gt_cm": 52.68,
+          "pred_cm": 51.34,
+          "signed_error_cm": -1.34,
+          "abs_error_cm": 1.34,
+          "rel_error_pct": 2.54
+        }
+      }
+    },
+    "clothed_silhouette_dilation_15px": {
+      "valid_views": 4,
+      "comparison": {
+        "height_cm": {
+          "gt_cm": 172.67,
+          "pred_cm": 172.35,
+          "signed_error_cm": -0.32,
+          "abs_error_cm": 0.32,
+          "rel_error_pct": 0.19
+        },
+        "shoulder_width_cm": {
+          "gt_cm": 52.09,
+          "pred_cm": 42.8,
+          "signed_error_cm": -9.29,
+          "abs_error_cm": 9.29,
+          "rel_error_pct": 17.83
+        },
+        "chest_circumference_cm": {
+          "gt_cm": 106.66,
+          "pred_cm": 128.98,
+          "signed_error_cm": 22.32,
+          "abs_error_cm": 22.32,
+          "rel_error_pct": 20.93
+        },
+        "waist_circumference_cm": {
+          "gt_cm": 110.51,
+          "pred_cm": 128.36,
+          "signed_error_cm": 17.85,
+          "abs_error_cm": 17.85,
+          "rel_error_pct": 16.15
+        },
+        "hip_circumference_cm": {
+          "gt_cm": 103.49,
+          "pred_cm": 116.31,
+          "signed_error_cm": 12.82,
+          "abs_error_cm": 12.82,
+          "rel_error_pct": 12.39
+        },
+        "inseam_cm": {
+          "gt_cm": 83.17,
+          "pred_cm": 81.08,
+          "signed_error_cm": -2.09,
+          "abs_error_cm": 2.09,
+          "rel_error_pct": 2.51
+        },
+        "arm_length_cm": {
+          "gt_cm": 52.68,
+          "pred_cm": 51.35,
+          "signed_error_cm": -1.33,
+          "abs_error_cm": 1.33,
+          "rel_error_pct": 2.52
+        }
+      }
+    },
+    "front_only_incomplete_views": {
+      "valid_views": 1,
+      "comparison": {
+        "height_cm": {
+          "gt_cm": 172.67,
+          "pred_cm": 171.78,
+          "signed_error_cm": -0.89,
+          "abs_error_cm": 0.89,
+          "rel_error_pct": 0.52
+        },
+        "shoulder_width_cm": {
+          "gt_cm": 52.09,
+          "pred_cm": 43.5,
+          "signed_error_cm": -8.59,
+          "abs_error_cm": 8.59,
+          "rel_error_pct": 16.49
+        },
+        "chest_circumference_cm": {
+          "gt_cm": 106.66,
+          "pred_cm": 122.69,
+          "signed_error_cm": 16.03,
+          "abs_error_cm": 16.03,
+          "rel_error_pct": 15.03
+        },
+        "waist_circumference_cm": {
+          "gt_cm": 110.51,
+          "pred_cm": 127.15,
+          "signed_error_cm": 16.64,
+          "abs_error_cm": 16.64,
+          "rel_error_pct": 15.06
+        },
+        "hip_circumference_cm": {
+          "gt_cm": 103.49,
+          "pred_cm": 121.66,
+          "signed_error_cm": 18.17,
+          "abs_error_cm": 18.17,
+          "rel_error_pct": 17.56
+        },
+        "inseam_cm": {
+          "gt_cm": 83.17,
+          "pred_cm": 80.65,
+          "signed_error_cm": -2.52,
+          "abs_error_cm": 2.52,
+          "rel_error_pct": 3.03
+        },
+        "arm_length_cm": {
+          "gt_cm": 52.68,
+          "pred_cm": 51.08,
+          "signed_error_cm": -1.6,
+          "abs_error_cm": 1.6,
+          "rel_error_pct": 3.04
+        }
+      }
+    }
+  }
+}

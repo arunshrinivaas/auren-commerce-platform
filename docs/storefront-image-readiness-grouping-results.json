@@ -1,0 +1,82 @@
+{
+  "status": "COMPLETED_AND_VERIFIED",
+  "date": "2026-12-20",
+  "database_baseline": {
+    "products": 100,
+    "active_products": 100,
+    "variants": 536,
+    "product_images": 97,
+    "image_ready_count": 57,
+    "coming_soon_count": 43,
+    "invalid_primary_paths": 0,
+    "purchasable_count": 10
+  },
+  "classification_methodology": {
+    "backend_field": "image_readiness: READY | COMING_SOON",
+    "rules": [
+      "Product must have a published primary ProductImage record (is_primary=True) with a non-empty image_path.",
+      "image_path must be a safe public path under frontend/public with no directory traversal and an existing file on disk.",
+      "SQL ordering ranks READY (0) before COMING_SOON (1) across all pages, sorts, collections, and department/category filters using a deterministic tie-breaker (Product.id.asc()).",
+      "Commercial availability fields (availability_state, is_purchasable, is_coming_soon, approval_status) remain completely unchanged."
+    ]
+  },
+  "files_changed": [
+    "backend/app/commerce/schemas/catalog.py",
+    "backend/app/commerce/services/catalog_service.py",
+    "frontend/types/commerce.ts",
+    "frontend/components/product/ProductCard.tsx",
+    "frontend/components/product/GroupedProductCatalog.tsx",
+    "frontend/app/shop/page.tsx",
+    "frontend/app/category/[slug]/page.tsx",
+    "frontend/app/new-arrivals/page.tsx",
+    "frontend/app/collections/[slug]/page.tsx"
+  ],
+  "department_breakdown": {
+    "clothing": { "total": 35, "ready": 35, "coming_soon": 0 },
+    "footwear": { "total": 10, "ready": 10, "coming_soon": 0 },
+    "accessories": { "total": 30, "ready": 1, "coming_soon": 29 },
+    "form": { "total": 5, "ready": 5, "coming_soon": 0 },
+    "rituals": { "total": 20, "ready": 6, "coming_soon": 14 }
+  },
+  "verification": {
+    "backend_api_pagination_all_sorts": {
+      "sorts_tested": ["newest", "price_asc", "price_desc"],
+      "total_items": 100,
+      "unique_ids": 100,
+      "ready_count": 57,
+      "coming_soon_count": 43,
+      "purchasable_count": 10,
+      "intermixed": false
+    },
+    "backend_pytest": {
+      "command": ".venv/bin/python -m pytest tests/test_catalogue_100.py tests/test_catalogue_60.py tests/test_commerce_api.py tests/test_merchandising_m17_1.py -q",
+      "passed": 13,
+      "failed": 0
+    },
+    "frontend_tsc": "passed",
+    "frontend_lint": "passed (0 errors, 13 pre-existing warnings)",
+    "frontend_build": "passed",
+    "playwright_storefront_visibility": {
+      "command": "PLAYWRIGHT_BASE_URL=http://127.0.0.1:3001 npx playwright test e2e/storefront-visibility-and-layout.spec.ts --reporter=line",
+      "passed": 4,
+      "failed": 0,
+      "note": "Default port 3000 in the environment runs an older process; verified against fresh next start on 127.0.0.1:3001."
+    },
+    "playwright_desktop_and_mobile_grouping": {
+      "viewports": ["1440x900", "390x844"],
+      "routes_verified": [
+        "/shop?page=1 (24 READY)",
+        "/shop?page=2 (24 READY)",
+        "/shop?page=3 (9 READY -> 15 COMING_SOON)",
+        "/shop?page=4 (24 COMING_SOON)",
+        "/shop?page=5 (4 COMING_SOON)",
+        "/shop?department=accessories (1 READY -> 23 COMING_SOON)",
+        "/shop?department=rituals (6 READY -> 14 COMING_SOON)",
+        "/shop?department=clothing (24 READY)"
+      ],
+      "overflow": false,
+      "intermixed": false,
+      "broken_ready_images": 0
+    }
+  }
+}

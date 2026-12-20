@@ -1,0 +1,186 @@
+{
+  "batch": "BATCH-04",
+  "status": "PUBLISHED_AND_VERIFIED",
+  "publication_date": "2026-12-20",
+  "backup_path": "/Users/arun/Documents/Projects/AUREN - ECommerce/backend/backups/auren_commerce_pre_batch04_pub_20261220_095253.db",
+  "contact_sheet": "docs/product-imagery-batch-04-contact-sheet.jpg",
+  "publication_plan": "docs/product-imagery-batch-04-publication-plan.md",
+  "database_counts": {
+    "before": {
+      "products": 100,
+      "product_variants": 536,
+      "product_images": 97
+    },
+    "after": {
+      "products": 100,
+      "product_variants": 536,
+      "product_images": 105
+    }
+  },
+  "integrity_checks": {
+    "sqlite_integrity_check": "ok",
+    "product_images_foreign_key_errors": 0,
+    "duplicate_image_paths": 0,
+    "multi_primary_products": 0,
+    "previous_24_primary_images_intact": 24,
+    "cumulative_newly_published_batches_01_to_04": 32
+  },
+  "published_products": [
+    {
+      "slug": "everyday-leather-backpack",
+      "sku": "AUR-ACC-BAG-003-BLA-OS",
+      "product_id": "b7c65c92-f290-40eb-b451-f05d8f802aac",
+      "product_image_id": "4e23c312-b36f-43c0-9e59-b22dd3e55450",
+      "color_name": "Black",
+      "image_path": "/images/concepts/everyday-leather-backpack/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 216303,
+      "sha256": "720a494a59f5347aeec4a7267dc5f3e4f24ab3886b601b0fda1f4331a2e2c2d0",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    },
+    {
+      "slug": "minimal-crossbody-bag",
+      "sku": "AUR-ACC-BAG-002-BLA-OS",
+      "product_id": "83b176ce-4ab8-4da2-b98a-dc01532c4b58",
+      "product_image_id": "33bd1c8d-a39e-4bd4-9f44-c5d5bf815648",
+      "color_name": "Black",
+      "image_path": "/images/concepts/minimal-crossbody-bag/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 225219,
+      "sha256": "316b92e169e3692a55a9451ac12852f8f79042cf312c7c070b4555c1136cd345",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    },
+    {
+      "slug": "structured-leather-tote",
+      "sku": "AUR-ACC-BAG-001-BLA-OS",
+      "product_id": "8b1aa29b-eae7-416a-9404-741dfbcb3123",
+      "product_image_id": "a66bb41a-b8a7-474e-b17c-69411930008c",
+      "color_name": "Black",
+      "image_path": "/images/concepts/structured-leather-tote/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 207422,
+      "sha256": "74f7af2bf3b4772d22c60ad8726754d1949edb7c2f749e7f8094e6097fdad9d5",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    },
+    {
+      "slug": "travel-organiser-pouch",
+      "sku": "AUR-ACC-BAG-006-BLA-OS",
+      "product_id": "0e53f51b-5a79-48d8-b90f-3c36b0c41d43",
+      "product_image_id": "1ca5ad77-72af-4894-8b90-28eb31d9905a",
+      "color_name": "Black",
+      "image_path": "/images/concepts/travel-organiser-pouch/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 192069,
+      "sha256": "cba0c75f8e40f5820f7beaf6fd4e12447047140cd9d0e39c68634dd6297bf648",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    },
+    {
+      "slug": "weekender-duffel",
+      "sku": "AUR-ACC-BAG-004-BLA-OS",
+      "product_id": "40b31aa1-11af-48ad-976b-1ce65ef62285",
+      "product_image_id": "3cbfdfbd-1204-4583-9748-5ae18e52b4b1",
+      "color_name": "Black",
+      "image_path": "/images/concepts/weekender-duffel/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 189335,
+      "sha256": "fe5c0866995d1ab0d01dd8eeb66ebedc49c64b0b0e39c3fcdcf41eb79a289747",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    },
+    {
+      "slug": "cashmere-blend-scarf",
+      "sku": "AUR-ACC-EVD-003-MUT-OS",
+      "product_id": "a78acbe6-94a2-415f-a4c0-9f2d69614cd2",
+      "product_image_id": "b9d699ab-41ab-4e67-bbc5-5d1e240ab821",
+      "color_name": "Muted Grey",
+      "image_path": "/images/concepts/cashmere-blend-scarf/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 264571,
+      "sha256": "4942d44236bf9209bdcb7a51343e7f1426941c15cc142976039a3cc00c3dd959",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    },
+    {
+      "slug": "leather-gloves",
+      "sku": "AUR-ACC-EVD-004-BLA-L",
+      "product_id": "24f9af22-b593-45d8-b54b-97970c22b1d2",
+      "product_image_id": "0552787d-50ef-47e2-9431-3d3f9c31b2c9",
+      "color_name": "Black",
+      "image_path": "/images/concepts/leather-gloves/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 230834,
+      "sha256": "d99e7abb3eeb4b0aabae633bb2e0ea0b371238d971107aa5d53f4a3616168ca7",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    },
+    {
+      "slug": "merino-wool-scarf",
+      "sku": "AUR-ACC-EVD-002-CHA-OS",
+      "product_id": "69865d6f-adea-4f56-8740-fde2f4db1527",
+      "product_image_id": "14642e25-e604-46d8-a453-11751cc8af4e",
+      "color_name": "Charcoal",
+      "image_path": "/images/concepts/merino-wool-scarf/front.jpg",
+      "dimensions": "864x1152",
+      "format": "JPEG",
+      "bytes": 278413,
+      "sha256": "ab3e22bb7f96e40abb5f5ef37c2c886898fa08564fd36452b6a542b06b44ec8b",
+      "qa_decision": "APPROVED_FOR_CATALOGUE",
+      "api_status": 200,
+      "image_readiness": "READY",
+      "pdp_status": 200,
+      "pdp_natural_dimensions": "864x1152"
+    }
+  ],
+  "verification": {
+    "backend_pytest": {
+      "command": ".venv/bin/python -m pytest tests/test_catalogue_100.py tests/test_catalogue_60.py tests/test_commerce_api.py tests/test_merchandising_m17_1.py -q",
+      "passed": 13,
+      "failed": 0
+    },
+    "frontend_tsc": "passed",
+    "frontend_lint": "passed (0 errors, 13 pre-existing warnings)",
+    "frontend_build": "passed",
+    "playwright_storefront_visibility": {
+      "spec": "e2e/storefront-visibility-and-layout.spec.ts",
+      "passed": 4,
+      "failed": 0
+    },
+    "accessories_grouping": {
+      "total": 30,
+      "ready": 9,
+      "coming_soon": 21
+    }
+  }
+}

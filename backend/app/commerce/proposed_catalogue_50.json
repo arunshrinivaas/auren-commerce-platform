@@ -1,0 +1,1279 @@
+[
+  {
+    "slug": "crisp-broadcloth-dress-shirt",
+    "sku_prefix": "AUR-SH-003",
+    "name": "Crisp Broadcloth Dress Shirt",
+    "subtitle": "Proposed Concept · Shirts",
+    "description": "Concealed-placket formal shirt with French seams and clean collar stand. (Refined everyday formal shirt for tailored office & evening wear. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Long-staple cotton broadcloth [GSM & weave PENDING APPROVAL]. Packaging direction: Folded with recycled board + cotton dust bag.",
+    "fit_notes": "Planned configurations: Warm White, Stone | S, M, L, XL. Fabric spec, shrinkage test, price sign-off.",
+    "price_paise": 540000,
+    "department_slug": "clothing",
+    "category_slug": "shirts",
+    "colors": [
+      [
+        "Warm White",
+        "#F2EFE9"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "brushed-flannel-work-shirt",
+    "sku_prefix": "AUR-SH-004",
+    "name": "Brushed Flannel Work Shirt",
+    "subtitle": "Proposed Concept · Shirts",
+    "description": "Double-brushed cotton twill shirt with twin mitred chest pockets and corozo buttons. (Textured cold-weather overshirt for weekend & casual layering. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Double-brushed cotton twill [GSM & composition PENDING APPROVAL]. Packaging direction: Recycled kraft garment bag + tissue.",
+    "fit_notes": "Planned configurations: Charcoal, Oxblood | S, M, L, XL. Fabric spec, colourfastness test, price sign-off.",
+    "price_paise": 570000,
+    "department_slug": "clothing",
+    "category_slug": "shirts",
+    "colors": [
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Oxblood",
+        "#5E2429"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "relaxed-linen-camp-shirt",
+    "sku_prefix": "AUR-SH-005",
+    "name": "Relaxed Linen Camp Shirt",
+    "subtitle": "Proposed Concept · Shirts",
+    "description": "Open-collar camp shirt with straight hem, side vents, and relaxed drape. (Breathable warm-weather resort & city shirt. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): European flax linen [GSM & composition PENDING APPROVAL]. Packaging direction: Recycled kraft garment bag + tissue.",
+    "fit_notes": "Planned configurations: Stone, Black | S, M, L, XL. Linen origin cert, shrinkage test, price sign-off.",
+    "price_paise": 520000,
+    "department_slug": "clothing",
+    "category_slug": "shirts",
+    "colors": [
+      [
+        "Stone",
+        "#C8C1B6"
+      ],
+      [
+        "Black",
+        "#141414"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "long-sleeve-heavy-jersey-tee",
+    "sku_prefix": "AUR-TS-002",
+    "name": "Long-Sleeve Heavy Jersey Tee",
+    "subtitle": "Proposed Concept · T-shirts",
+    "description": "Structured long-sleeve tee with rib cuffs and dropped shoulder. (Transitional heavyweight long-sleeve layer. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Heavy combed cotton jersey [GSM PENDING APPROVAL]. Packaging direction: Compostable frosted poly + AUREN seal.",
+    "fit_notes": "Planned configurations: Warm White, Charcoal | S, M, L, XL, XXL. GSM sign-off, shrinkage test, price sign-off.",
+    "price_paise": 390000,
+    "department_slug": "clothing",
+    "category_slug": "t-shirts",
+    "colors": [
+      [
+        "Warm White",
+        "#F2EFE9"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ]
+  },
+  {
+    "slug": "mercerised-cotton-mock-neck",
+    "sku_prefix": "AUR-TS-003",
+    "name": "Mercerised Cotton Mock Neck",
+    "subtitle": "Proposed Concept · T-shirts",
+    "description": "Smooth interlock mock-neck tee engineered to sit cleanly under outerwear. (Elevated under-blazer knit tee for minimalist tailoring. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Mercerised cotton interlock [GSM PENDING APPROVAL]. Packaging direction: Compostable frosted poly + AUREN seal.",
+    "fit_notes": "Planned configurations: Black, Stone | S, M, L, XL. Mercerisation spec, price sign-off.",
+    "price_paise": 420000,
+    "department_slug": "clothing",
+    "category_slug": "t-shirts",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "pique-polo-shirt",
+    "sku_prefix": "AUR-TS-004",
+    "name": "Pique Polo Shirt",
+    "subtitle": "Proposed Concept · T-shirts",
+    "description": "Two-button architectural polo in dry-hand cotton piqué with tonal collar. (Clean smart-casual polo without loud branding. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Dry-hand cotton piqué [GSM PENDING APPROVAL]. Packaging direction: Recycled kraft bag + tissue.",
+    "fit_notes": "Planned configurations: Charcoal, Warm White | S, M, L, XL. Collar recovery test, price sign-off.",
+    "price_paise": 460000,
+    "department_slug": "clothing",
+    "category_slug": "t-shirts",
+    "colors": [
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Warm White",
+        "#F2EFE9"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "relaxed-pocket-tee",
+    "sku_prefix": "AUR-TS-005",
+    "name": "Relaxed Pocket Tee",
+    "subtitle": "Proposed Concept · T-shirts",
+    "description": "Relaxed-fit tee with single mitred chest pocket and bound neckline. (Everyday relaxed tee with subtle utility detail. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Combed cotton jersey [GSM PENDING APPROVAL]. Packaging direction: Compostable frosted poly + AUREN seal.",
+    "fit_notes": "Planned configurations: Muted Grey, Black | S, M, L, XL. GSM sign-off, price sign-off.",
+    "price_paise": 330000,
+    "department_slug": "clothing",
+    "category_slug": "t-shirts",
+    "colors": [
+      [
+        "Muted Grey",
+        "#8C8B85"
+      ],
+      [
+        "Black",
+        "#141414"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "wide-leg-linen-trouser",
+    "sku_prefix": "AUR-TR-003",
+    "name": "Wide-Leg Linen Trouser",
+    "subtitle": "Proposed Concept · Trousers",
+    "description": "Full-cut trouser with deep single pleats and side waist adjusters. (Relaxed warm-weather tailored trouser. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Heavyweight linen or linen-cotton [Composition PENDING APPROVAL]. Packaging direction: Recycled kraft garment bag.",
+    "fit_notes": "Planned configurations: Stone, Charcoal | 28, 30, 32, 34, 36. Fabric spec, seam strength test, price sign-off.",
+    "price_paise": 850000,
+    "department_slug": "clothing",
+    "category_slug": "trousers",
+    "colors": [
+      [
+        "Stone",
+        "#C8C1B6"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "slug": "tailored-cavalry-twill-trouser",
+    "sku_prefix": "AUR-TR-004",
+    "name": "Tailored Cavalry Twill Trouser",
+    "subtitle": "Proposed Concept · Trousers",
+    "description": "High-twist cavalry twill trouser with extended waistband tab. (Structured year-round dress trouser with sharp crease. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): High-twist wool/cotton cavalry twill [Composition PENDING APPROVAL]. Packaging direction: Breathable garment cover.",
+    "fit_notes": "Planned configurations: Black, Muted Grey | 28, 30, 32, 34, 36. Fabric spec, dry-clean test, price sign-off.",
+    "price_paise": 1020000,
+    "department_slug": "clothing",
+    "category_slug": "trousers",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Muted Grey",
+        "#8C8B85"
+      ]
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "slug": "relaxed-chino-trouser",
+    "sku_prefix": "AUR-TR-005",
+    "name": "Relaxed Chino Trouser",
+    "subtitle": "Proposed Concept · Trousers",
+    "description": "Garment-washed compact twill chino with welt pockets and straight leg. (Accessible everyday chino bridging work and weekend. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Compact cotton twill [GSM PENDING APPROVAL]. Packaging direction: Recycled kraft garment bag.",
+    "fit_notes": "Planned configurations: Stone, Black | 28, 30, 32, 34, 36. Shrinkage & colourfastness test, price sign-off.",
+    "price_paise": 630000,
+    "department_slug": "clothing",
+    "category_slug": "trousers",
+    "colors": [
+      [
+        "Stone",
+        "#C8C1B6"
+      ],
+      [
+        "Black",
+        "#141414"
+      ]
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "slug": "relaxed-tapered-selvedge-denim",
+    "sku_prefix": "AUR-DN-002",
+    "name": "Relaxed Tapered Selvedge Denim",
+    "subtitle": "Proposed Concept · Denim",
+    "description": "Roomy thigh tapering cleanly to ankle in unwashed-look selvedge. (Contemporary athletic-fit selvedge jean. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Selvedge cotton denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap.",
+    "fit_notes": "Planned configurations: Black, Charcoal | 28, 30, 32, 34, 36. Crocking/wash test, price sign-off.",
+    "price_paise": 1010000,
+    "department_slug": "clothing",
+    "category_slug": "denim",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "slug": "ecru-bull-denim-jean",
+    "sku_prefix": "AUR-DN-003",
+    "name": "Ecru Bull Denim Jean",
+    "subtitle": "Proposed Concept · Denim",
+    "description": "Straight-leg jean in architectural ecru bull denim with nickel hardware. (Undyed-look warm-neutral five-pocket jean. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Heavy cotton bull denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap.",
+    "fit_notes": "Planned configurations: Warm White, Stone | 28, 30, 32, 34, 36. Fabric spec, price sign-off.",
+    "price_paise": 840000,
+    "department_slug": "clothing",
+    "category_slug": "denim",
+    "colors": [
+      [
+        "Warm White",
+        "#F2EFE9"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "slug": "pleated-wide-denim-trouser",
+    "sku_prefix": "AUR-DN-004",
+    "name": "Pleated Wide Denim Trouser",
+    "subtitle": "Proposed Concept · Denim",
+    "description": "Wide-leg trouser-cut denim with front pleats and slash pockets. (Tailored-hybrid denim for editorial silhouettes. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Midweight cotton denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap.",
+    "fit_notes": "Planned configurations: Black, Muted Grey | 28, 30, 32, 34, 36. Fabric spec, price sign-off.",
+    "price_paise": 920000,
+    "department_slug": "clothing",
+    "category_slug": "denim",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Muted Grey",
+        "#8C8B85"
+      ]
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "slug": "raw-rinse-cropped-jean",
+    "sku_prefix": "AUR-DN-005",
+    "name": "Raw Rinse Cropped Jean",
+    "subtitle": "Proposed Concept · Denim",
+    "description": "Five-pocket cropped straight jean with minimalist tonal hardware. (Ankle-grazing straight jean for minimalist footwear pairing. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Raw-rinse cotton denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap.",
+    "fit_notes": "Planned configurations: Black, Charcoal | 28, 30, 32, 34, 36. Wash/shrinkage test, price sign-off.",
+    "price_paise": 840000,
+    "department_slug": "clothing",
+    "category_slug": "denim",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ]
+  },
+  {
+    "slug": "double-breasted-wool-overcoat",
+    "sku_prefix": "AUR-OW-003",
+    "name": "Double-Breasted Wool Overcoat",
+    "subtitle": "Proposed Concept · Outerwear",
+    "description": "Full-length architectural overcoat with peak lapel and horn buttons. (Hero winter coat anchored at accessible luxury pricing. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Heavyweight wool melton & cupro lining [Composition PENDING APPROVAL]. Packaging direction: Full-length cotton garment bag + cedar hanger.",
+    "fit_notes": "Planned configurations: Charcoal, Black | S, M, L, XL. Wool blend spec, lining spec, price sign-off.",
+    "price_paise": 2600000,
+    "department_slug": "clothing",
+    "category_slug": "outerwear",
+    "colors": [
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Black",
+        "#141414"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "technical-waxed-field-jacket",
+    "sku_prefix": "AUR-OW-004",
+    "name": "Technical Waxed Field Jacket",
+    "subtitle": "Proposed Concept · Outerwear",
+    "description": "Four-pocket field jacket with concealed storm placket and dry-wax finish. (All-weather utility jacket for urban commuting. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Dry-waxed cotton or technical nylon [Composition PENDING APPROVAL]. Packaging direction: Recycled garment bag.",
+    "fit_notes": "Planned configurations: Black, Stone | S, M, L, XL. Water-resistance test, price sign-off.",
+    "price_paise": 1600000,
+    "department_slug": "clothing",
+    "category_slug": "outerwear",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "unstructured-wool-blazer",
+    "sku_prefix": "AUR-OW-005",
+    "name": "Unstructured Wool Blazer",
+    "subtitle": "Proposed Concept · Outerwear",
+    "description": "Soft-shouldered two-button blazer with patch pockets and buggy-lined back. (Effortless soft-tailored jacket pairing with tees or shirting. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Hopsack wool or wool-linen [Composition PENDING APPROVAL]. Packaging direction: Cotton garment bag + hanger.",
+    "fit_notes": "Planned configurations: Charcoal, Oxblood | S, M, L, XL. Fabric spec, shoulder construction sign-off.",
+    "price_paise": 1800000,
+    "department_slug": "clothing",
+    "category_slug": "outerwear",
+    "colors": [
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Oxblood",
+        "#5E2429"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "fine-merino-cardigan",
+    "sku_prefix": "AUR-KN-002",
+    "name": "Fine Merino Cardigan",
+    "subtitle": "Proposed Concept · Knitwear",
+    "description": "12-gauge button-front cardigan with horn buttons and clean rib placket. (Smart layering cardigan replacing casual sweatshirts. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Extra-fine merino wool [Gauge & composition PENDING APPROVAL]. Packaging direction: Recycled kraft knitwear bag.",
+    "fit_notes": "Planned configurations: Charcoal, Stone | S, M, L, XL. Pilling test, woolmark/yarn cert, price sign-off.",
+    "price_paise": 1060000,
+    "department_slug": "clothing",
+    "category_slug": "knitwear",
+    "colors": [
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "ribbed-fisherman-rollneck",
+    "sku_prefix": "AUR-KN-003",
+    "name": "Ribbed Fisherman Rollneck",
+    "subtitle": "Proposed Concept · Knitwear",
+    "description": "Heavy-gauge structured rollneck sweater with raglan sleeves. (Tactile winter statement knit. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): 5-gauge merino or wool blend [Composition PENDING APPROVAL]. Packaging direction: Recycled cotton dust bag.",
+    "fit_notes": "Planned configurations: Warm White, Charcoal | S, M, L, XL. Yarn spec, shrinkage test, price sign-off.",
+    "price_paise": 1150000,
+    "department_slug": "clothing",
+    "category_slug": "knitwear",
+    "colors": [
+      [
+        "Warm White",
+        "#F2EFE9"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "merino-sleeveless-vest",
+    "sku_prefix": "AUR-KN-004",
+    "name": "Merino Sleeveless Vest",
+    "subtitle": "Proposed Concept · Knitwear",
+    "description": "Fine-knit layering vest with deep armhole and clean V-neck bind. (Architectural layering vest over crisp shirting. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Extra-fine merino wool [Composition PENDING APPROVAL]. Packaging direction: Recycled kraft knitwear bag.",
+    "fit_notes": "Planned configurations: Charcoal, Oxblood | S, M, L, XL. Yarn spec, price sign-off.",
+    "price_paise": 720000,
+    "department_slug": "clothing",
+    "category_slug": "knitwear",
+    "colors": [
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Oxblood",
+        "#5E2429"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "cashmere-blend-polo-knit",
+    "sku_prefix": "AUR-KN-005",
+    "name": "Cashmere-Blend Polo Knit",
+    "subtitle": "Proposed Concept · Knitwear",
+    "description": "Fine-gauge open-collar knit polo with ribbed hem and cuffs. (Elevated open-collar knitwear for evening & travel. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Cashmere/merino blend [Blend % PENDING APPROVAL]. Packaging direction: Recycled cotton dust bag.",
+    "fit_notes": "Planned configurations: Stone, Black | S, M, L, XL. Fibre composition verification, price sign-off.",
+    "price_paise": 1250000,
+    "department_slug": "clothing",
+    "category_slug": "knitwear",
+    "colors": [
+      [
+        "Stone",
+        "#C8C1B6"
+      ],
+      [
+        "Black",
+        "#141414"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "architectural-leather-tote",
+    "sku_prefix": "AUR-AC-002",
+    "name": "Architectural Leather Tote",
+    "subtitle": "Proposed Concept · Accessories",
+    "description": "Structured full-grain leather tote with internal zip pocket and bridle handles. (Daily work & travel carryall without loud logos. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Full-grain calfskin/bridle leather [Spec PENDING APPROVAL]. Packaging direction: Cotton dust bag + rigid shipper.",
+    "fit_notes": "Planned configurations: Black, Charcoal | OS. Leather grade & hardware durability test.",
+    "price_paise": 1780000,
+    "department_slug": "clothing",
+    "category_slug": "accessories",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "OS"
+    ]
+  },
+  {
+    "slug": "fine-merino-scarf",
+    "sku_prefix": "AUR-AC-003",
+    "name": "Fine Merino Scarf",
+    "subtitle": "Proposed Concept · Accessories",
+    "description": "Generous brushed merino scarf with clean selvedge edges. (Accessible gifting & winter layering essential. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Brushed extra-fine merino [Dimensions & GSM PENDING APPROVAL]. Packaging direction: Rigid gift sleeve.",
+    "fit_notes": "Planned configurations: Charcoal, Oxblood, Stone | OS. Fibre spec, price sign-off.",
+    "price_paise": 470000,
+    "department_slug": "clothing",
+    "category_slug": "accessories",
+    "colors": [
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Oxblood",
+        "#5E2429"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "OS"
+    ]
+  },
+  {
+    "slug": "structured-wool-cap",
+    "sku_prefix": "AUR-AC-004",
+    "name": "Structured Wool Cap",
+    "subtitle": "Proposed Concept · Accessories",
+    "description": "Six-panel melton wool cap with tonal leather strap and brushed steel clasp. (Clean tonal headwear in tailored outerwear cloth. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Wool melton & cotton sweatband [Spec PENDING APPROVAL]. Packaging direction: Recycled kraft box.",
+    "fit_notes": "Planned configurations: Black, Charcoal | OS. Fabric & buckle spec, price sign-off.",
+    "price_paise": 310000,
+    "department_slug": "clothing",
+    "category_slug": "accessories",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "OS"
+    ]
+  },
+  {
+    "slug": "minimal-cardholder",
+    "sku_prefix": "AUR-AC-005",
+    "name": "Minimal Cardholder",
+    "subtitle": "Proposed Concept · Accessories",
+    "description": "Four-slot vegetable-tanned leather cardholder with hand-painted edges. (Slim everyday pocket carry & entry-level gifting SKU. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Vegetable-tanned calfskin [Spec PENDING APPROVAL]. Packaging direction: Rigid drawer box + cotton pouch.",
+    "fit_notes": "Planned configurations: Black, Oxblood | OS. Leather grade & edge-paint test.",
+    "price_paise": 320000,
+    "department_slug": "clothing",
+    "category_slug": "accessories",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Oxblood",
+        "#5E2429"
+      ]
+    ],
+    "sizes": [
+      "OS"
+    ]
+  },
+  {
+    "slug": "premium-boxer-brief",
+    "sku_prefix": "AUR-FRM-001",
+    "name": "Premium Boxer Brief",
+    "subtitle": "Proposed Concept · Underwear",
+    "description": "Contoured mid-thigh boxer brief with flatlock seams and brushed waistband. (Core everyday comfort boxer brief with zero-logo waistband. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Fine micromodal/cotton-elastane [Composition PENDING APPROVAL]. Packaging direction: Matte minimal rigid box (single & 3-pack ready).",
+    "fit_notes": "Planned configurations: Black, Charcoal, Stone | S, M, L, XL. OEKO-TEX/skin-safety cert, hygiene-seal return policy.",
+    "price_paise": 160000,
+    "department_slug": "form",
+    "category_slug": "underwear",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "classic-woven-boxer",
+    "sku_prefix": "AUR-FRM-002",
+    "name": "Classic Woven Boxer",
+    "subtitle": "Proposed Concept · Underwear",
+    "description": "Tailored relaxed woven boxer with concealed button fly and side vents. (Breathable relaxed woven boxer in shirting-grade poplin. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Compact cotton poplin [GSM & composition PENDING APPROVAL]. Packaging direction: Matte minimal rigid box.",
+    "fit_notes": "Planned configurations: Warm White, Stone | S, M, L, XL. Shrinkage test, hygiene-seal policy, price sign-off.",
+    "price_paise": 170000,
+    "department_slug": "form",
+    "category_slug": "underwear",
+    "colors": [
+      [
+        "Warm White",
+        "#F2EFE9"
+      ],
+      [
+        "Stone",
+        "#C8C1B6"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "everyday-trunk",
+    "sku_prefix": "AUR-FRM-003",
+    "name": "Everyday Trunk",
+    "subtitle": "Proposed Concept · Underwear",
+    "description": "Supportive short-leg trunk with zero-roll soft-touch elastic waistband. (Shorter-inseam athletic trunk for tailored trouser fit. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Combed cotton/elastane or modal [Composition PENDING APPROVAL]. Packaging direction: Matte minimal rigid box.",
+    "fit_notes": "Planned configurations: Black, Muted Grey | S, M, L, XL. Elastic recovery test, hygiene-seal policy.",
+    "price_paise": 160000,
+    "department_slug": "form",
+    "category_slug": "underwear",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Muted Grey",
+        "#8C8B85"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "anatomical-brief",
+    "sku_prefix": "AUR-FRM-004",
+    "name": "Anatomical Brief",
+    "subtitle": "Proposed Concept · Underwear",
+    "description": "Articulated front-pouch brief with minimal bulk and soft leg bind. (Sculpted minimalist brief for clean under-trouser lines. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Stretch modal/cotton jersey [Composition PENDING APPROVAL]. Packaging direction: Matte minimal rigid box.",
+    "fit_notes": "Planned configurations: Black, Charcoal | S, M, L, XL. OEKO-TEX cert, hygiene-seal policy.",
+    "price_paise": 140000,
+    "department_slug": "form",
+    "category_slug": "underwear",
+    "colors": [
+      [
+        "Black",
+        "#141414"
+      ],
+      [
+        "Charcoal",
+        "#363634"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "premium-cotton-undershirt",
+    "sku_prefix": "AUR-FRM-005",
+    "name": "Premium Cotton Undershirt",
+    "subtitle": "Proposed Concept · Underwear",
+    "description": "Long-line fine-rib undershirt cut slim to stay tucked all day. (Invisible second-skin base layer beneath dress shirts. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): Fine-ribbed combed cotton [GSM PENDING APPROVAL]. Packaging direction: Matte minimal rigid box.",
+    "fit_notes": "Planned configurations: Warm White, Black | S, M, L, XL. Shrinkage test, price sign-off.",
+    "price_paise": 180000,
+    "department_slug": "form",
+    "category_slug": "underwear",
+    "colors": [
+      [
+        "Warm White",
+        "#F2EFE9"
+      ],
+      [
+        "Black",
+        "#141414"
+      ]
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "slug": "daily-facial-cleanser",
+    "sku_prefix": "AUR-RIT-SKN-001",
+    "name": "Daily Facial Cleanser",
+    "subtitle": "Proposed Concept · Skincare",
+    "description": "Gentle pH-balanced daily cleanser formulated to remove urban grime without stripping. (Foundational low-foam daily cleanser for all skin types. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Sulfate-free gentle surfactant base [INCI & pH PENDING LAB/APPROVAL]. Packaging direction: Matte stone-tinted PCR pump bottle + minimalist carton.",
+    "fit_notes": "Planned configurations: 150ml, 300ml. CDSCO cosmetic license, stability & microbial testing, INCI label.",
+    "price_paise": 140000,
+    "department_slug": "rituals",
+    "category_slug": "skincare",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "150ml",
+      "300ml"
+    ]
+  },
+  {
+    "slug": "hydrating-face-moisturiser",
+    "sku_prefix": "AUR-RIT-SKN-002",
+    "name": "Hydrating Face Moisturiser",
+    "subtitle": "Proposed Concept · Skincare",
+    "description": "Fast-absorbing daily moisturiser engineered for non-greasy barrier support. (Lightweight matte-finish daily hydration for men's skin. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Lightweight humectant/ceramide emulsion [INCI PENDING LAB/APPROVAL]. Packaging direction: Airless matte pump or frosted glass jar + carton.",
+    "fit_notes": "Planned configurations: 50ml, 100ml. CDSCO registration, dermatological patch test, INCI sign-off.",
+    "price_paise": 170000,
+    "department_slug": "rituals",
+    "category_slug": "skincare",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "slug": "facial-serum",
+    "sku_prefix": "AUR-RIT-SKN-003",
+    "name": "Facial Serum",
+    "subtitle": "Proposed Concept · Skincare",
+    "description": "Concentrated daily serum designed for tone clarity and post-shave calm. (Targeted brightening & barrier-calming treatment. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Water-based niacinamide/peptide serum [Exact % & INCI PENDING LAB]. Packaging direction: Amber/smoked glass dropper bottle + rigid carton.",
+    "fit_notes": "Planned configurations: 30ml, 50ml. CDSCO registration, stability test, substantiated claim review.",
+    "price_paise": 220000,
+    "department_slug": "rituals",
+    "category_slug": "skincare",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "30ml",
+      "50ml"
+    ]
+  },
+  {
+    "slug": "spf-facial-sunscreen",
+    "sku_prefix": "AUR-RIT-SKN-004",
+    "name": "SPF Facial Sunscreen",
+    "subtitle": "Proposed Concept · Skincare",
+    "description": "Fluid broad-spectrum facial sunscreen with dry-touch invisible finish. (Zero-white-cast daily UV protection. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Broad-spectrum SPF 50 PA++++ fluid [UV filters & INCI PENDING LAB]. Packaging direction: Slim matte squeeze tube with precision nozzle + carton.",
+    "fit_notes": "Planned configurations: 50ml. Mandatory in-vivo/in-vitro SPF & PA lab reports, CDSCO.",
+    "price_paise": 160000,
+    "department_slug": "rituals",
+    "category_slug": "skincare",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "50ml"
+    ]
+  },
+  {
+    "slug": "exfoliating-facial-treatment",
+    "sku_prefix": "AUR-RIT-SKN-005",
+    "name": "Exfoliating Facial Treatment",
+    "subtitle": "Proposed Concept · Skincare",
+    "description": "Controlled leave-on/rinse-off exfoliating treatment to refine pores. (Weekly resurfacing solution for texture & ingrown prevention. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Mild AHA/BHA or enzyme solution [Acid % & pH PENDING LAB]. Packaging direction: Smoked glass bottle + carton with usage leaflet.",
+    "fit_notes": "Planned configurations: 50ml, 100ml. CDSCO, pH safety & mandatory sun-alert labeling.",
+    "price_paise": 190000,
+    "department_slug": "rituals",
+    "category_slug": "skincare",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "slug": "matte-styling-clay",
+    "sku_prefix": "AUR-RIT-HAR-001",
+    "name": "Matte Styling Clay",
+    "subtitle": "Proposed Concept · Hair Styling",
+    "description": "Reworkable matte clay delivering pliable structure without stiffness. (Hero daily styling clay with natural zero-shine hold. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Kaolin/bentonite clay & natural wax base [INCI PENDING LAB]. Packaging direction: Heavy-wall matte charcoal jar + minimalist aluminium lid.",
+    "fit_notes": "Planned configurations: 75g, 150g. CDSCO registration, stability test, INCI sign-off.",
+    "price_paise": 130000,
+    "department_slug": "rituals",
+    "category_slug": "hair-styling",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "75g",
+      "150g"
+    ]
+  },
+  {
+    "slug": "hair-styling-cream",
+    "sku_prefix": "AUR-RIT-HAR-002",
+    "name": "Hair Styling Cream",
+    "subtitle": "Proposed Concept · Hair Styling",
+    "description": "Conditioning styling cream for soft definition and natural movement. (Weightless control for medium-to-longer hair. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Light emulsion styling cream [INCI PENDING LAB]. Packaging direction: Matte squeeze tube or pump bottle + carton.",
+    "fit_notes": "Planned configurations: 100ml. CDSCO registration, INCI sign-off.",
+    "price_paise": 120000,
+    "department_slug": "rituals",
+    "category_slug": "hair-styling",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "100ml"
+    ]
+  },
+  {
+    "slug": "texture-spray",
+    "sku_prefix": "AUR-RIT-HAR-003",
+    "name": "Texture Spray",
+    "subtitle": "Proposed Concept · Hair Styling",
+    "description": "Fine-mist non-aerosol texture spray for natural separation and lift. (Effortless volume & matte grip pre-styler. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Sea-salt/polymer mist without drying alcohol [INCI PENDING LAB]. Packaging direction: Matte aluminium or PCR spray bottle.",
+    "fit_notes": "Planned configurations: 150ml. CDSCO registration, nozzle leak test.",
+    "price_paise": 130000,
+    "department_slug": "rituals",
+    "category_slug": "hair-styling",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "150ml"
+    ]
+  },
+  {
+    "slug": "finishing-pomade",
+    "sku_prefix": "AUR-RIT-HAR-004",
+    "name": "Finishing Pomade",
+    "subtitle": "Proposed Concept · Hair Styling",
+    "description": "Water-soluble pomade offering controlled hold and effortless rinse-out. (Clean low-sheen pomade for classic combed silhouettes. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Water-based low-sheen pomade [INCI PENDING LAB]. Packaging direction: Heavy-wall matte jar + aluminium lid.",
+    "fit_notes": "Planned configurations: 75g. CDSCO registration, INCI sign-off.",
+    "price_paise": 120000,
+    "department_slug": "rituals",
+    "category_slug": "hair-styling",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "75g"
+    ]
+  },
+  {
+    "slug": "precision-beard-trimmer",
+    "sku_prefix": "AUR-RIT-TOL-001",
+    "name": "Precision Beard Trimmer",
+    "subtitle": "Proposed Concept · Grooming Tools",
+    "description": "Quiet precision trimmer engineered for clean stubble and cheek-line detailing. (Minimalist anodized-finish everyday beard trimmer. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Matte aluminium/ABS body, USB-C, stainless/titanium blade [Specs PENDING OEM]. Packaging direction: Architectural rigid foam-insert box + braided USB-C cable.",
+    "fit_notes": "Planned configurations: Standard Kit, Travel Case Kit. BIS/CE/RoHS electrical & Li-ion battery certs, 12-24mo warranty.",
+    "price_paise": 520000,
+    "department_slug": "rituals",
+    "category_slug": "grooming-tools",
+    "colors": [
+      [
+        "Matte Black",
+        "#161616"
+      ]
+    ],
+    "sizes": [
+      "Standard Kit",
+      "Travel Case Kit"
+    ]
+  },
+  {
+    "slug": "multi-purpose-grooming-trimmer",
+    "sku_prefix": "AUR-RIT-TOL-002",
+    "name": "Multi-Purpose Grooming Trimmer",
+    "subtitle": "Proposed Concept · Grooming Tools",
+    "description": "Modular cordless trimmer with beard, body, and detail attachments. (All-in-one waterproof travel & home grooming system. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Waterproof (IPX target) multi-head trimmer [Specs PENDING OEM]. Packaging direction: Rigid drawer box + travel pouch.",
+    "fit_notes": "Planned configurations: Standard Kit, Pro Attachment Kit. BIS/CE/RoHS, IPX ingress testing, battery safety cert.",
+    "price_paise": 650000,
+    "department_slug": "rituals",
+    "category_slug": "grooming-tools",
+    "colors": [
+      [
+        "Matte Black",
+        "#161616"
+      ]
+    ],
+    "sizes": [
+      "Standard Kit",
+      "Pro Attachment Kit"
+    ]
+  },
+  {
+    "slug": "professional-hair-trimmer",
+    "sku_prefix": "AUR-RIT-TOL-003",
+    "name": "Professional Hair Trimmer",
+    "subtitle": "Proposed Concept · Grooming Tools",
+    "description": "Balanced cordless hair trimmer with zero-gap-ready precision blade. (High-torque T-blade trimmer for crisp necklines & fades. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: High-torque rotary/linear motor, T-blade [RPM & runtime PENDING OEM]. Packaging direction: Rigid presentation box + charging dock.",
+    "fit_notes": "Planned configurations: Matte Black Edition. BIS/CE/RoHS electrical & battery certs, warranty.",
+    "price_paise": 740000,
+    "department_slug": "rituals",
+    "category_slug": "grooming-tools",
+    "colors": [
+      [
+        "Matte Black",
+        "#161616"
+      ]
+    ],
+    "sizes": [
+      "Matte Black Edition"
+    ]
+  },
+  {
+    "slug": "signature-eau-de-parfum",
+    "sku_prefix": "AUR-RIT-FRG-001",
+    "name": "Signature Eau de Parfum",
+    "subtitle": "Proposed Concept · Fragrance",
+    "description": "AUREN's signature Eau de Parfum balancing dry woods, mineral spice, and warmth. (House signature scent — architectural, dry, memorable. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Fine fragrance EDP concentration [IFRA formula & notes PENDING PERFUMER]. Packaging direction: Heavy flint glass flacon + magnetic matte cap + rigid box.",
+    "fit_notes": "Planned configurations: 50ml, 100ml. IFRA certificate, allergen label, CDSCO, hazmat shipping.",
+    "price_paise": 500000,
+    "department_slug": "rituals",
+    "category_slug": "fragrance",
+    "colors": [
+      [
+        "Smoked Glass",
+        "#4A4946"
+      ]
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "slug": "woody-eau-de-parfum",
+    "sku_prefix": "AUR-RIT-FRG-002",
+    "name": "Woody Eau de Parfum",
+    "subtitle": "Proposed Concept · Fragrance",
+    "description": "Resinous woody Eau de Parfum built around cedar, vetiver, and dry amber. (Evening & autumn/winter cedar-vetiver study. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Woody EDP [IFRA formula & notes PENDING PERFUMER]. Packaging direction: Smoked glass flacon + magnetic matte cap + rigid box.",
+    "fit_notes": "Planned configurations: 50ml, 100ml. IFRA certificate, allergen label, CDSCO, hazmat shipping.",
+    "price_paise": 520000,
+    "department_slug": "rituals",
+    "category_slug": "fragrance",
+    "colors": [
+      [
+        "Smoked Glass",
+        "#4A4946"
+      ]
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "slug": "fresh-eau-de-parfum",
+    "sku_prefix": "AUR-RIT-FRG-003",
+    "name": "Fresh Eau de Parfum",
+    "subtitle": "Proposed Concept · Fragrance",
+    "description": "Clean aromatic Eau de Parfum with bergamot, neroli, and mineral musk. (Crisp daytime citrus-mineral signature. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Fresh citrus-aromatic EDP [IFRA formula & notes PENDING PERFUMER]. Packaging direction: Frosted clear glass flacon + magnetic cap + rigid box.",
+    "fit_notes": "Planned configurations: 50ml, 100ml. IFRA certificate, allergen label, CDSCO, hazmat shipping.",
+    "price_paise": 500000,
+    "department_slug": "rituals",
+    "category_slug": "fragrance",
+    "colors": [
+      [
+        "Smoked Glass",
+        "#4A4946"
+      ]
+    ],
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "slug": "travel-fragrance",
+    "sku_prefix": "AUR-RIT-FRG-004",
+    "name": "Travel Fragrance",
+    "subtitle": "Proposed Concept · Fragrance",
+    "description": "Pocket-sized Eau de Parfum atomiser engineered for carry-on travel. (Accessible discovery & cabin-ready atomiser. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: EDP travel vials [IFRA formula PENDING PERFUMER]. Packaging direction: Anodized refillable/sleek vial + slim rigid sleeve.",
+    "fit_notes": "Planned configurations: 10ml, 3x10ml Discovery Set. IFRA certificate, CDSCO, hazmat shipping.",
+    "price_paise": 220000,
+    "department_slug": "rituals",
+    "category_slug": "fragrance",
+    "colors": [
+      [
+        "Smoked Glass",
+        "#4A4946"
+      ]
+    ],
+    "sizes": [
+      "10ml",
+      "3x10ml Discovery Set"
+    ]
+  },
+  {
+    "slug": "body-wash",
+    "sku_prefix": "AUR-RIT-BDY-001",
+    "name": "Body Wash",
+    "subtitle": "Proposed Concept · Body Care",
+    "description": "Low-lather conditioning body wash that cleanses without drying. (Elevated daily shower staple with subtle woody-aromatic scent. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Sulfate-free body cleanser [INCI & scent PENDING LAB]. Packaging direction: 500ml matte PCR pump bottle.",
+    "fit_notes": "Planned configurations: 250ml, 500ml. CDSCO registration, INCI label, stability test.",
+    "price_paise": 140000,
+    "department_slug": "rituals",
+    "category_slug": "body-care",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "250ml",
+      "500ml"
+    ]
+  },
+  {
+    "slug": "body-moisturiser",
+    "sku_prefix": "AUR-RIT-BDY-002",
+    "name": "Body Moisturiser",
+    "subtitle": "Proposed Concept · Body Care",
+    "description": "Lightweight nourishing body lotion designed for immediate dressing after application. (Fast-absorbing daily body lotion with dry-touch finish. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Fast-absorbing botanical/shea emulsion [INCI PENDING LAB]. Packaging direction: 250ml matte PCR pump bottle.",
+    "fit_notes": "Planned configurations: 250ml. CDSCO registration, INCI label, stability test.",
+    "price_paise": 140000,
+    "department_slug": "rituals",
+    "category_slug": "body-care",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "250ml"
+    ]
+  },
+  {
+    "slug": "deodorant",
+    "sku_prefix": "AUR-RIT-BDY-003",
+    "name": "Deodorant",
+    "subtitle": "Proposed Concept · Body Care",
+    "description": "Gentle everyday deodorant formulated to minimise white marks on dark knitwear. (Clean all-day odour protection without staining shirts. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Aluminium-free or gentle odour-neutralising base [INCI PENDING LAB]. Packaging direction: Matte refillable-style stick or roll-on tube.",
+    "fit_notes": "Planned configurations: 75ml (Roll-on / Stick TBD). CDSCO registration, dermatological test, INCI label.",
+    "price_paise": 110000,
+    "department_slug": "rituals",
+    "category_slug": "body-care",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "75ml (Roll-on / Stick TBD)"
+    ]
+  },
+  {
+    "slug": "hand-and-body-cleanser",
+    "sku_prefix": "AUR-RIT-BDY-004",
+    "name": "Hand and Body Cleanser",
+    "subtitle": "Proposed Concept · Body Care",
+    "description": "Aromatic gentle hand & body wash crafted for frequent daily use. (Architectural sink-side staple & refillable home ritual. Proposed concept — not confirmed production inventory.)",
+    "fabric_and_care": "Proposed specification (pending supplier & lab approval): OEM Brief: Mild botanical surfactant blend [INCI PENDING LAB]. Packaging direction: 300ml amber/stone pump + 500ml recyclable refill pouch.",
+    "fit_notes": "Planned configurations: 300ml, 500ml Refill. CDSCO registration, INCI label, pouch seal test.",
+    "price_paise": 130000,
+    "department_slug": "rituals",
+    "category_slug": "body-care",
+    "colors": [
+      [
+        "Matte Stone",
+        "#B8B1A6"
+      ]
+    ],
+    "sizes": [
+      "300ml",
+      "500ml Refill"
+    ]
+  }
+]

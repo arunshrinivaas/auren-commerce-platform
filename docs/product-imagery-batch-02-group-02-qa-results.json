@@ -1,0 +1,111 @@
+{
+  "audit_id": "auren-batch-02-group-02-independent-qa",
+  "audit_mode": "read_only",
+  "contact_sheet": {
+    "path": "docs/product-imagery-batch-02-group-02-qa-contact-sheet.jpg",
+    "dimensions": "1404x1964",
+    "file_bytes": 404230
+  },
+  "summary": {
+    "total_audited": 4,
+    "approved_for_catalogue": 4,
+    "generated_pending_review": 0,
+    "rejected_needs_regeneration": 0
+  },
+  "integrity": {
+    "all_files_unchanged": true,
+    "all_valid_jpeg_864x1152": true,
+    "unique_sha256_hashes": 4,
+    "group_01_assets_unchanged": true,
+    "batch_01_assets_unchanged": true,
+    "database_modified": false,
+    "product_images_count": 81,
+    "batch_03_started": false
+  },
+  "items": [
+    {
+      "index": 1,
+      "slug": "unstructured-wool-blazer",
+      "sku": "AUR-OW-005-CHA-L",
+      "product_id": "d56b914e-a296-4b11-b408-f95cc8b215c4",
+      "primary_colour": "Charcoal",
+      "file_path": "frontend/public/images/concepts/unstructured-wool-blazer/front.jpg",
+      "dimensions": "864x1152",
+      "file_bytes": 266635,
+      "sha256": "1c01bbd6b3be37e50a89f687c596b26f0da13cd54bbaddc4fcda5ca6641f99d0",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "checks": {
+        "product_identity": "pass",
+        "colour_and_material": "pass",
+        "construction_and_detailing": "pass",
+        "proportions_and_drape": "pass",
+        "editorial_consistency": "pass",
+        "no_artefacts_or_branding": "pass"
+      },
+      "notes": "Charcoal hopsack wool soft-shouldered two-button blazer with relaxed natural shoulders, notch lapels, left chest welt pocket, two lower patch pockets, and dark horn buttons over a warm-white tee."
+    },
+    {
+      "index": 2,
+      "slug": "leather-chelsea-boot",
+      "sku": "AUR-FW-BOT-001-BLA-UK10",
+      "product_id": "7cc1bb3b-332d-4b18-8a47-6ad313a256e1",
+      "primary_colour": "Black",
+      "file_path": "frontend/public/images/concepts/leather-chelsea-boot/front.jpg",
+      "dimensions": "864x1152",
+      "file_bytes": 245356,
+      "sha256": "5030e3364036a3a498ecf1fe409b8cc6170bec163f75ccd0839a096ac83631ab",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "checks": {
+        "product_identity": "pass",
+        "colour_and_material": "pass",
+        "construction_and_detailing": "pass",
+        "proportions_and_drape": "pass",
+        "editorial_consistency": "pass",
+        "no_artefacts_or_branding": "pass"
+      },
+      "notes": "Smooth black calfskin wholecut-inspired Chelsea boot with clean ankle silhouette, tonal elastic side gussets, woven rear pull tab, and welted black sole on travertine plinth."
+    },
+    {
+      "index": 3,
+      "slug": "minimal-leather-sandal",
+      "sku": "AUR-FW-SND-001-BLA-UK10",
+      "product_id": "e7a4ce4e-a24e-49ef-84d7-65b7a0553b1d",
+      "primary_colour": "Black",
+      "file_path": "frontend/public/images/concepts/minimal-leather-sandal/front.jpg",
+      "dimensions": "864x1152",
+      "file_bytes": 269530,
+      "sha256": "9721ddc2bbbce92c9a2f2db95a897333fe5acd2ebf58b72c265fa5cb111502c5",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "checks": {
+        "product_identity": "pass",
+        "colour_and_material": "pass",
+        "construction_and_detailing": "pass",
+        "proportions_and_drape": "pass",
+        "editorial_consistency": "pass",
+        "no_artefacts_or_branding": "pass"
+      },
+      "notes": "Architectural black vegetable-tanned calfskin double-strap slide sandal pair with contoured dark suede-lined footbed and slim black rubber outsole on travertine plinth."
+    },
+    {
+      "index": 4,
+      "slug": "suede-chukka-boot",
+      "sku": "AUR-FW-BOT-002-CHA-UK10",
+      "product_id": "5ed5b260-4282-4918-b68a-de44a571c4ca",
+      "primary_colour": "Charcoal",
+      "file_path": "frontend/public/images/concepts/suede-chukka-boot/front.jpg",
+      "dimensions": "864x1152",
+      "file_bytes": 279172,
+      "sha256": "1d8a9f3f578dbc1e7b11ba9deedb4a4e644fe7db70730ed71f1fcb4d7be9eca1",
+      "qa_status": "APPROVED_FOR_CATALOGUE",
+      "checks": {
+        "product_identity": "pass",
+        "colour_and_material": "pass",
+        "construction_and_detailing": "pass",
+        "proportions_and_drape": "pass",
+        "editorial_consistency": "pass",
+        "no_artefacts_or_branding": "pass"
+      },
+      "notes": "Charcoal matte reverse-calf suede two-eyelet desert chukka boot pair with tonal waxed laces, clean welt stitching, and dark crepe rubber soles on travertine plinth."
+    }
+  ]
+}

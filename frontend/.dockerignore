@@ -1,0 +1,7 @@
+node_modules
+.next
+.next-dev
+.git
+e2e-screenshots
+playwright-report
+test-results

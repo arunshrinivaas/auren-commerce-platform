@@ -1,0 +1,101 @@
+product_id,slug,name,department,category,approval_status,has_name,has_description,has_material_or_care,has_fit_notes,colors,sizes,has_dept_spec_row,missing_fields_flagged
+610a008c-1421-4311-a701-2dbc56b03155,box-chain-necklace,Box Chain Necklace,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"50cm,55cm",False,department_spec_row
+d2c5adc7-ea8b-416c-87cb-3ccc4e378308,brushed-silver-band-ring,Brushed Silver Band Ring,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"R7,R8,R9,R10,R11",False,department_spec_row
+a78acbe6-94a2-415f-a4c0-9f2d69614cd2,cashmere-blend-scarf,Cashmere-Blend Scarf,accessories,everyday-accessories,COMING_SOON,True,True,True,True,"Muted Grey,Oxblood",OS,False,department_spec_row
+4313c696-500f-40e4-9057-c7dbb3c4518a,classic-acetate-sunglasses,Classic Acetate Sunglasses,accessories,eyewear,COMING_SOON,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+82a31749-b0c5-4f3b-ba9e-c187a30248bb,compact-sling-bag,Compact Sling Bag,accessories,bags-and-carry,COMING_SOON,True,True,True,True,"Black,Muted Grey",OS,False,department_spec_row
+b7c65c92-f290-40eb-b451-f05d8f802aac,everyday-leather-backpack,Everyday Leather Backpack,accessories,bags-and-carry,COMING_SOON,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+173cb08a-04cb-4a2d-8487-186c72441199,everyday-optical-frames,Everyday Optical Frames,accessories,eyewear,COMING_SOON,True,True,True,True,"Black,Tortoiseshell",OS,False,department_spec_row
+33c0fa76-a360-4453-9706-3a22801b133a,figaro-chain,Figaro Chain,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"50cm,55cm",False,department_spec_row
+bc3d86c6-dff2-4c51-a716-a02233c0e18c,fine-curb-chain,Fine Curb Chain,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"50cm,55cm",False,department_spec_row
+33d19736-f95e-448c-815a-e54cda081d97,leather-cardholder,Leather Cardholder,accessories,leather-objects,COMING_SOON,True,True,True,True,"Black,Oxblood",OS,False,department_spec_row
+24f9af22-b593-45d8-b54b-97970c22b1d2,leather-gloves,Leather Gloves,accessories,everyday-accessories,COMING_SOON,True,True,True,True,"Black,Espresso","S,M,L",False,department_spec_row
+10edc0a0-f79d-4b6c-8e60-6b1ec5550997,leather-key-organiser,Leather Key Organiser,accessories,leather-objects,COMING_SOON,True,True,True,True,"Black,Espresso",OS,False,department_spec_row
+01208a23-4128-42d0-904a-3a03e7cdad06,link-bracelet,Link Bracelet,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"19cm,21cm",False,department_spec_row
+69865d6f-adea-4f56-8740-fde2f4db1527,merino-wool-scarf,Merino Wool Scarf,accessories,everyday-accessories,COMING_SOON,True,True,True,True,"Charcoal,Stone",OS,False,department_spec_row
+83b176ce-4ab8-4da2-b98a-dc01532c4b58,minimal-crossbody-bag,Minimal Crossbody Bag,accessories,bags-and-carry,COMING_SOON,True,True,True,True,"Black,Stone",OS,False,department_spec_row
+2a628087-921c-467e-b28b-7e0e1d1b2e71,minimal-cuff-bracelet,Minimal Cuff Bracelet,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"S/M,M/L",False,department_spec_row
+aeb67cbf-d205-447a-97ca-09c4ead91cf6,minimal-metal-sunglasses,Minimal Metal Sunglasses,accessories,eyewear,COMING_SOON,True,True,True,True,"Brushed Steel,Black",OS,False,department_spec_row
+2280bfe1-e72c-4b0b-a246-69de414ff21d,minimal-money-clip,Minimal Money Clip,accessories,leather-objects,COMING_SOON,True,True,True,True,"Brushed Steel,Black",OS,False,department_spec_row
+41e69874-b0f8-4d32-b43d-9a26d8f72152,minimal-signet-ring,Minimal Signet Ring,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"R7,R8,R9,R10,R11",False,department_spec_row
+f0f6030b-b35e-4dbe-97c7-74fd2cca7487,minimal-tie-bar,Minimal Tie Bar,accessories,everyday-accessories,COMING_SOON,True,True,True,True,"Brushed Steel,Black",OS,False,department_spec_row
+953c9c22-53be-4aff-af9a-08f9f4ec8eeb,passport-holder,Passport Holder,accessories,leather-objects,COMING_SOON,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+0f9c3e92-83a5-41c9-b8f1-e687ef91583e,premium-cotton-cap,Premium Cotton Cap,accessories,everyday-accessories,COMING_SOON,True,True,True,True,"Stone,Black",OS,False,department_spec_row
+463239ac-8291-448a-a070-b2d4190cd697,reversible-leather-belt,Reversible Leather Belt,accessories,everyday-accessories,COMING_SOON,True,True,True,True,"Black,Espresso","30,32,34,36",False,department_spec_row
+c2731136-114f-415f-b7d6-f79be02e8766,sculpted-cufflinks,Sculpted Cufflinks,accessories,everyday-accessories,COMING_SOON,True,True,True,True,Sterling Silver,OS,False,department_spec_row
+4cb5e977-18c9-4301-863e-b656ad1d43b6,sculpted-ring,Sculpted Ring,accessories,jewellery,COMING_SOON,True,True,True,True,Sterling Silver,"R7,R8,R9,R10,R11",False,department_spec_row
+ca3bfa2b-d86b-428f-89e7-5f5dba8717c4,slim-leather-wallet,Slim Leather Wallet,accessories,leather-objects,COMING_SOON,True,True,True,True,"Black,Espresso",OS,False,department_spec_row
+8b1aa29b-eae7-416a-9404-741dfbcb3123,structured-leather-tote,Structured Leather Tote,accessories,bags-and-carry,COMING_SOON,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+afc16f7d-269f-4530-adca-0b22b493fe8c,tortoiseshell-sunglasses,Tortoiseshell Sunglasses,accessories,eyewear,COMING_SOON,True,True,True,True,Tortoiseshell,OS,False,department_spec_row
+0e53f51b-5a79-48d8-b90f-3c36b0c41d43,travel-organiser-pouch,Travel Organiser Pouch,accessories,bags-and-carry,COMING_SOON,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+40b31aa1-11af-48ad-976b-1ce65ef62285,weekender-duffel,Weekender Duffel,accessories,bags-and-carry,COMING_SOON,True,True,True,True,"Black,Espresso",OS,False,department_spec_row
+7d73cd58-067c-4050-a60a-24b26f269665,architectural-leather-tote,Architectural Leather Tote,clothing,accessories,COMING_SOON,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+f8b6878b-71df-4fb9-9ab5-3455c0317de3,boxy-poplin-overshirt,Boxy Poplin Overshirt,clothing,shirts,APPROVED,True,True,True,True,"Warm White,Charcoal","S,M,L,XL",False,department_spec_row
+13843bc4-edc7-4a62-9b5f-7500a830fd51,brushed-flannel-work-shirt,Brushed Flannel Work Shirt,clothing,shirts,COMING_SOON,True,True,True,True,"Charcoal,Oxblood","S,M,L,XL",False,department_spec_row
+9fafa400-da31-4451-8105-8c447916642a,cashmere-blend-polo-knit,Cashmere-Blend Polo Knit,clothing,knitwear,COMING_SOON,True,True,True,True,"Stone,Black","S,M,L,XL",False,department_spec_row
+ef7516fd-6ca5-4005-8cda-ed55750fb657,crisp-broadcloth-dress-shirt,Crisp Broadcloth Dress Shirt,clothing,shirts,COMING_SOON,True,True,True,True,"Warm White,Stone","S,M,L,XL",False,department_spec_row
+1941c8ac-2624-4bf2-81b6-1db58db79d69,cropped-drawstring-trouser,Cropped Drawstring Trouser,clothing,trousers,APPROVED,True,True,True,True,"Black,Muted Grey","28,30,32,34",False,department_spec_row
+4fd7c946-7d12-46ed-a3c4-35554960689b,cropped-wool-blouson,Cropped Wool Blouson,clothing,outerwear,APPROVED,True,True,True,True,"Charcoal,Oxblood","S,M,L,XL",False,department_spec_row
+7873cb16-f941-43c2-a290-a885bc6b5577,double-breasted-wool-overcoat,Double-Breasted Wool Overcoat,clothing,outerwear,COMING_SOON,True,True,True,True,"Charcoal,Black","S,M,L,XL",False,department_spec_row
+5514af1b-165d-4121-a62e-86028c21c093,double-pleated-wool-trouser,Double-Pleated Wool Trouser,clothing,trousers,APPROVED,True,True,True,True,"Charcoal,Stone","28,30,32,34,36",False,department_spec_row
+1fd68d32-2129-4efd-9040-ba266843357f,ecru-bull-denim-jean,Ecru Bull Denim Jean,clothing,denim,COMING_SOON,True,True,True,True,"Warm White,Stone","28,30,32,34,36",False,department_spec_row
+e59bb0c9-9037-47df-9de7-c5670cf3a1bf,fine-merino-cardigan,Fine Merino Cardigan,clothing,knitwear,COMING_SOON,True,True,True,True,"Charcoal,Stone","S,M,L,XL",False,department_spec_row
+eef65b1f-90bf-4d63-9de7-07f8e71ce669,fine-merino-crewneck,Fine Merino Crewneck,clothing,knitwear,APPROVED,True,True,True,True,"Charcoal,Stone,Oxblood","S,M,L,XL",False,department_spec_row
+fba32841-4613-4a08-a1ec-fdc1ff57507c,fine-merino-scarf,Fine Merino Scarf,clothing,accessories,COMING_SOON,True,True,True,True,"Charcoal,Oxblood,Stone",OS,False,department_spec_row
+f3ad5f04-f007-4596-844b-168fb818af09,heavyweight-jersey-tee,Heavyweight Jersey Tee,clothing,t-shirts,APPROVED,True,True,True,True,"Warm White,Charcoal,Oxblood","XS,S,M,L,XL",False,department_spec_row
+0f0e5663-88a7-40e8-b398-b991bb8f6e0f,long-sleeve-heavy-jersey-tee,Long-Sleeve Heavy Jersey Tee,clothing,t-shirts,COMING_SOON,True,True,True,True,"Warm White,Charcoal","S,M,L,XL,XXL",False,department_spec_row
+50c2dc00-a805-4bf5-b9c3-5694745c7d67,mercerised-cotton-mock-neck,Mercerised Cotton Mock Neck,clothing,t-shirts,COMING_SOON,True,True,True,True,"Black,Stone","S,M,L,XL",False,department_spec_row
+1d78748d-ab16-4d24-a2a9-90fef4949996,merino-sleeveless-vest,Merino Sleeveless Vest,clothing,knitwear,COMING_SOON,True,True,True,True,"Charcoal,Oxblood","S,M,L,XL",False,department_spec_row
+d6b3888d-d6e0-41ef-aacf-0c660f5ce7c0,minimal-cardholder,Minimal Cardholder,clothing,accessories,COMING_SOON,True,True,True,True,"Black,Oxblood",OS,False,department_spec_row
+d875df78-e21e-4695-954d-5333dc18920b,minimal-leather-belt,Minimal Leather Belt,clothing,accessories,APPROVED,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+c61b61c5-ad96-40c6-bd33-e32deb5b6af9,pique-polo-shirt,Pique Polo Shirt,clothing,t-shirts,COMING_SOON,True,True,True,True,"Charcoal,Warm White","S,M,L,XL",False,department_spec_row
+bac10b81-b2eb-4988-8ff6-242a2da97b9e,pleated-wide-denim-trouser,Pleated Wide Denim Trouser,clothing,denim,COMING_SOON,True,True,True,True,"Black,Muted Grey","28,30,32,34,36",False,department_spec_row
+813d3503-f339-4633-bebe-c290e6a775cc,raw-rinse-cropped-jean,Raw Rinse Cropped Jean,clothing,denim,COMING_SOON,True,True,True,True,"Black,Charcoal","28,30,32,34,36",False,department_spec_row
+bf92c1df-764f-45e2-8101-7752355cdaa3,relaxed-chino-trouser,Relaxed Chino Trouser,clothing,trousers,COMING_SOON,True,True,True,True,"Stone,Black","28,30,32,34,36",False,department_spec_row
+07511814-521f-4ff2-9f3d-2df5160b19c6,relaxed-linen-camp-shirt,Relaxed Linen Camp Shirt,clothing,shirts,COMING_SOON,True,True,True,True,"Stone,Black","S,M,L,XL",False,department_spec_row
+75dfe350-1278-4f1b-9504-9f7f3d8b27e2,relaxed-pocket-tee,Relaxed Pocket Tee,clothing,t-shirts,COMING_SOON,True,True,True,True,"Muted Grey,Black","S,M,L,XL",False,department_spec_row
+ca37f692-b9f8-4877-b583-3b0c6ab1c278,relaxed-tapered-selvedge-denim,Relaxed Tapered Selvedge Denim,clothing,denim,COMING_SOON,True,True,True,True,"Black,Charcoal","28,30,32,34,36",False,department_spec_row
+3521ef17-44e5-43c8-a193-ea172f2f5ceb,ribbed-fisherman-rollneck,Ribbed Fisherman Rollneck,clothing,knitwear,COMING_SOON,True,True,True,True,"Warm White,Charcoal","S,M,L,XL",False,department_spec_row
+9f92f144-c3b1-42ce-87ef-0bc92f27f905,selvedge-straight-denim,Selvedge Straight Denim,clothing,denim,APPROVED,True,True,True,True,"Black,Charcoal","28,30,32,34,36",False,department_spec_row
+84af0e90-6218-451f-b053-bca16ed82a50,stand-collar-twill-shirt,Stand Collar Twill Shirt,clothing,shirts,APPROVED,True,True,True,True,"Stone,Black","S,M,L,XL",False,department_spec_row
+69ef2b96-92a7-463b-a001-260004100843,structured-wool-cap,Structured Wool Cap,clothing,accessories,COMING_SOON,True,True,True,True,"Black,Charcoal",OS,False,department_spec_row
+bf59a135-65b3-476b-bcb8-dc593683b331,tailored-cavalry-twill-trouser,Tailored Cavalry Twill Trouser,clothing,trousers,COMING_SOON,True,True,True,True,"Black,Muted Grey","28,30,32,34,36",False,department_spec_row
+f4230fa3-0f8e-47a4-8995-edf6f5d19b3b,technical-waxed-field-jacket,Technical Waxed Field Jacket,clothing,outerwear,COMING_SOON,True,True,True,True,"Black,Stone","S,M,L,XL",False,department_spec_row
+317d58d9-c23d-4dff-b986-4c087f166043,unlined-architectural-mac,Unlined Architectural Mac,clothing,outerwear,APPROVED,True,True,True,True,"Stone,Black","S,M,L,XL",False,department_spec_row
+d56b914e-a296-4b11-b408-f95cc8b215c4,unstructured-wool-blazer,Unstructured Wool Blazer,clothing,outerwear,COMING_SOON,True,True,True,True,"Charcoal,Oxblood","S,M,L,XL",False,department_spec_row
+f2eac223-da91-4244-8b6f-872f8336cf3e,wide-leg-linen-trouser,Wide-Leg Linen Trouser,clothing,trousers,COMING_SOON,True,True,True,True,"Stone,Charcoal","28,30,32,34,36",False,department_spec_row
+7cc1bb3b-332d-4b18-8a47-6ad313a256e1,leather-chelsea-boot,Leather Chelsea Boot,footwear,boots-and-sandals,COMING_SOON,True,True,True,True,"Black,Espresso","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+c3681465-aa30-4914-95bd-b6033841a568,leather-low-top-sneaker,Leather Low-Top Sneaker,footwear,sneakers,COMING_SOON,True,True,True,True,"Black,Warm White","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+24f355e3-0021-4de5-b5f0-5689c6829aad,minimal-derby-shoe,Minimal Derby Shoe,footwear,loafers-and-derbies,COMING_SOON,True,True,True,True,"Black,Charcoal","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+e7a4ce4e-a24e-49ef-84d7-65b7a0553b1d,minimal-leather-sandal,Minimal Leather Sandal,footwear,boots-and-sandals,COMING_SOON,True,True,True,True,"Black,Espresso","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+7d39f8b4-811c-433b-81d0-3c99e103d1af,minimal-leather-sneaker,Minimal Leather Sneaker,footwear,sneakers,COMING_SOON,True,True,True,True,"Warm White,Black","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+b26338c7-b85e-4191-909a-95a27c25a106,penny-loafer,Penny Loafer,footwear,loafers-and-derbies,COMING_SOON,True,True,True,True,"Black,Oxblood","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+f8a1aac8-016f-4b65-8f3a-ba6f07ef65d5,retro-runner-sneaker,Retro Runner Sneaker,footwear,sneakers,COMING_SOON,True,True,True,True,"Muted Grey,Black","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+5ed5b260-4282-4918-b68a-de44a571c4ca,suede-chukka-boot,Suede Chukka Boot,footwear,boots-and-sandals,COMING_SOON,True,True,True,True,"Stone,Charcoal","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+114893d2-51cd-4bb5-a9e8-d718bb22b428,suede-court-sneaker,Suede Court Sneaker,footwear,sneakers,COMING_SOON,True,True,True,True,"Stone,Charcoal","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+00f9de07-10e6-4763-b6e1-673de8321e8a,suede-driving-loafer,Suede Driving Loafer,footwear,loafers-and-derbies,COMING_SOON,True,True,True,True,"Stone,Espresso","UK 7,UK 8,UK 9,UK 10,UK 11",False,department_spec_row
+c5699705-d0b7-4849-af7e-a58aea1b5b1d,anatomical-brief,Anatomical Brief,form,underwear,COMING_SOON,True,True,True,True,"Black,Charcoal","S,M,L,XL",False,department_spec_row
+2f87e2fa-d484-4f4d-9c5b-6fddeb760175,classic-woven-boxer,Classic Woven Boxer,form,underwear,COMING_SOON,True,True,True,True,"Warm White,Stone","S,M,L,XL",False,department_spec_row
+acae58e6-4bdf-45f8-8f61-9566c57581c7,everyday-trunk,Everyday Trunk,form,underwear,COMING_SOON,True,True,True,True,"Black,Muted Grey","S,M,L,XL",False,department_spec_row
+f4c531e6-d96d-4e72-bf15-18a1d3b85231,premium-boxer-brief,Premium Boxer Brief,form,underwear,COMING_SOON,True,True,True,True,"Black,Charcoal,Stone","S,M,L,XL",False,department_spec_row
+aaa53a08-bd86-41bb-81ae-d8dad99f95b9,premium-cotton-undershirt,Premium Cotton Undershirt,form,underwear,COMING_SOON,True,True,True,True,"Warm White,Black","S,M,L,XL",False,department_spec_row
+028d3495-24c3-446c-b228-20d660360dd9,body-moisturiser,Body Moisturiser,rituals,body-care,COMING_SOON,True,True,True,True,Matte Stone,250ml,False,department_spec_row; verified_ingredients_and_usage
+d5ac03d8-6286-414f-9da6-e542f27041a6,body-wash,Body Wash,rituals,body-care,COMING_SOON,True,True,True,True,Matte Stone,"250ml,500ml",False,department_spec_row; verified_ingredients_and_usage
+d57b0b77-394f-4db5-aebf-494c3a49f47e,daily-facial-cleanser,Daily Facial Cleanser,rituals,skincare,COMING_SOON,True,True,True,True,Matte Stone,"150ml,300ml",False,department_spec_row; verified_ingredients_and_usage
+03374120-0ba6-4387-a9ba-846f598bd788,deodorant,Deodorant,rituals,body-care,COMING_SOON,True,True,True,True,Matte Stone,75ml (Roll-on / Stick TBD),False,department_spec_row; verified_ingredients_and_usage
+e6a9aed0-d175-45d0-ab98-8ba59183af77,exfoliating-facial-treatment,Exfoliating Facial Treatment,rituals,skincare,COMING_SOON,True,True,True,True,Matte Stone,"50ml,100ml",False,department_spec_row; verified_ingredients_and_usage
+c575964f-2933-4544-aad1-3bc807f99faa,facial-serum,Facial Serum,rituals,skincare,COMING_SOON,True,True,True,True,Matte Stone,"30ml,50ml",False,department_spec_row; verified_ingredients_and_usage
+de60f114-7e9d-48d0-955b-84b08d214c13,finishing-pomade,Finishing Pomade,rituals,hair-styling,COMING_SOON,True,True,True,True,Matte Stone,75g,False,department_spec_row; verified_ingredients_and_usage
+ca768b94-bbfd-454f-b3c8-312797646214,fresh-eau-de-parfum,Fresh Eau de Parfum,rituals,fragrance,COMING_SOON,True,True,True,True,Smoked Glass,"50ml,100ml",False,department_spec_row; verified_ingredients_and_usage
+4300de78-2d00-488c-a1a9-a71fc3d29d28,hair-styling-cream,Hair Styling Cream,rituals,hair-styling,COMING_SOON,True,True,True,True,Matte Stone,100ml,False,department_spec_row; verified_ingredients_and_usage
+385f9639-77ce-49f9-acec-fecfdad9153d,hand-and-body-cleanser,Hand and Body Cleanser,rituals,body-care,COMING_SOON,True,True,True,True,Matte Stone,"300ml,500ml Refill",False,department_spec_row; verified_ingredients_and_usage
+576a144a-59e5-48e6-a5a6-03fb32c628f0,hydrating-face-moisturiser,Hydrating Face Moisturiser,rituals,skincare,COMING_SOON,True,True,True,True,Matte Stone,"50ml,100ml",False,department_spec_row; verified_ingredients_and_usage
+062448a5-503f-42f8-b3bd-233aef638bc4,matte-styling-clay,Matte Styling Clay,rituals,hair-styling,COMING_SOON,True,True,True,True,Matte Stone,"75g,150g",False,department_spec_row; verified_ingredients_and_usage
+03c7608e-aa61-4e1d-9f23-88bc1789fc48,multi-purpose-grooming-trimmer,Multi-Purpose Grooming Trimmer,rituals,grooming-tools,COMING_SOON,True,True,True,True,Matte Black,"Standard Kit,Pro Attachment Kit",False,department_spec_row; verified_ingredients_and_usage
+233ca92c-4a11-4e52-8141-403cac55dd21,precision-beard-trimmer,Precision Beard Trimmer,rituals,grooming-tools,COMING_SOON,True,True,True,True,Matte Black,"Standard Kit,Travel Case Kit",False,department_spec_row; verified_ingredients_and_usage
+a621112d-ffda-48e6-89bf-fcf74bb26230,professional-hair-trimmer,Professional Hair Trimmer,rituals,grooming-tools,COMING_SOON,True,True,True,True,Matte Black,Matte Black Edition,False,department_spec_row; verified_ingredients_and_usage
+a1d6571e-639f-4515-8029-633a84db6011,signature-eau-de-parfum,Signature Eau de Parfum,rituals,fragrance,COMING_SOON,True,True,True,True,Smoked Glass,"50ml,100ml",False,department_spec_row; verified_ingredients_and_usage
+3c670f64-8b79-481c-8f64-6e35e280c2ba,spf-facial-sunscreen,SPF Facial Sunscreen,rituals,skincare,COMING_SOON,True,True,True,True,Matte Stone,50ml,False,department_spec_row; verified_ingredients_and_usage
+3fb58120-a2e9-4b9a-a05e-8218c0297628,texture-spray,Texture Spray,rituals,hair-styling,COMING_SOON,True,True,True,True,Matte Stone,150ml,False,department_spec_row; verified_ingredients_and_usage
+7ad9bad0-050a-4ccd-91d7-5864c6479f65,travel-fragrance,Travel Fragrance,rituals,fragrance,COMING_SOON,True,True,True,True,Smoked Glass,"10ml,3x10ml Discovery Set",False,department_spec_row; verified_ingredients_and_usage
+22d6ba13-f83b-40c9-a570-e372f4c16c01,woody-eau-de-parfum,Woody Eau de Parfum,rituals,fragrance,COMING_SOON,True,True,True,True,Smoked Glass,"50ml,100ml",False,department_spec_row; verified_ingredients_and_usage

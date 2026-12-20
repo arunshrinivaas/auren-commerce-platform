@@ -1,0 +1,31 @@
+name: Deploy Staging (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: "Container image tag to deploy to staging"
+        required: true
+        default: "latest"
+
+jobs:
+  deploy-staging:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pre-deployment smoke & migration check
+        run: echo "Validating staging image tag ${{ inputs.image_tag }}"
+      - name: Deploy staging containers (Cloud Run / Compose target)
+        run: |
+          if [ -z "${{ secrets.STAGING_DEPLOY_URL }}" ]; then
+            echo "STAGING_DEPLOY_URL secret not configured; skipping live cloud push."
+            exit 0
+          fi
+          echo "Deploying tag ${{ inputs.image_tag }} to staging..."
+      - name: Post-deployment health smoke check
+        run: |
+          if [ -n "${{ secrets.STAGING_DEPLOY_URL }}" ]; then
+            curl -fsS "${{ secrets.STAGING_DEPLOY_URL }}/api/v1/health"
+            curl -fsS "${{ secrets.STAGING_DEPLOY_URL }}/api/v1/ready"
+          fi

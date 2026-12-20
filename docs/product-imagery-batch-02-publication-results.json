@@ -1,0 +1,141 @@
+{
+  "publication_id": "auren-batch-02-controlled-publication",
+  "batch": "BATCH-02",
+  "status": "CLOSED_8_OF_8_PUBLISHED",
+  "executed_at_utc": "2026-12-19T17:59:10Z",
+  "backup_path": "backend/backups/auren_commerce_pre_batch02_pub_20261219_175910.db",
+  "backup_integrity_check": "ok",
+  "counts_before": {
+    "products": 100,
+    "product_variants": 536,
+    "product_images": 81,
+    "non_concept_images": 50,
+    "concept_images": 31
+  },
+  "counts_after": {
+    "products": 100,
+    "product_variants": 536,
+    "product_images": 89,
+    "non_concept_images": 50,
+    "concept_images": 39
+  },
+  "inserted_count": 8,
+  "skipped_count": 0,
+  "inserted_rows": [
+    {
+      "id": "dd9898b3-4dbb-4794-a964-b3c8cbac2319",
+      "product_id": "e59bb0c9-9037-47df-9de7-c5670cf3a1bf",
+      "slug": "fine-merino-cardigan",
+      "sku": "AUR-KN-002-CHA-L",
+      "image_path": "/images/concepts/fine-merino-cardigan/front.jpg",
+      "color_name": "Charcoal",
+      "dimensions": "864x1152",
+      "sha256": "580b2f5faf1151b41ec93dad0290edeb1ce086d879ae3cb51f40e6a553c84f49",
+      "alt_text": "AUREN Fine Merino Cardigan in Charcoal — Front view"
+    },
+    {
+      "id": "31f8ba7b-6b7f-49bd-90e0-48e8b0abcffe",
+      "product_id": "1d78748d-ab16-4d24-a2a9-90fef4949996",
+      "slug": "merino-sleeveless-vest",
+      "sku": "AUR-KN-004-CHA-L",
+      "image_path": "/images/concepts/merino-sleeveless-vest/front.jpg",
+      "color_name": "Charcoal",
+      "dimensions": "864x1152",
+      "sha256": "235b5eb76e533e83553fc24c697b30f61e945307d6f44fbb8919de74fc7debe1",
+      "alt_text": "AUREN Merino Sleeveless Vest in Charcoal — Front view"
+    },
+    {
+      "id": "ff6bb987-835a-47a6-8f8d-d8c67132d583",
+      "product_id": "3521ef17-44e5-43c8-a193-ea172f2f5ceb",
+      "slug": "ribbed-fisherman-rollneck",
+      "sku": "AUR-KN-003-CHA-L",
+      "image_path": "/images/concepts/ribbed-fisherman-rollneck/front.jpg",
+      "color_name": "Charcoal",
+      "dimensions": "864x1152",
+      "sha256": "42a7865e6e7dc6f1629c51103427a8eeb29d443a7c9e842c8683be535276f50f",
+      "alt_text": "AUREN Ribbed Fisherman Rollneck in Charcoal — Front view"
+    },
+    {
+      "id": "85811508-4e50-40c6-9973-6f7bf544101e",
+      "product_id": "f4230fa3-0f8e-47a4-8995-edf6f5d19b3b",
+      "slug": "technical-waxed-field-jacket",
+      "sku": "AUR-OW-004-BLA-L",
+      "image_path": "/images/concepts/technical-waxed-field-jacket/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "sha256": "2bbcfaed6ac6a67b6716e52f29ed4b7dddb10bc88edaf1acae9cdcbc1638ac18",
+      "alt_text": "AUREN Technical Waxed Field Jacket in Black — Front view"
+    },
+    {
+      "id": "a4cde1e5-3212-4edc-adf6-11d300a8493a",
+      "product_id": "d56b914e-a296-4b11-b408-f95cc8b215c4",
+      "slug": "unstructured-wool-blazer",
+      "sku": "AUR-OW-005-CHA-L",
+      "image_path": "/images/concepts/unstructured-wool-blazer/front.jpg",
+      "color_name": "Charcoal",
+      "dimensions": "864x1152",
+      "sha256": "1c01bbd6b3be37e50a89f687c596b26f0da13cd54bbaddc4fcda5ca6641f99d0",
+      "alt_text": "AUREN Unstructured Wool Blazer in Charcoal — Front view"
+    },
+    {
+      "id": "105eeb7c-bd9d-43ff-8c03-a82880618846",
+      "product_id": "7cc1bb3b-332d-4b18-8a47-6ad313a256e1",
+      "slug": "leather-chelsea-boot",
+      "sku": "AUR-FW-BOT-001-BLA-UK10",
+      "image_path": "/images/concepts/leather-chelsea-boot/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "sha256": "5030e3364036a3a498ecf1fe409b8cc6170bec163f75ccd0839a096ac83631ab",
+      "alt_text": "AUREN Leather Chelsea Boot in Black — Front view"
+    },
+    {
+      "id": "296fd445-945c-4bdc-a067-540fd2f1d4e2",
+      "product_id": "e7a4ce4e-a24e-49ef-84d7-65b7a0553b1d",
+      "slug": "minimal-leather-sandal",
+      "sku": "AUR-FW-SND-001-BLA-UK10",
+      "image_path": "/images/concepts/minimal-leather-sandal/front.jpg",
+      "color_name": "Black",
+      "dimensions": "864x1152",
+      "sha256": "9721ddc2bbbce92c9a2f2db95a897333fe5acd2ebf58b72c265fa5cb111502c5",
+      "alt_text": "AUREN Minimal Leather Sandal in Black — Front view"
+    },
+    {
+      "id": "a2eb4721-8a8a-4e91-a576-c9a37cb20423",
+      "product_id": "5ed5b260-4282-4918-b68a-de44a571c4ca",
+      "slug": "suede-chukka-boot",
+      "sku": "AUR-FW-BOT-002-CHA-UK10",
+      "image_path": "/images/concepts/suede-chukka-boot/front.jpg",
+      "color_name": "Charcoal",
+      "dimensions": "864x1152",
+      "sha256": "1d8a9f3f578dbc1e7b11ba9deedb4a4e644fe7db70730ed71f1fcb4d7be9eca1",
+      "alt_text": "AUREN Suede Chukka Boot in Charcoal — Front view"
+    }
+  ],
+  "verification": {
+    "sqlite_integrity_check": "ok",
+    "sqlite_foreign_key_issues": 0,
+    "duplicate_product_image_paths": 0,
+    "multiple_primary_images_per_product": 0,
+    "batch_02_api_products_verified": 8,
+    "batch_01_preserved": 8,
+    "listings_verified": {
+      "footwear": 10,
+      "outerwear": 5,
+      "knitwear": 5,
+      "ready_to_ship": 10
+    },
+    "backend_pytest": {
+      "files": [
+        "tests/test_catalogue_100.py",
+        "tests/test_catalogue_60.py",
+        "tests/test_commerce_api.py",
+        "tests/test_merchandising_m17_1.py"
+      ],
+      "passed": 13,
+      "failed": 0
+    },
+    "frontend_typecheck": { "command": "npx tsc --noEmit", "exit_code": 0 },
+    "frontend_lint": { "command": "npm run lint", "errors": 0, "warnings": 13 },
+    "frontend_build": { "command": "npm run build", "exit_code": 0 }
+  }
+}

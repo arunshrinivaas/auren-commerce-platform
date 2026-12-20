@@ -1,0 +1,56 @@
+{
+  "audit_id": "auren-scarf-independent-qa",
+  "audit_mode": "read_only",
+  "product": {
+    "product_id": "fba32841-4613-4a08-a1ec-fdc1ff57507c",
+    "name": "Fine Merino Scarf",
+    "slug": "fine-merino-scarf",
+    "sku": "AUR-AC-003-CHA-OS",
+    "primary_colour": "Charcoal",
+    "color_hex": "#363634",
+    "material": "Brushed extra-fine merino"
+  },
+  "contact_sheet": {
+    "path": "docs/product-imagery-scarf-comparison-contact-sheet.jpg",
+    "dimensions": "1872x1336",
+    "file_bytes": 428683
+  },
+  "original_asset": {
+    "path": "frontend/public/images/concepts/fine-merino-scarf/front.jpg",
+    "dimensions": "864x1152",
+    "file_bytes": 551304,
+    "sha256": "9c3790af62514cb3aff462feda12857aea01603735b940360418035ae8a6f980",
+    "prior_qa_status": "GENERATED_PENDING_REVIEW",
+    "prior_hold_reasons": [
+      "Subtle tonal herringbone twill weave",
+      "Short micro-fringe ends instead of clean selvedge/hemmed finish"
+    ]
+  },
+  "candidate_asset": {
+    "path": "frontend/public/images/concepts/fine-merino-scarf/front-candidate.jpg",
+    "format": "JPEG",
+    "dimensions": "864x1152",
+    "file_bytes": 310137,
+    "sha256": "bbe0973554b79b8e7e8829ced1a2050738c002f02310e8b21225abffa070065e"
+  },
+  "independent_qa_status": "APPROVED_FOR_CATALOGUE",
+  "verification_checks": {
+    "1_charcoal_colour_accuracy": "pass",
+    "2_plain_weave_brushed_merino_surface": "pass",
+    "3_no_herringbone_twill_or_chevron": "pass",
+    "4_clean_selvedge_edges": "pass",
+    "5_no_fringe_or_tassels": "pass",
+    "6_realistic_construction_and_proportions": "pass",
+    "7_auren_visual_consistency": "pass",
+    "8_no_text_branding_watermark_or_artefacts": "pass"
+  },
+  "side_by_side_findings": "Side-by-side pixel inspection confirms the candidate resolves both prior defects: the diagonal herringbone twill weave is replaced by a uniform plain-weave brushed merino surface, and the short eyelash micro-fringe is replaced by clean selvedge side edges and neat flat-hemmed ends.",
+  "boundaries_verified": {
+    "database_modified": false,
+    "original_overwritten": false,
+    "candidate_overwritten": false,
+    "batch_02_started": false,
+    "total_product_images_in_db": 80,
+    "scarf_product_images_in_db": 0
+  }
+}

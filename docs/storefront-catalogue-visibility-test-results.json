@@ -1,0 +1,56 @@
+{
+  "fix_id": "auren-storefront-catalogue-visibility-and-layout-fix",
+  "date": "2026-12-19",
+  "department_counts": {
+    "clothing": { "total": 35, "ready_to_ship": 10, "by_enquiry": 25 },
+    "accessories": { "total": 30, "ready_to_ship": 0, "by_enquiry": 30 },
+    "rituals": { "total": 20, "ready_to_ship": 0, "by_enquiry": 20 },
+    "footwear": { "total": 10, "ready_to_ship": 0, "by_enquiry": 10 },
+    "form": { "total": 5, "ready_to_ship": 0, "by_enquiry": 5 },
+    "total_active": 100
+  },
+  "files_changed": [
+    "frontend/app/category/[slug]/page.tsx",
+    "frontend/app/shop/page.tsx",
+    "frontend/app/layout.tsx",
+    "frontend/components/shared/MediaFrame.tsx",
+    "frontend/e2e/storefront-visibility-and-layout.spec.ts"
+  ],
+  "tests": {
+    "backend_pytest": {
+      "files": [
+        "tests/test_catalogue_100.py",
+        "tests/test_catalogue_60.py",
+        "tests/test_commerce_api.py",
+        "tests/test_merchandising_m17_1.py"
+      ],
+      "passed": 13,
+      "failed": 0
+    },
+    "frontend_typecheck": { "command": "npx tsc --noEmit", "exit_code": 0 },
+    "frontend_lint": { "command": "npm run lint", "errors": 0, "warnings": 13 },
+    "frontend_build": { "command": "npm run build", "exit_code": 0 },
+    "playwright_e2e": {
+      "file": "frontend/e2e/storefront-visibility-and-layout.spec.ts",
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "layout_centering_verified_viewports": [
+    { "width": 1440, "height": 900, "overflow_x": false, "left": 0, "right": 0 },
+    { "width": 1536, "height": 900, "overflow_x": false, "left": 0, "right": 0 },
+    { "width": 1920, "height": 1080, "overflow_x": false, "left": 80, "right": 80 },
+    { "width": 768, "height": 1024, "overflow_x": false },
+    { "width": 390, "height": 844, "overflow_x": false }
+  ],
+  "screenshots": [
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/repro_port3000_footwear_1536.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/fixed_footwear_1536.png"
+  ],
+  "boundaries_verified": {
+    "image_generation_run": false,
+    "database_modified": false,
+    "batch_01_preserved": true,
+    "unapproved_batch_02_published": false
+  }
+}

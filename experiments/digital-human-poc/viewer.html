@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUREN Digital Human POC — Meta MHR Three.js Viewer</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #f5f1ea;
+        color: #1c1917;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 20px;
+        background: #fff;
+        border-bottom: 1px solid #e7e5e4;
+        font-size: 13px;
+      }
+      #controls {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      button, select {
+        padding: 6px 10px;
+        border: 1px solid #d6d3d1;
+        border-radius: 6px;
+        background: #fff;
+        cursor: pointer;
+        font-size: 12px;
+      }
+      button.active {
+        background: #1c1917;
+        color: #fff;
+        border-color: #1c1917;
+      }
+      #canvas-wrap {
+        flex: 1;
+        position: relative;
+      }
+      #hud {
+        position: absolute;
+        left: 16px;
+        top: 16px;
+        background: rgba(255, 255, 255, 0.92);
+        padding: 10px 14px;
+        border-radius: 8px;
+        border: 1px solid #e7e5e4;
+        font-size: 12px;
+        line-height: 1.5;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/frontend/node_modules/three/build/three.module.js",
+          "three/addons/": "/frontend/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <strong>AUREN Digital Human POC</strong> · Meta MHR (LOD 1 · 18,439 vertices)
+      </div>
+      <div id="controls">
+        <span>Complexion:</span>
+        <button data-hex="#e2bfa7" class="swatch">Fair Neutral</button>
+        <button data-hex="#c89673" class="swatch active">Warm Medium</button>
+        <button data-hex="#a7714e" class="swatch">Warm Tan</button>
+        <button data-hex="#6d432b" class="swatch">Deep Espresso</button>
+        <button id="rotate-btn">Rotate 45°</button>
+        <button id="wireframe-btn">Wireframe</button>
+      </div>
+    </header>
+    <div id="canvas-wrap">
+      <div id="hud">Loading Meta MHR GLB mesh...</div>
+    </div>
+
+    <script type="module">
+      import * as THREE from "three";
+      import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+      import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+      const wrap = document.getElementById("canvas-wrap");
+      const hud = document.getElementById("hud");
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color("#f5f1ea");
+
+      const camera = new THREE.PerspectiveCamera(36, wrap.clientWidth / wrap.clientHeight, 0.05, 20);
+      camera.position.set(0, 1.05, 2.75);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+      renderer.setSize(wrap.clientWidth, wrap.clientHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      wrap.appendChild(renderer.domElement);
+
+      const controls = new OrbitControls(camera, renderer.domElement);
+      controls.target.set(0, 0.9, 0);
+      controls.update();
+
+      scene.add(new THREE.HemisphereLight("#fffaf0", "#cfc6b8", 1.2));
+      const key = new THREE.DirectionalLight("#fff6eb", 1.4);
+      key.position.set(2.2, 3.5, 2.5);
+      scene.add(key);
+      const rim = new THREE.DirectionalLight("#dce6f5", 0.7);
+      rim.position.set(-2.5, 2.0, -2.0);
+      scene.add(rim);
+
+      const floor = new THREE.Mesh(
+        new THREE.CircleGeometry(1.2, 48),
+        new THREE.MeshStandardMaterial({ color: "#ebe4d8", roughness: 0.9 })
+      );
+      floor.rotation.x = -Math.PI / 2;
+      scene.add(floor);
+
+      let loadedRoot = null;
+      const materials = [];
+
+      const params = new URLSearchParams(window.location.search);
+      const glbUrl = params.get("glb") || "./output/mhr_reconstructed_human.glb";
+
+      const loader = new GLTFLoader();
+      loader.load(
+        glbUrl,
+        (gltf) => {
+          loadedRoot = gltf.scene;
+          let vertCount = 0;
+          loadedRoot.traverse((obj) => {
+            if (obj.isMesh) {
+              vertCount += obj.geometry.attributes.position.count;
+              obj.geometry.computeVertexNormals();
+              if (obj.material) materials.push(obj.material);
+            }
+          });
+          scene.add(loadedRoot);
+          hud.innerHTML = `<strong>Loaded MHR GLB</strong><br/>Vertices: ${vertCount.toLocaleString()}<br/>Yaw: <span id="yaw-val">0°</span>`;
+        },
+        undefined,
+        (err) => {
+          hud.textContent = "Failed to load GLB: " + err;
+        }
+      );
+
+      document.querySelectorAll(".swatch").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".swatch").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const hex = btn.getAttribute("data-hex");
+          materials.forEach((m) => m.color.set(hex));
+        });
+      });
+
+      let yawDeg = 0;
+      document.getElementById("rotate-btn").addEventListener("click", () => {
+        if (!loadedRoot) return;
+        yawDeg = (yawDeg + 45) % 360;
+        loadedRoot.rotation.y = (yawDeg * Math.PI) / 180;
+        const yEl = document.getElementById("yaw-val");
+        if (yEl) yEl.textContent = `${yawDeg}°`;
+      });
+
+      let wire = false;
+      document.getElementById("wireframe-btn").addEventListener("click", () => {
+        wire = !wire;
+        materials.forEach((m) => (m.wireframe = wire));
+      });
+
+      function animate() {
+        requestAnimationFrame(animate);
+        controls.update();
+        renderer.render(scene, camera);
+      }
+      animate();
+    </script>
+  </body>
+</html>

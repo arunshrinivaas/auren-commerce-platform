@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+  --auren-warm-white: #F7F6F3;
+  --auren-stone: #EAE8E2;
+  --auren-charcoal: #252522;
+  --auren-muted-grey: #888780;
+  --auren-burgundy: #792F36;
+  --auren-black: #111111;
+  --auren-gutter: clamp(16px, 2.25vw, 48px);
+}
+
+@theme inline {
+  --color-warm-white: var(--auren-warm-white);
+  --color-stone: var(--auren-stone);
+  --color-charcoal: var(--auren-charcoal);
+  --color-muted-grey: var(--auren-muted-grey);
+  --color-burgundy: var(--auren-burgundy);
+  --color-primary-black: var(--auren-black);
+  --font-sans: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--auren-warm-white);
+  color: var(--auren-charcoal);
+  font-family: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--auren-charcoal);
+  color: var(--auren-warm-white);
+}
+
+/* Fluid Container System */
+@layer components {
+  .auren-container,
+  .auren-container-editorial {
+    width: 100%;
+    max-width: none;
+    margin-inline: auto;
+    padding-inline: var(--auren-gutter);
+  }
+
+  .auren-section {
+    padding-block: clamp(2.5rem, 5vw, 5.25rem);
+  }
+
+  .auren-page-py {
+    padding-block: clamp(2rem, 4vw, 4rem);
+  }
+
+  /* Fluid Typography Scale */
+  .auren-display {
+    font-size: clamp(2.125rem, 1.5rem + 2.4vw, 3.75rem);
+    line-height: 1.06;
+    letter-spacing: -0.025em;
+  }
+
+  .auren-h1 {
+    font-size: clamp(1.625rem, 1.25rem + 1.4vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+  }
+
+  .auren-h2 {
+    font-size: clamp(1.375rem, 1.15rem + 0.9vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .auren-header-nav {
+    display: none;
+    align-items: center;
+    gap: clamp(0.85rem, 1.35vw, 1.85rem);
+  }
+
+  @media (min-width: 1024px) {
+    .auren-header-nav {
+      display: flex;
+    }
+  }
+
+  .auren-hero-frame {
+    aspect-ratio: 4 / 3;
+    max-height: 78vh;
+  }
+
+  @media (min-width: 1024px) {
+    .auren-hero-frame {
+      aspect-ratio: 16 / 11;
+      max-height: 760px;
+    }
+  }
+
+  /* Adaptive Product Grids */
+  .auren-product-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    column-gap: clamp(0.875rem, 1.8vw, 1.75rem);
+    row-gap: clamp(2rem, 3.5vw, 3.25rem);
+  }
+
+  @media (min-width: 400px) {
+    .auren-product-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 900px) {
+    .auren-product-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1200px) {
+    .auren-product-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1536px) {
+    .auren-product-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 2048px) {
+    .auren-product-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+  }
+
+  /* 4-Item Showcase Grid (e.g. Homepage New Arrivals) */
+  .auren-product-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    column-gap: clamp(0.875rem, 1.8vw, 1.75rem);
+    row-gap: clamp(2rem, 3.5vw, 3rem);
+  }
+
+  @media (min-width: 400px) {
+    .auren-product-grid-4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .auren-product-grid-4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}

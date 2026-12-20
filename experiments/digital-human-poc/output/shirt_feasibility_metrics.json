@@ -1,0 +1,23 @@
+{
+  "shirt_spec": {
+    "sku": "AUR-SH-002-STO-L",
+    "product_name": "Stand Collar Twill Shirt",
+    "color_name": "Stone",
+    "color_hex": "#d8d2c6",
+    "fabric": "100% brushed cotton twill (~210 gsm)",
+    "size": "L",
+    "garment_chest_cm": 114.0,
+    "garment_waist_cm": 108.0,
+    "garment_hem_cm": 112.0,
+    "shoulder_seam_cm": 47.5,
+    "back_length_cm": 74.0,
+    "collar_circ_cm": 41.5
+  },
+  "shirt_vertices": 1440,
+  "shirt_faces": 2784,
+  "pre_relaxation_penetrations": 239,
+  "post_relaxation_penetrations": 18,
+  "mean_clearance_mm": 17.51,
+  "shirt_glb_bytes": 51700,
+  "combined_glb_bytes": 937832
+}

@@ -1,0 +1,271 @@
+{
+  "batch_id": "BATCH-01",
+  "audit_date": "2026-12-19",
+  "db_integrity_check": {
+    "products_count": 100,
+    "product_variants_count": 536,
+    "product_images_count": 73,
+    "approved_product_images_count": 50,
+    "db_modified": false
+  },
+  "rate_limits_or_failures": [],
+  "items": [
+    {
+      "product_id": "7d73cd58-067c-4050-a60a-24b26f269665",
+      "slug": "architectural-leather-tote",
+      "primary_sku": "AUR-AC-002-BLA-OS",
+      "product_name": "Architectural Leather Tote",
+      "department": "AUREN Clothing",
+      "category": "Accessories",
+      "primary_colorway": "Black",
+      "all_colorways": [
+        "Black",
+        "Charcoal"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Full-grain calfskin/bridle leather [Spec PENDING APPROVAL]. Packaging direction: Cotton dust bag + rigid shipper.",
+      "brief": "Architectural Leather Tote (AUREN Clothing / Accessories). Primary colourway: Black (all colourways: Black, Charcoal). Material/Spec: Proposed specification (pending supplier & lab approval): Full-grain calfskin/bridle leather [Spec PENDING APPROVAL]. Packaging direction: Cotton dust bag + rigid shipper. Design: Structured full-grain leather tote with internal zip pocket and bridle handles. Daily work & travel carryall without loud logos. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/architectural_leather_tote_front_1797683852776.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/architectural-leather-tote/front.jpg",
+      "public_image_path": "/images/concepts/architectural-leather-tote/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 556927,
+      "sha256_prefix": "d220d00bde361156",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "7d73cd58-067c-4050-a60a-24b26f269665",
+        "image_path": "/images/concepts/architectural-leather-tote/front.jpg",
+        "color_name": "Black",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Architectural Leather Tote \u2014 Black front view"
+      }
+    },
+    {
+      "product_id": "fba32841-4613-4a08-a1ec-fdc1ff57507c",
+      "slug": "fine-merino-scarf",
+      "primary_sku": "AUR-AC-003-CHA-OS",
+      "product_name": "Fine Merino Scarf",
+      "department": "AUREN Clothing",
+      "category": "Accessories",
+      "primary_colorway": "Charcoal",
+      "all_colorways": [
+        "Charcoal",
+        "Oxblood",
+        "Stone"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Brushed extra-fine merino [Dimensions & GSM PENDING APPROVAL]. Packaging direction: Rigid gift sleeve.",
+      "brief": "Fine Merino Scarf (AUREN Clothing / Accessories). Primary colourway: Charcoal (all colourways: Charcoal, Oxblood, Stone). Material/Spec: Proposed specification (pending supplier & lab approval): Brushed extra-fine merino [Dimensions & GSM PENDING APPROVAL]. Packaging direction: Rigid gift sleeve. Design: Generous brushed merino scarf with clean selvedge edges. Accessible gifting & winter layering essential. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/fine_merino_scarf_front_1797683854831.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/fine-merino-scarf/front.jpg",
+      "public_image_path": "/images/concepts/fine-merino-scarf/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 551304,
+      "sha256_prefix": "9c3790af62514cb3",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "fba32841-4613-4a08-a1ec-fdc1ff57507c",
+        "image_path": "/images/concepts/fine-merino-scarf/front.jpg",
+        "color_name": "Charcoal",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Fine Merino Scarf \u2014 Charcoal front view"
+      }
+    },
+    {
+      "product_id": "d6b3888d-d6e0-41ef-aacf-0c660f5ce7c0",
+      "slug": "minimal-cardholder",
+      "primary_sku": "AUR-AC-005-BLA-OS",
+      "product_name": "Minimal Cardholder",
+      "department": "AUREN Clothing",
+      "category": "Accessories",
+      "primary_colorway": "Black",
+      "all_colorways": [
+        "Black",
+        "Oxblood"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Vegetable-tanned calfskin [Spec PENDING APPROVAL]. Packaging direction: Rigid drawer box + cotton pouch.",
+      "brief": "Minimal Cardholder (AUREN Clothing / Accessories). Primary colourway: Black (all colourways: Black, Oxblood). Material/Spec: Proposed specification (pending supplier & lab approval): Vegetable-tanned calfskin [Spec PENDING APPROVAL]. Packaging direction: Rigid drawer box + cotton pouch. Design: Four-slot vegetable-tanned leather cardholder with hand-painted edges. Slim everyday pocket carry & entry-level gifting SKU. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/minimal_cardholder_front_1797683855664.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/minimal-cardholder/front.jpg",
+      "public_image_path": "/images/concepts/minimal-cardholder/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 615333,
+      "sha256_prefix": "ad155ad4ba11b138",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "d6b3888d-d6e0-41ef-aacf-0c660f5ce7c0",
+        "image_path": "/images/concepts/minimal-cardholder/front.jpg",
+        "color_name": "Black",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Minimal Cardholder \u2014 Black front view"
+      }
+    },
+    {
+      "product_id": "69ef2b96-92a7-463b-a001-260004100843",
+      "slug": "structured-wool-cap",
+      "primary_sku": "AUR-AC-004-BLA-OS",
+      "product_name": "Structured Wool Cap",
+      "department": "AUREN Clothing",
+      "category": "Accessories",
+      "primary_colorway": "Black",
+      "all_colorways": [
+        "Black",
+        "Charcoal"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Wool melton & cotton sweatband [Spec PENDING APPROVAL]. Packaging direction: Recycled kraft box.",
+      "brief": "Structured Wool Cap (AUREN Clothing / Accessories). Primary colourway: Black (all colourways: Black, Charcoal). Material/Spec: Proposed specification (pending supplier & lab approval): Wool melton & cotton sweatband [Spec PENDING APPROVAL]. Packaging direction: Recycled kraft box. Design: Six-panel melton wool cap with tonal leather strap and brushed steel clasp. Clean tonal headwear in tailored outerwear cloth. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/structured_wool_cap_front_1797683853650.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/structured-wool-cap/front.jpg",
+      "public_image_path": "/images/concepts/structured-wool-cap/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 482939,
+      "sha256_prefix": "26a09d392b929ee6",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "69ef2b96-92a7-463b-a001-260004100843",
+        "image_path": "/images/concepts/structured-wool-cap/front.jpg",
+        "color_name": "Black",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Structured Wool Cap \u2014 Black front view"
+      }
+    },
+    {
+      "product_id": "1fd68d32-2129-4efd-9040-ba266843357f",
+      "slug": "ecru-bull-denim-jean",
+      "primary_sku": "AUR-DN-003-STO-28",
+      "product_name": "Ecru Bull Denim Jean",
+      "department": "AUREN Clothing",
+      "category": "Denim",
+      "primary_colorway": "Stone",
+      "all_colorways": [
+        "Stone",
+        "Warm White"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Heavy cotton bull denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap.",
+      "brief": "Ecru Bull Denim Jean (AUREN Clothing / Denim). Primary colourway: Stone (all colourways: Stone, Warm White). Material/Spec: Proposed specification (pending supplier & lab approval): Heavy cotton bull denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap. Design: Straight-leg jean in architectural ecru bull denim with nickel hardware. Undyed-look warm-neutral five-pocket jean. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/ecru_bull_denim_jean_aur_dn_003_sto_28_1797683903026.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/ecru-bull-denim-jean/front.jpg",
+      "public_image_path": "/images/concepts/ecru-bull-denim-jean/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 476335,
+      "sha256_prefix": "3d3ec358ea1352f5",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "1fd68d32-2129-4efd-9040-ba266843357f",
+        "image_path": "/images/concepts/ecru-bull-denim-jean/front.jpg",
+        "color_name": "Stone",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Ecru Bull Denim Jean \u2014 Stone front view"
+      }
+    },
+    {
+      "product_id": "bac10b81-b2eb-4988-8ff6-242a2da97b9e",
+      "slug": "pleated-wide-denim-trouser",
+      "primary_sku": "AUR-DN-004-BLA-28",
+      "product_name": "Pleated Wide Denim Trouser",
+      "department": "AUREN Clothing",
+      "category": "Denim",
+      "primary_colorway": "Black",
+      "all_colorways": [
+        "Black",
+        "Muted Grey"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Midweight cotton denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap.",
+      "brief": "Pleated Wide Denim Trouser (AUREN Clothing / Denim). Primary colourway: Black (all colourways: Black, Muted Grey). Material/Spec: Proposed specification (pending supplier & lab approval): Midweight cotton denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap. Design: Wide-leg trouser-cut denim with front pleats and slash pockets. Tailored-hybrid denim for editorial silhouettes. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/auren_pleated_wide_denim_trouser_black_1797683920707.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/pleated-wide-denim-trouser/front.jpg",
+      "public_image_path": "/images/concepts/pleated-wide-denim-trouser/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 465863,
+      "sha256_prefix": "4e08f49486a5c174",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "bac10b81-b2eb-4988-8ff6-242a2da97b9e",
+        "image_path": "/images/concepts/pleated-wide-denim-trouser/front.jpg",
+        "color_name": "Black",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Pleated Wide Denim Trouser \u2014 Black front view"
+      }
+    },
+    {
+      "product_id": "813d3503-f339-4633-bebe-c290e6a775cc",
+      "slug": "raw-rinse-cropped-jean",
+      "primary_sku": "AUR-DN-005-BLA-28",
+      "product_name": "Raw Rinse Cropped Jean",
+      "department": "AUREN Clothing",
+      "category": "Denim",
+      "primary_colorway": "Black",
+      "all_colorways": [
+        "Black",
+        "Charcoal"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Raw-rinse cotton denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap.",
+      "brief": "Raw Rinse Cropped Jean (AUREN Clothing / Denim). Primary colourway: Black (all colourways: Black, Charcoal). Material/Spec: Proposed specification (pending supplier & lab approval): Raw-rinse cotton denim [oz weight PENDING APPROVAL]. Packaging direction: Recycled kraft denim wrap. Design: Five-pocket cropped straight jean with minimalist tonal hardware. Ankle-grazing straight jean for minimalist footwear pairing. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/aur_dn_005_bla_28_raw_rinse_cropped_jean_1797683903202.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/raw-rinse-cropped-jean/front.jpg",
+      "public_image_path": "/images/concepts/raw-rinse-cropped-jean/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 474947,
+      "sha256_prefix": "bd1b7eacae66e859",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "813d3503-f339-4633-bebe-c290e6a775cc",
+        "image_path": "/images/concepts/raw-rinse-cropped-jean/front.jpg",
+        "color_name": "Black",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Raw Rinse Cropped Jean \u2014 Black front view"
+      }
+    },
+    {
+      "product_id": "9fafa400-da31-4451-8105-8c447916642a",
+      "slug": "cashmere-blend-polo-knit",
+      "primary_sku": "AUR-KN-005-BLA-L",
+      "product_name": "Cashmere-Blend Polo Knit",
+      "department": "AUREN Clothing",
+      "category": "Knitwear",
+      "primary_colorway": "Black",
+      "all_colorways": [
+        "Black",
+        "Stone"
+      ],
+      "material": "Proposed specification (pending supplier & lab approval): Cashmere/merino blend [Blend % PENDING APPROVAL]. Packaging direction: Recycled cotton dust bag.",
+      "brief": "Cashmere-Blend Polo Knit (AUREN Clothing / Knitwear). Primary colourway: Black (all colourways: Black, Stone). Material/Spec: Proposed specification (pending supplier & lab approval): Cashmere/merino blend [Blend % PENDING APPROVAL]. Packaging direction: Recycled cotton dust bag. Design: Fine-gauge open-collar knit polo with ribbed hem and cuffs. Elevated open-collar knitwear for evening & travel. Visual direction: Editorial on-model studio front + angle + detail; warm neutral studio background (#F2EFE9), soft natural directional lighting, crisp material texture, no text or watermarks.",
+      "source_artifact": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/auren_cashmere_polo_knit_black_1797683901809.jpg",
+      "destination_file": "/Users/arun/Documents/Projects/AUREN - ECommerce/frontend/public/images/concepts/cashmere-blend-polo-knit/front.jpg",
+      "public_image_path": "/images/concepts/cashmere-blend-polo-knit/front.jpg",
+      "format": "JPEG",
+      "dimensions": "864x1152",
+      "size_bytes": 506247,
+      "sha256_prefix": "c380b0d822619d88",
+      "review_status": "GENERATED_PENDING_REVIEW",
+      "proposed_db_mapping": {
+        "table": "product_images",
+        "product_id": "9fafa400-da31-4451-8105-8c447916642a",
+        "image_path": "/images/concepts/cashmere-blend-polo-knit/front.jpg",
+        "color_name": "Black",
+        "is_primary": true,
+        "display_order": 0,
+        "alt_text": "Cashmere-Blend Polo Knit \u2014 Black front view"
+      }
+    }
+  ]
+}

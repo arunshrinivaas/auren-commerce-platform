@@ -1,0 +1,55 @@
+{
+  "audit_id": "auren-responsive-storefront-layout-verification",
+  "date": "2026-12-19",
+  "viewports_tested": [
+    { "width": 2048, "height": 1280, "header_lr": [144, 144], "main_container_lr": [144, 144], "grid_lr": [200, 200], "footer_lr": [144, 144], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 1920, "height": 1080, "header_lr": [80, 80], "main_container_lr": [80, 80], "grid_lr": [136, 136], "footer_lr": [80, 80], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 1600, "height": 900, "header_lr": [0, 0], "main_container_lr": [0, 0], "grid_lr": [48, 48], "footer_lr": [0, 0], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 1440, "height": 900, "header_lr": [0, 0], "main_container_lr": [0, 0], "grid_lr": [43, 43], "footer_lr": [0, 0], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 1366, "height": 768, "header_lr": [0, 0], "main_container_lr": [0, 0], "grid_lr": [41, 41], "footer_lr": [0, 0], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 1024, "height": 768, "header_lr": [0, 0], "main_container_lr": [0, 0], "grid_lr": [31, 31], "footer_lr": [0, 0], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 768, "height": 1024, "header_lr": [0, 0], "main_container_lr": [0, 0], "grid_lr": [23, 23], "footer_lr": [0, 0], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 390, "height": 844, "header_lr": [0, 0], "main_container_lr": [0, 0], "grid_lr": [16, 16], "footer_lr": [0, 0], "max_asymmetry_px": 0, "overflow_x": false },
+    { "width": 375, "height": 812, "header_lr": [0, 0], "main_container_lr": [0, 0], "grid_lr": [16, 16], "footer_lr": [0, 0], "max_asymmetry_px": 0, "overflow_x": false }
+  ],
+  "routes_tested": [
+    "/",
+    "/shop",
+    "/shop?department=clothing",
+    "/shop?department=footwear",
+    "/shop?department=accessories",
+    "/shop?department=rituals",
+    "/shop?department=form",
+    "/products/minimal-leather-sandal"
+  ],
+  "files_changed": [
+    "frontend/e2e/responsive-storefront-alignment.spec.ts",
+    "frontend/e2e/storefront-visibility-and-layout.spec.ts",
+    "docs/responsive-storefront-layout-audit.md",
+    "docs/responsive-storefront-layout-fix-report.md",
+    "docs/responsive-storefront-layout-test-results.json"
+  ],
+  "tests": {
+    "frontend_typecheck": { "command": "npx tsc --noEmit", "exit_code": 0 },
+    "frontend_lint": { "command": "npm run lint", "errors": 0, "warnings": 13 },
+    "playwright_responsive_alignment": {
+      "file": "frontend/e2e/responsive-storefront-alignment.spec.ts",
+      "passed": 9,
+      "failed": 0
+    },
+    "playwright_visibility_and_layout": {
+      "file": "frontend/e2e/storefront-visibility-and-layout.spec.ts",
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "screenshots": [
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/before_2048__.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/before_2048__shop_department_footwear.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/layout_verified_footwear_2048x1280.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/layout_verified_footwear_1536x900.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/layout_verified_footwear_1440x900.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/layout_verified_footwear_768x1024.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/layout_verified_footwear_390x844.png"
+  ]
+}

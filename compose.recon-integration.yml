@@ -1,0 +1,38 @@
+services:
+  backend:
+    container_name: auren-backend
+    hostname: auren-backend
+    environment:
+      ENVIRONMENT: development
+      OBJECT_STORAGE_BACKEND: local
+      AUREN_DEMO_FAULT_INJECTION_ENABLED: "true"
+      RECON_KAFKA_ENABLED: "true"
+      RECON_KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      RECON_KAFKA_CLIENT_ID: auren-commerce-outbox
+      RECON_SERVICE_TOKEN: ${RECON_SERVICE_TOKEN:-local_auren_recon_service_token_482}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-local_auren_dev_jwt_secret_key_32chars_min}
+      AUREN_MEASUREMENT_KEY: ${AUREN_MEASUREMENT_KEY:-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=}
+      UVICORN_WORKERS: "1"
+    networks:
+      - auren-internal
+      - recon-auren-shared
+
+  frontend:
+    container_name: auren-frontend
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: http://127.0.0.1:18000
+    environment:
+      BACKEND_URL: http://auren-backend:8000
+      BACKEND_API_URL: http://auren-backend:8000
+      NEXT_PUBLIC_API_URL: http://127.0.0.1:18000
+      NEXT_PUBLIC_API_BASE_URL: http://127.0.0.1:18000
+    networks:
+      - auren-internal
+      - recon-auren-shared
+
+networks:
+  recon-auren-shared:
+    external: true

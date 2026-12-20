@@ -1,0 +1,12 @@
+# AUREN 18.0 — Specialist Agent & Engine Matrix
+
+| Specialist | Classification | Inputs | Outputs | Google ADK / TaskGateway | Approval & Fallback | UI Integration |
+|---|---|---|---|---|---|---|
+| **Customer Intelligence Engine** | Deterministic Engine | Profile 6-category data (consented), wardrobe, wishlist, orders | Ranked scores + per-attribute explainability tags | Read-only scoped context provider | Consent-gated; cold-start fallback | `/account`, `/account/preferences`, `/shop`, `/` |
+| **Personal Stylist** | Deterministic Engine + ADK Contract | Occasion, Style/Appearance profile, `wardrobe_items`, `APPROVED` products | Complete outfits + gap recommendations | `personal_stylist` via `TaskGateway` | Level 1 advisory; deterministic offline | `/intelligence/stylist`, PDP `<CompleteTheLook />` |
+| **Fit Intelligence Engine** | Deterministic Engine + ADK Contract | Validated Body Profile (AES-256-GCM) + garment fit notes | Recommended size + fit rationale | `fit_intelligence` via `TaskGateway` | Raw measurements never sent to LLM | `/intelligence/fit`, `/account/measurements`, PDP Size Guide |
+| **3D Virtual Try-On Engine** | Browser 3D + Deterministic Fit | Validated Body Profile (or missing-dimension prompt / optional client pose) + garment mesh/colourway | Rotatable 3D avatar + garment shell + tension/fit cues (separate from confirmed measurements) | `outfit_visualizer` / `virtual_tryon` capability | Explicit user trigger; falls back to 2D studio gallery | PDP `"Try On in 3D"` + `/intelligence/visualizer` |
+| **Digital Wardrobe** | CRUD + Deterministic Tagging | Private uploads, confirmed order items | Categorised wardrobe items & outfits | `TaskGateway` ownership checks | Consent-enforced; `vision.py` fallback | `/intelligence/wardrobe`, `/account/wardrobe` |
+| **Commerce Intelligence** | Deterministic Engine | Cart, wishlist, preferences | Complete-the-Look, alternatives | Read-only service | No auto-purchases | `/cart`, `/wishlist` |
+| **Product Care Agent** | Deterministic Engine + ADK Contract | Order items, `fabric_and_care` | Care steps, Q&A, consented reminders | `post_purchase_care` via `TaskGateway` | Consent-gated reminders; generic label fallback | `/intelligence/care`, `/account/orders` |
+| **Autonomous Workflows** | Deterministic State Machine | User intent + plan steps | Persisted workflow (`commerce_workflows`) | `TaskGateway` Level 2/3 | Explicit user approval before execution | `/account`, `UnifiedAurenAssistant` |

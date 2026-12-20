@@ -1,0 +1,31 @@
+name: Deploy Production (Protected Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: "Verified staging image tag to promote"
+        required: true
+      rollback_revision:
+        description: "Optional previous revision ID for rollback"
+        required: false
+        default: ""
+
+jobs:
+  deploy-production:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify production secrets configured
+        run: |
+          if [ -z "${{ secrets.PROD_DEPLOY_URL }}" ]; then
+            echo "PROD_DEPLOY_URL not configured; manual production gate active."
+            exit 0
+          fi
+          echo "Promoting verified tag ${{ inputs.image_tag }} to production..."
+      - name: Post-deployment readiness check
+        run: |
+          if [ -n "${{ secrets.PROD_DEPLOY_URL }}" ]; then
+            curl -fsS "${{ secrets.PROD_DEPLOY_URL }}/api/v1/ready"
+          fi

@@ -1,0 +1,5225 @@
+{
+  "status": "AUDIT_COMPLETE",
+  "audit_date": "2026-12-20",
+  "sqlite_integrity_check": "ok",
+  "live_baseline": {
+    "total_products": 100,
+    "active_products": 100,
+    "total_variants": 536,
+    "total_product_images": 105,
+    "published_primary_images": 65,
+    "image_readiness_distribution": {
+      "READY": 65,
+      "COMING_SOON": 35
+    },
+    "commercial_availability_distribution": {
+      "AVAILABLE_purchasable": 10,
+      "UNAVAILABLE_ready_blocked": 55,
+      "UNAVAILABLE_coming_soon": 35
+    },
+    "blocked_variants_total": 371,
+    "group_counts": {
+      "Group A \u2014 Approval and inventory required": 55,
+      "Group B \u2014 Approval-only candidates": 0,
+      "Group C \u2014 Inventory-only candidates": 0,
+      "Group D \u2014 Additional operational blockers": 0
+    }
+  },
+  "department_breakdown": {
+    "AUREN Clothing": {
+      "department_slug": "clothing",
+      "total": 35,
+      "ready_purchasable": 10,
+      "ready_blocked": 25,
+      "coming_soon": 0,
+      "active_variants": 282,
+      "total_stock": 1159
+    },
+    "AUREN Rituals": {
+      "department_slug": "rituals",
+      "total": 20,
+      "ready_purchasable": 0,
+      "ready_blocked": 6,
+      "coming_soon": 14,
+      "active_variants": 33,
+      "total_stock": 0
+    },
+    "AUREN Form": {
+      "department_slug": "form",
+      "total": 5,
+      "ready_purchasable": 0,
+      "ready_blocked": 5,
+      "coming_soon": 0,
+      "active_variants": 44,
+      "total_stock": 0
+    },
+    "AUREN Footwear": {
+      "department_slug": "footwear",
+      "total": 10,
+      "ready_purchasable": 0,
+      "ready_blocked": 10,
+      "coming_soon": 0,
+      "active_variants": 100,
+      "total_stock": 0
+    },
+    "AUREN Accessories": {
+      "department_slug": "accessories",
+      "total": 30,
+      "ready_purchasable": 0,
+      "ready_blocked": 9,
+      "coming_soon": 21,
+      "active_variants": 77,
+      "total_stock": 0
+    }
+  },
+  "purchase_flow_and_admin_workflows": {
+    "cart_validation": "cart_service.py requires Product.is_active=True, Product.approval_status==\"APPROVED\", ProductVariant.is_active=True, and ProductVariant.stock_quantity >= requested_qty.",
+    "order_validation": "order_service.py requires Product.approval_status==\"APPROVED\" and performs atomic conditional decrement ProductVariant.stock_quantity >= ci.quantity.",
+    "existing_approval_api": "POST /api/v1/curation/products/{product_id}/review (requires CURATOR or ADMIN role).",
+    "existing_inventory_receiving_api": "None \u2014 no dedicated admin stock-receiving or variant-stock-update REST endpoint exists in commerce routers."
+  },
+  "unresolved_data_inconsistencies": [],
+  "purchasable_products_10": [
+    {
+      "product_id": "f8b6878b-71df-4fb9-9ab5-3455c0317de3",
+      "slug": "boxy-poplin-overshirt",
+      "name": "Boxy Poplin Overshirt",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "shirts",
+      "category_name": "Shirts",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/boxy-poplin-overshirt/front.jpg",
+      "price_paise": 680000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 6,
+      "total_stock": 76
+    },
+    {
+      "product_id": "84af0e90-6218-451f-b053-bca16ed82a50",
+      "slug": "stand-collar-twill-shirt",
+      "name": "Stand Collar Twill Shirt",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "shirts",
+      "category_name": "Shirts",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/stand-collar-twill-shirt/front.jpg",
+      "price_paise": 590000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 8,
+      "total_stock": 96
+    },
+    {
+      "product_id": "f3ad5f04-f007-4596-844b-168fb818af09",
+      "slug": "heavyweight-jersey-tee",
+      "name": "Heavyweight Jersey Tee",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "t-shirts",
+      "category_name": "T-shirts",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/heavyweight-jersey-tee/front.jpg",
+      "price_paise": 320000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 15,
+      "in_stock_variant_count": 15,
+      "total_stock": 358
+    },
+    {
+      "product_id": "1941c8ac-2624-4bf2-81b6-1db58db79d69",
+      "slug": "cropped-drawstring-trouser",
+      "name": "Cropped Drawstring Trouser",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "trousers",
+      "category_name": "Trousers",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/cropped-drawstring-trouser/front.jpg",
+      "price_paise": 840000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 8,
+      "total_stock": 112
+    },
+    {
+      "product_id": "5514af1b-165d-4121-a62e-86028c21c093",
+      "slug": "double-pleated-wool-trouser",
+      "name": "Double-Pleated Wool Trouser",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "trousers",
+      "category_name": "Trousers",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/double-pleated-wool-trouser/front.jpg",
+      "price_paise": 1150000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 10,
+      "total_stock": 100
+    },
+    {
+      "product_id": "9f92f144-c3b1-42ce-87ef-0bc92f27f905",
+      "slug": "selvedge-straight-denim",
+      "name": "Selvedge Straight Denim",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "denim",
+      "category_name": "Denim",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/selvedge-straight-denim/front.jpg",
+      "price_paise": 980000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 10,
+      "total_stock": 120
+    },
+    {
+      "product_id": "4fd7c946-7d12-46ed-a3c4-35554960689b",
+      "slug": "cropped-wool-blouson",
+      "name": "Cropped Wool Blouson",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "outerwear",
+      "category_name": "Outerwear",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/cropped-wool-blouson/front.jpg",
+      "price_paise": 1890000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 8,
+      "total_stock": 56
+    },
+    {
+      "product_id": "317d58d9-c23d-4dff-b986-4c087f166043",
+      "slug": "unlined-architectural-mac",
+      "name": "Unlined Architectural Mac",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "outerwear",
+      "category_name": "Outerwear",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/unlined-architectural-mac/front.jpg",
+      "price_paise": 2250000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 8,
+      "total_stock": 64
+    },
+    {
+      "product_id": "eef65b1f-90bf-4d63-9de7-07f8e71ce669",
+      "slug": "fine-merino-crewneck",
+      "name": "Fine Merino Crewneck",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "knitwear",
+      "category_name": "Knitwear",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/fine-merino-crewneck/front.jpg",
+      "price_paise": 920000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 12,
+      "in_stock_variant_count": 10,
+      "total_stock": 137
+    },
+    {
+      "product_id": "d875df78-e21e-4695-954d-5333dc18920b",
+      "slug": "minimal-leather-belt",
+      "name": "Minimal Leather Belt",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "accessories",
+      "category_name": "Accessories",
+      "approval_status": "APPROVED",
+      "availability_state": "AVAILABLE",
+      "is_purchasable": true,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/products/minimal-leather-belt/front.jpg",
+      "price_paise": 450000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 2,
+      "total_stock": 40
+    }
+  ],
+  "blocked_ready_products_55": [
+    {
+      "product_id": "13843bc4-edc7-4a62-9b5f-7500a830fd51",
+      "slug": "brushed-flannel-work-shirt",
+      "name": "Brushed Flannel Work Shirt",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "shirts",
+      "category_name": "Shirts",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/brushed-flannel-work-shirt/front.jpg",
+      "price_paise": 570000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "e6553afa-b597-41b4-989c-cea41de364c7",
+          "sku": "AUR-SH-004-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4cbb9252-6bba-480c-a30d-c95c1721dba4",
+          "sku": "AUR-SH-004-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "35827536-3bac-455e-a697-e2a1498db982",
+          "sku": "AUR-SH-004-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5c77eaa8-9bd4-465c-a470-5d21992f2e05",
+          "sku": "AUR-SH-004-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fd849d78-020d-4512-bba0-16ecbf88a98c",
+          "sku": "AUR-SH-004-OXB-L",
+          "color_name": "Oxblood",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9ea1b4ef-7237-4bf7-a43f-e7dabb50f921",
+          "sku": "AUR-SH-004-OXB-M",
+          "color_name": "Oxblood",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "384209c4-6794-44ab-aec5-d50f1e774d6d",
+          "sku": "AUR-SH-004-OXB-S",
+          "color_name": "Oxblood",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c144c2a2-e5e4-49e0-b6e1-fb1db09fbb48",
+          "sku": "AUR-SH-004-OXB-XL",
+          "color_name": "Oxblood",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "ef7516fd-6ca5-4005-8cda-ed55750fb657",
+      "slug": "crisp-broadcloth-dress-shirt",
+      "name": "Crisp Broadcloth Dress Shirt",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "shirts",
+      "category_name": "Shirts",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/crisp-broadcloth-dress-shirt/front.jpg",
+      "price_paise": 540000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "475a4107-e875-4c36-81f4-fd90ba64c115",
+          "sku": "AUR-SH-003-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7fe80b98-fbe9-4e1d-884d-7f94242fffb0",
+          "sku": "AUR-SH-003-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ef4431d1-0c5c-4667-8f0f-f61832c262dc",
+          "sku": "AUR-SH-003-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "74f79f97-d1b8-4305-a60a-0f5a8c342848",
+          "sku": "AUR-SH-003-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "26c10819-b179-4893-b852-db7e9373ed33",
+          "sku": "AUR-SH-003-WAR-L",
+          "color_name": "Warm White",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "89870965-4bd8-42e7-898a-f01152f86042",
+          "sku": "AUR-SH-003-WAR-M",
+          "color_name": "Warm White",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2b2bc976-7829-4444-952e-18b33dfe98b6",
+          "sku": "AUR-SH-003-WAR-S",
+          "color_name": "Warm White",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a9cf3960-42e0-4d8b-8149-4515b193ab81",
+          "sku": "AUR-SH-003-WAR-XL",
+          "color_name": "Warm White",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "07511814-521f-4ff2-9f3d-2df5160b19c6",
+      "slug": "relaxed-linen-camp-shirt",
+      "name": "Relaxed Linen Camp Shirt",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "shirts",
+      "category_name": "Shirts",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/relaxed-linen-camp-shirt/front.jpg",
+      "price_paise": 520000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "6edd4f92-6902-44a9-be29-ce8c8546ac49",
+          "sku": "AUR-SH-005-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b16d8c13-c593-48bf-9ed4-fc07b4b8f209",
+          "sku": "AUR-SH-005-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "abf5f3a8-889c-4c96-bcce-ae800743223d",
+          "sku": "AUR-SH-005-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "845095db-0351-47fc-b63e-589d37551a33",
+          "sku": "AUR-SH-005-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "d0c6f135-c3ff-4190-8d43-4146f9ca7005",
+          "sku": "AUR-SH-005-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4fd01538-6ea3-4a1f-8478-228b38bbe74b",
+          "sku": "AUR-SH-005-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "68c0c6ef-300a-438f-ba6c-1855e0911a92",
+          "sku": "AUR-SH-005-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2c81ae07-c4b4-4b82-b4ed-cf06cfb18d9e",
+          "sku": "AUR-SH-005-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "0f0e5663-88a7-40e8-b398-b991bb8f6e0f",
+      "slug": "long-sleeve-heavy-jersey-tee",
+      "name": "Long-Sleeve Heavy Jersey Tee",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "t-shirts",
+      "category_name": "T-shirts",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/long-sleeve-heavy-jersey-tee/front.jpg",
+      "price_paise": 390000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "303901e7-3193-4edb-bc8b-c4c018759f4b",
+          "sku": "AUR-TS-002-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "beb9259f-3a93-464f-bae1-9e68c40c39d4",
+          "sku": "AUR-TS-002-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0c052035-0f59-4302-9691-909484e53c88",
+          "sku": "AUR-TS-002-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "6f0df183-8efc-4884-8af8-83ce69441a50",
+          "sku": "AUR-TS-002-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "af6d750c-b845-4800-b62e-8fdc1d6561a7",
+          "sku": "AUR-TS-002-CHA-XXL",
+          "color_name": "Charcoal",
+          "size": "XXL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "788b9dff-c14c-475c-9964-136ba12a56ad",
+          "sku": "AUR-TS-002-WAR-L",
+          "color_name": "Warm White",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c453b41f-f48d-47f9-ae1b-9374fd1f1e07",
+          "sku": "AUR-TS-002-WAR-M",
+          "color_name": "Warm White",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "dd961564-8325-45f0-bafa-5ff60532e36c",
+          "sku": "AUR-TS-002-WAR-S",
+          "color_name": "Warm White",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4327ba87-5e18-426f-aae2-c61c1921a229",
+          "sku": "AUR-TS-002-WAR-XL",
+          "color_name": "Warm White",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7a55e413-cfe4-4aab-ba2f-2fa9fa3a7e95",
+          "sku": "AUR-TS-002-WAR-XXL",
+          "color_name": "Warm White",
+          "size": "XXL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "50c2dc00-a805-4bf5-b9c3-5694745c7d67",
+      "slug": "mercerised-cotton-mock-neck",
+      "name": "Mercerised Cotton Mock Neck",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "t-shirts",
+      "category_name": "T-shirts",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/mercerised-cotton-mock-neck/front.jpg",
+      "price_paise": 420000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "d774d1ed-46f9-483b-9d9a-f55b3bd095a7",
+          "sku": "AUR-TS-003-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5ef1a370-0b7e-4e9f-9df7-c5504a56431a",
+          "sku": "AUR-TS-003-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fb8ace91-9323-42f4-b792-9e2e6c7b4636",
+          "sku": "AUR-TS-003-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a5912cbd-f507-4c7e-b884-56314c3f0b8f",
+          "sku": "AUR-TS-003-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "28508661-2547-448d-ad94-6d138082515c",
+          "sku": "AUR-TS-003-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "423f57eb-6948-4e83-aada-6b2b613fa163",
+          "sku": "AUR-TS-003-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "79b97692-0f62-4976-9212-d05f46000f5d",
+          "sku": "AUR-TS-003-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "24529915-3ca5-48b2-af96-ab6a0fe88f4c",
+          "sku": "AUR-TS-003-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "c61b61c5-ad96-40c6-bd33-e32deb5b6af9",
+      "slug": "pique-polo-shirt",
+      "name": "Pique Polo Shirt",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "t-shirts",
+      "category_name": "T-shirts",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/pique-polo-shirt/front.jpg",
+      "price_paise": 460000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "9effaec8-e788-458f-8f33-7e12505084c5",
+          "sku": "AUR-TS-004-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "41c91241-3d78-43d7-8d29-a07cb37c9528",
+          "sku": "AUR-TS-004-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ace0e0ea-843d-438e-a079-77d3abfea17d",
+          "sku": "AUR-TS-004-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "863d3cdb-a4f7-456a-836e-388aeca916fa",
+          "sku": "AUR-TS-004-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "13c23913-d5c4-4512-91e6-67088b49dd1f",
+          "sku": "AUR-TS-004-WAR-L",
+          "color_name": "Warm White",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4f86d6f9-0330-407a-8db8-9721f145fbb8",
+          "sku": "AUR-TS-004-WAR-M",
+          "color_name": "Warm White",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0c180033-4214-4a8e-996d-f5b91ef05147",
+          "sku": "AUR-TS-004-WAR-S",
+          "color_name": "Warm White",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "16ccd029-bdd0-4fc4-b819-b4cba73dd6d3",
+          "sku": "AUR-TS-004-WAR-XL",
+          "color_name": "Warm White",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "75dfe350-1278-4f1b-9504-9f7f3d8b27e2",
+      "slug": "relaxed-pocket-tee",
+      "name": "Relaxed Pocket Tee",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "t-shirts",
+      "category_name": "T-shirts",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/relaxed-pocket-tee/front.jpg",
+      "price_paise": 330000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "e1519197-ddd8-4075-97fb-d46e59b44da5",
+          "sku": "AUR-TS-005-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "29df0c8f-f2c5-44db-8d04-8d2d0d1fa4c3",
+          "sku": "AUR-TS-005-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b0025998-5d48-4ad8-b1f8-3f36a95b40f0",
+          "sku": "AUR-TS-005-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "67c51047-ad20-4d30-9f20-a3f895709422",
+          "sku": "AUR-TS-005-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "02801f15-e00b-49b9-a295-60e87e0951f8",
+          "sku": "AUR-TS-005-MUT-L",
+          "color_name": "Muted Grey",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "03ac370e-1599-45d4-9482-4f5008a20390",
+          "sku": "AUR-TS-005-MUT-M",
+          "color_name": "Muted Grey",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b6e14fa5-96eb-4dac-b1e2-82ba7011fed2",
+          "sku": "AUR-TS-005-MUT-S",
+          "color_name": "Muted Grey",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7472689f-6b9f-40f7-bb49-e07737b97b4c",
+          "sku": "AUR-TS-005-MUT-XL",
+          "color_name": "Muted Grey",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "bf92c1df-764f-45e2-8101-7752355cdaa3",
+      "slug": "relaxed-chino-trouser",
+      "name": "Relaxed Chino Trouser",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "trousers",
+      "category_name": "Trousers",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/relaxed-chino-trouser/front.jpg",
+      "price_paise": 630000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "51e759fd-79ab-4c55-bc5d-d815ca79d6a0",
+          "sku": "AUR-TR-005-BLA-28",
+          "color_name": "Black",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f265fbdb-5afc-4d03-b864-d8a967083008",
+          "sku": "AUR-TR-005-BLA-30",
+          "color_name": "Black",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fc2fe286-ab91-4c55-af30-4b1e9b7763f8",
+          "sku": "AUR-TR-005-BLA-32",
+          "color_name": "Black",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7855a075-ebc8-4654-88ab-06269f0e32a7",
+          "sku": "AUR-TR-005-BLA-34",
+          "color_name": "Black",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "01152038-54c8-450d-b9ef-d0c55c2fcd3f",
+          "sku": "AUR-TR-005-BLA-36",
+          "color_name": "Black",
+          "size": "36",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c95839cc-8c12-40da-a546-6068371a8669",
+          "sku": "AUR-TR-005-STO-28",
+          "color_name": "Stone",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "82b970f5-4139-4376-a6a3-6d2ae043192b",
+          "sku": "AUR-TR-005-STO-30",
+          "color_name": "Stone",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "674a75d0-3270-492e-8284-8d1a9d928580",
+          "sku": "AUR-TR-005-STO-32",
+          "color_name": "Stone",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "322d79eb-4bfe-4fed-aa29-6516adc6ebef",
+          "sku": "AUR-TR-005-STO-34",
+          "color_name": "Stone",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a8db11b5-c857-4443-bddc-65d0731949f6",
+          "sku": "AUR-TR-005-STO-36",
+          "color_name": "Stone",
+          "size": "36",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "bf59a135-65b3-476b-bcb8-dc593683b331",
+      "slug": "tailored-cavalry-twill-trouser",
+      "name": "Tailored Cavalry Twill Trouser",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "trousers",
+      "category_name": "Trousers",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/tailored-cavalry-twill-trouser/front.jpg",
+      "price_paise": 1020000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "45cbc1b5-69d6-46e4-a21c-0ce72284a329",
+          "sku": "AUR-TR-004-BLA-28",
+          "color_name": "Black",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "70a820aa-9fc2-4117-9f56-3b9845f4e7f4",
+          "sku": "AUR-TR-004-BLA-30",
+          "color_name": "Black",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9c58b4c6-993a-4556-a303-9236165bcc34",
+          "sku": "AUR-TR-004-BLA-32",
+          "color_name": "Black",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "06b63ed5-13ad-4fe6-b95a-168e5b6f5110",
+          "sku": "AUR-TR-004-BLA-34",
+          "color_name": "Black",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "cc08bdad-70c0-4094-8601-146286e3b10d",
+          "sku": "AUR-TR-004-BLA-36",
+          "color_name": "Black",
+          "size": "36",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "072cc33a-0e7f-4a40-9260-e659858e90ec",
+          "sku": "AUR-TR-004-MUT-28",
+          "color_name": "Muted Grey",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f2e3f536-99cb-46d3-8abd-37195d1511ac",
+          "sku": "AUR-TR-004-MUT-30",
+          "color_name": "Muted Grey",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9ce6d3c6-ccac-4695-b290-8a4b0690c430",
+          "sku": "AUR-TR-004-MUT-32",
+          "color_name": "Muted Grey",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2395ab23-e9c4-4e56-ad88-51e818d78697",
+          "sku": "AUR-TR-004-MUT-34",
+          "color_name": "Muted Grey",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0b17a4fa-3965-4206-84b1-2669606dd1de",
+          "sku": "AUR-TR-004-MUT-36",
+          "color_name": "Muted Grey",
+          "size": "36",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "f2eac223-da91-4244-8b6f-872f8336cf3e",
+      "slug": "wide-leg-linen-trouser",
+      "name": "Wide-Leg Linen Trouser",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "trousers",
+      "category_name": "Trousers",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/wide-leg-linen-trouser/front.jpg",
+      "price_paise": 850000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "a0ccdd1c-5298-45da-b2a4-81fac6d17445",
+          "sku": "AUR-TR-003-CHA-28",
+          "color_name": "Charcoal",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "193213fc-ab58-4eaa-85d0-1373cd4f35ed",
+          "sku": "AUR-TR-003-CHA-30",
+          "color_name": "Charcoal",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "eaa95bbc-a36b-41ca-971d-e1b4a68fe388",
+          "sku": "AUR-TR-003-CHA-32",
+          "color_name": "Charcoal",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "8f81e3a6-6e55-48f7-82a1-4bfe6532cdac",
+          "sku": "AUR-TR-003-CHA-34",
+          "color_name": "Charcoal",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "987d36eb-c797-4d5c-85ab-23f20a6c4a78",
+          "sku": "AUR-TR-003-CHA-36",
+          "color_name": "Charcoal",
+          "size": "36",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1fcdc58f-5d03-4cac-8926-5a789df18e58",
+          "sku": "AUR-TR-003-STO-28",
+          "color_name": "Stone",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "599131ed-0702-4d65-b67e-65c8914e9ae2",
+          "sku": "AUR-TR-003-STO-30",
+          "color_name": "Stone",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9806044e-9e59-4c24-b90d-3149f0ed71db",
+          "sku": "AUR-TR-003-STO-32",
+          "color_name": "Stone",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c5d5bd70-5ab4-4213-b26f-4606c054bc5e",
+          "sku": "AUR-TR-003-STO-34",
+          "color_name": "Stone",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fe966409-0307-47ca-9dfd-e8266e5a2cf2",
+          "sku": "AUR-TR-003-STO-36",
+          "color_name": "Stone",
+          "size": "36",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "1fd68d32-2129-4efd-9040-ba266843357f",
+      "slug": "ecru-bull-denim-jean",
+      "name": "Ecru Bull Denim Jean",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "denim",
+      "category_name": "Denim",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/ecru-bull-denim-jean/front.jpg",
+      "price_paise": 840000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "21031797-87ec-4019-b12c-888cef06c32b",
+          "sku": "AUR-DN-003-STO-28",
+          "color_name": "Stone",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b9c31680-aa3c-4855-b58e-e9b56203772a",
+          "sku": "AUR-DN-003-STO-30",
+          "color_name": "Stone",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ff66b807-1f30-4092-b89e-d1d63010cd31",
+          "sku": "AUR-DN-003-STO-32",
+          "color_name": "Stone",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "6c728716-6964-4f0f-9c3d-016a8147947f",
+          "sku": "AUR-DN-003-STO-34",
+          "color_name": "Stone",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "575c738d-98dc-490a-8afe-7998dd6056fe",
+          "sku": "AUR-DN-003-STO-36",
+          "color_name": "Stone",
+          "size": "36",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2958b565-bf75-48a5-970a-b5ab9a18b0c2",
+          "sku": "AUR-DN-003-WAR-28",
+          "color_name": "Warm White",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "14c16638-b82a-46dc-816f-dae905759c9d",
+          "sku": "AUR-DN-003-WAR-30",
+          "color_name": "Warm White",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "bae69a82-3590-4119-b31d-54d5cd2216d9",
+          "sku": "AUR-DN-003-WAR-32",
+          "color_name": "Warm White",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "43809bd9-6abb-4a14-881e-eb527a42bd85",
+          "sku": "AUR-DN-003-WAR-34",
+          "color_name": "Warm White",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7c1c6ead-7d9a-4504-917a-e5d2689b747f",
+          "sku": "AUR-DN-003-WAR-36",
+          "color_name": "Warm White",
+          "size": "36",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "bac10b81-b2eb-4988-8ff6-242a2da97b9e",
+      "slug": "pleated-wide-denim-trouser",
+      "name": "Pleated Wide Denim Trouser",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "denim",
+      "category_name": "Denim",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/pleated-wide-denim-trouser/front.jpg",
+      "price_paise": 920000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "1f09cd8f-d75e-49f2-9d0b-f9b8ac5790f9",
+          "sku": "AUR-DN-004-BLA-28",
+          "color_name": "Black",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b97a7825-24d5-4a30-acd5-64a259d06fcf",
+          "sku": "AUR-DN-004-BLA-30",
+          "color_name": "Black",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "75ba9c8f-73be-463f-a89b-15ace7299e32",
+          "sku": "AUR-DN-004-BLA-32",
+          "color_name": "Black",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fb6baac0-6615-429d-9563-4b9b95c44bfb",
+          "sku": "AUR-DN-004-BLA-34",
+          "color_name": "Black",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4bc0aecd-5f87-47fc-aca4-13734d2523b0",
+          "sku": "AUR-DN-004-BLA-36",
+          "color_name": "Black",
+          "size": "36",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "39169066-3bef-481b-97a9-097d34a997c1",
+          "sku": "AUR-DN-004-MUT-28",
+          "color_name": "Muted Grey",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9abf1fbf-9a84-4be2-816a-f26b70d81a3e",
+          "sku": "AUR-DN-004-MUT-30",
+          "color_name": "Muted Grey",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "425ddf69-168e-473d-808e-95fd7e9b8742",
+          "sku": "AUR-DN-004-MUT-32",
+          "color_name": "Muted Grey",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "56088f58-acca-40de-afd4-ce6d86c715d4",
+          "sku": "AUR-DN-004-MUT-34",
+          "color_name": "Muted Grey",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7df2e10a-247c-4314-9bdd-5d1662e9294c",
+          "sku": "AUR-DN-004-MUT-36",
+          "color_name": "Muted Grey",
+          "size": "36",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "813d3503-f339-4633-bebe-c290e6a775cc",
+      "slug": "raw-rinse-cropped-jean",
+      "name": "Raw Rinse Cropped Jean",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "denim",
+      "category_name": "Denim",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/raw-rinse-cropped-jean/front.jpg",
+      "price_paise": 840000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "b0a20708-5d52-4ccb-bb51-6c025154f175",
+          "sku": "AUR-DN-005-BLA-28",
+          "color_name": "Black",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4bc6bdf4-b4ba-4685-aa49-524c9977ca88",
+          "sku": "AUR-DN-005-BLA-30",
+          "color_name": "Black",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "3ca94f63-53dc-4f0e-91f5-0ba33abed84e",
+          "sku": "AUR-DN-005-BLA-32",
+          "color_name": "Black",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "d3f0b1d6-72e6-460d-aa99-d4aa5fbc6aed",
+          "sku": "AUR-DN-005-BLA-34",
+          "color_name": "Black",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "31c4b2f6-e979-4e7a-b03c-7e2f3ade1b78",
+          "sku": "AUR-DN-005-BLA-36",
+          "color_name": "Black",
+          "size": "36",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a1fb4995-d441-428b-8001-ab6e95ba84a0",
+          "sku": "AUR-DN-005-CHA-28",
+          "color_name": "Charcoal",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f0995101-5341-4204-9250-7ad7b16a0ce0",
+          "sku": "AUR-DN-005-CHA-30",
+          "color_name": "Charcoal",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "6ef0436b-0d9e-44fc-9231-e6a70aba00cd",
+          "sku": "AUR-DN-005-CHA-32",
+          "color_name": "Charcoal",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4c15e16a-a732-42bf-a722-b3f00c8f806d",
+          "sku": "AUR-DN-005-CHA-34",
+          "color_name": "Charcoal",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "56412cd0-bda1-402a-b636-a26843a15d1d",
+          "sku": "AUR-DN-005-CHA-36",
+          "color_name": "Charcoal",
+          "size": "36",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "ca37f692-b9f8-4877-b583-3b0c6ab1c278",
+      "slug": "relaxed-tapered-selvedge-denim",
+      "name": "Relaxed Tapered Selvedge Denim",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "denim",
+      "category_name": "Denim",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/relaxed-tapered-selvedge-denim/front.jpg",
+      "price_paise": 1010000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "6152012f-6713-42c6-baed-36a912664441",
+          "sku": "AUR-DN-002-BLA-28",
+          "color_name": "Black",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "106c0904-7299-4628-9ed3-35fa061d62af",
+          "sku": "AUR-DN-002-BLA-30",
+          "color_name": "Black",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5b778782-87fd-4c7c-a5a8-8c06fe066104",
+          "sku": "AUR-DN-002-BLA-32",
+          "color_name": "Black",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1b07ef84-84e7-4401-b4d2-1c0e9cc370e3",
+          "sku": "AUR-DN-002-BLA-34",
+          "color_name": "Black",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0d0c6623-3ba1-4841-8102-f510b287fdcc",
+          "sku": "AUR-DN-002-BLA-36",
+          "color_name": "Black",
+          "size": "36",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0a3fab7d-79c5-4034-af38-1ec72305bc10",
+          "sku": "AUR-DN-002-CHA-28",
+          "color_name": "Charcoal",
+          "size": "28",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b5efb05f-6ad6-4360-b76f-78d741efe0a8",
+          "sku": "AUR-DN-002-CHA-30",
+          "color_name": "Charcoal",
+          "size": "30",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f0f74ae7-763c-42f4-a762-d394c990086f",
+          "sku": "AUR-DN-002-CHA-32",
+          "color_name": "Charcoal",
+          "size": "32",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "123744cf-6990-416c-b85f-2240615aaa3e",
+          "sku": "AUR-DN-002-CHA-34",
+          "color_name": "Charcoal",
+          "size": "34",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0b399b84-9255-4318-8574-616e700074fd",
+          "sku": "AUR-DN-002-CHA-36",
+          "color_name": "Charcoal",
+          "size": "36",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "7873cb16-f941-43c2-a290-a885bc6b5577",
+      "slug": "double-breasted-wool-overcoat",
+      "name": "Double-Breasted Wool Overcoat",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "outerwear",
+      "category_name": "Outerwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/double-breasted-wool-overcoat/front.jpg",
+      "price_paise": 2600000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "15f90bdf-dd12-4022-bc3b-d1250f46f465",
+          "sku": "AUR-OW-003-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0396af29-6864-40c9-be6a-88573b27c404",
+          "sku": "AUR-OW-003-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "51629478-45e3-48b2-9292-b230ca0af01c",
+          "sku": "AUR-OW-003-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ed0febfd-efb6-4a21-b706-ea0fb064ceaa",
+          "sku": "AUR-OW-003-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "adb66233-3e9e-47bd-99a1-4777f923034d",
+          "sku": "AUR-OW-003-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a8d04f21-2394-4d5a-b90c-78c0b5486d2a",
+          "sku": "AUR-OW-003-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "12d7c3ef-44ee-460b-a07e-d60ad199015d",
+          "sku": "AUR-OW-003-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f0129064-6c12-4873-a869-745f1104333f",
+          "sku": "AUR-OW-003-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "f4230fa3-0f8e-47a4-8995-edf6f5d19b3b",
+      "slug": "technical-waxed-field-jacket",
+      "name": "Technical Waxed Field Jacket",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "outerwear",
+      "category_name": "Outerwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/technical-waxed-field-jacket/front.jpg",
+      "price_paise": 1600000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "7aac90d7-a1a2-42c7-85d3-429a8c838815",
+          "sku": "AUR-OW-004-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "10982f71-1033-4b2b-a2a6-30a0d96c9500",
+          "sku": "AUR-OW-004-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "aed2af6e-fad6-4438-904b-d39097fcb91b",
+          "sku": "AUR-OW-004-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "37d302f3-d07b-4822-a9cf-b19c53394737",
+          "sku": "AUR-OW-004-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "153a5399-125e-43a7-89a8-211081ae8e93",
+          "sku": "AUR-OW-004-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "dd054b2d-24eb-447d-b293-1ecbb5119116",
+          "sku": "AUR-OW-004-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "82ad5be2-d4ac-4d7b-b43c-1a7d1d97bc2f",
+          "sku": "AUR-OW-004-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "80014d7c-4b26-4f40-9b1e-f53776b16bbf",
+          "sku": "AUR-OW-004-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "d56b914e-a296-4b11-b408-f95cc8b215c4",
+      "slug": "unstructured-wool-blazer",
+      "name": "Unstructured Wool Blazer",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "outerwear",
+      "category_name": "Outerwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/unstructured-wool-blazer/front.jpg",
+      "price_paise": 1800000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "59f01ed3-4e7d-4062-868b-068c3ca6d571",
+          "sku": "AUR-OW-005-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ba908b2c-5f4c-4d29-b94e-f1baa0b5b551",
+          "sku": "AUR-OW-005-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1ac003c6-9f09-4e9d-bf7c-2934bceb72b0",
+          "sku": "AUR-OW-005-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "41bae530-28a6-4f68-9d67-699e75f3ceb8",
+          "sku": "AUR-OW-005-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b89125ff-eb37-4b59-8527-5c7cf51f71ee",
+          "sku": "AUR-OW-005-OXB-L",
+          "color_name": "Oxblood",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fb8deb9e-83ca-4c06-8798-5253e8b9d854",
+          "sku": "AUR-OW-005-OXB-M",
+          "color_name": "Oxblood",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c0511ebb-ebb1-4b39-a97c-97cc91ad8bb3",
+          "sku": "AUR-OW-005-OXB-S",
+          "color_name": "Oxblood",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e45fc344-eb85-4ec4-a6bc-f2361f3f7aec",
+          "sku": "AUR-OW-005-OXB-XL",
+          "color_name": "Oxblood",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "9fafa400-da31-4451-8105-8c447916642a",
+      "slug": "cashmere-blend-polo-knit",
+      "name": "Cashmere-Blend Polo Knit",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "knitwear",
+      "category_name": "Knitwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/cashmere-blend-polo-knit/front.jpg",
+      "price_paise": 1250000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "8bb020b8-e2a5-486b-8e40-a4d654e3e633",
+          "sku": "AUR-KN-005-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "922a371e-ee87-4a89-9c20-3e9cf0557228",
+          "sku": "AUR-KN-005-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "82d89bca-0017-4f10-8e52-320afe36b152",
+          "sku": "AUR-KN-005-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "bb58ae7b-5e4d-4e3d-8c35-49c5171c46d2",
+          "sku": "AUR-KN-005-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1ee00eb1-b685-4c8f-b30d-ef38c75c145d",
+          "sku": "AUR-KN-005-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0e1ba5ae-e7e6-4187-bb23-332e4cfae0af",
+          "sku": "AUR-KN-005-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "981cad6d-f694-44ea-8c0e-6f1af7de0c7c",
+          "sku": "AUR-KN-005-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "18219867-2848-48f2-b149-2a94f883a3d2",
+          "sku": "AUR-KN-005-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "e59bb0c9-9037-47df-9de7-c5670cf3a1bf",
+      "slug": "fine-merino-cardigan",
+      "name": "Fine Merino Cardigan",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "knitwear",
+      "category_name": "Knitwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/fine-merino-cardigan/front.jpg",
+      "price_paise": 1060000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "c63f1c7a-1532-4356-a0a1-990c6157c9cb",
+          "sku": "AUR-KN-002-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "cd622e59-a744-4b47-809f-301ef1a9dcf7",
+          "sku": "AUR-KN-002-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "6eb9f98b-0b37-42bb-b956-f95422a5bcf9",
+          "sku": "AUR-KN-002-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5cfe43f3-3107-41c4-b58e-a3564365b522",
+          "sku": "AUR-KN-002-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c7a6a208-96e8-4f40-83a8-1974ea88b965",
+          "sku": "AUR-KN-002-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0112f438-173e-49cd-8977-bcf94cb0d9b8",
+          "sku": "AUR-KN-002-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2a74442e-f564-493e-8f24-749ce1f12e9b",
+          "sku": "AUR-KN-002-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "6484b968-15fc-4706-8982-c557348caae6",
+          "sku": "AUR-KN-002-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "1d78748d-ab16-4d24-a2a9-90fef4949996",
+      "slug": "merino-sleeveless-vest",
+      "name": "Merino Sleeveless Vest",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "knitwear",
+      "category_name": "Knitwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/merino-sleeveless-vest/front.jpg",
+      "price_paise": 720000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "3514bcbd-ce7c-4ee6-85e7-f04021ece6f2",
+          "sku": "AUR-KN-004-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "85f25944-7a98-41ac-8794-ee8a1f64a985",
+          "sku": "AUR-KN-004-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2bebc1b3-08d8-46b7-91aa-43987213fe4e",
+          "sku": "AUR-KN-004-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "852e911e-8241-48e6-87fa-abf8f0704a20",
+          "sku": "AUR-KN-004-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "eb581ab1-4e64-4067-b68c-834769b2dddb",
+          "sku": "AUR-KN-004-OXB-L",
+          "color_name": "Oxblood",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ed96ada2-7161-4e40-8538-4e47dab68e52",
+          "sku": "AUR-KN-004-OXB-M",
+          "color_name": "Oxblood",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "169585e5-914b-41dc-8705-a7dc299af465",
+          "sku": "AUR-KN-004-OXB-S",
+          "color_name": "Oxblood",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "41d074f2-9eaf-4246-9a8d-2b5f8680ac3d",
+          "sku": "AUR-KN-004-OXB-XL",
+          "color_name": "Oxblood",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "3521ef17-44e5-43c8-a193-ea172f2f5ceb",
+      "slug": "ribbed-fisherman-rollneck",
+      "name": "Ribbed Fisherman Rollneck",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "knitwear",
+      "category_name": "Knitwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/ribbed-fisherman-rollneck/front.jpg",
+      "price_paise": 1150000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "30a888c8-f366-4f92-b83f-5c052eac6063",
+          "sku": "AUR-KN-003-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "efc5e329-c331-4c56-a828-ac6b11dcd41a",
+          "sku": "AUR-KN-003-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "23b654b9-fd5c-4844-b8f0-f0fe5890a6c0",
+          "sku": "AUR-KN-003-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1cbd81f0-f5ea-41e7-a078-454da888e644",
+          "sku": "AUR-KN-003-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2a4d1f26-e3ef-41d2-9644-180aef3355bf",
+          "sku": "AUR-KN-003-WAR-L",
+          "color_name": "Warm White",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "3b882e98-c9ad-4fcb-a11f-1a348f33aee4",
+          "sku": "AUR-KN-003-WAR-M",
+          "color_name": "Warm White",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "6e529255-8e4c-421d-b2af-cbb8b309532b",
+          "sku": "AUR-KN-003-WAR-S",
+          "color_name": "Warm White",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0e874480-86bd-40fe-844d-9a0b0f737590",
+          "sku": "AUR-KN-003-WAR-XL",
+          "color_name": "Warm White",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "7d73cd58-067c-4050-a60a-24b26f269665",
+      "slug": "architectural-leather-tote",
+      "name": "Architectural Leather Tote",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "accessories",
+      "category_name": "Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/architectural-leather-tote/front.jpg",
+      "price_paise": 1780000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "820c335b-957d-4896-8367-2b3752614a97",
+          "sku": "AUR-AC-002-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "55133732-4ba8-4083-a6a6-4db1ccf06edf",
+          "sku": "AUR-AC-002-CHA-OS",
+          "color_name": "Charcoal",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "fba32841-4613-4a08-a1ec-fdc1ff57507c",
+      "slug": "fine-merino-scarf",
+      "name": "Fine Merino Scarf",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "accessories",
+      "category_name": "Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/fine-merino-scarf/front.jpg",
+      "price_paise": 470000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 3,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "adc9b841-deae-437b-b4fa-0cb89d45ae42",
+          "sku": "AUR-AC-003-CHA-OS",
+          "color_name": "Charcoal",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "efd66a56-95a5-40ce-acee-b1657930383e",
+          "sku": "AUR-AC-003-OXB-OS",
+          "color_name": "Oxblood",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "eddbd71f-ace9-4bbe-8b13-891425ea3565",
+          "sku": "AUR-AC-003-STO-OS",
+          "color_name": "Stone",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "d6b3888d-d6e0-41ef-aacf-0c660f5ce7c0",
+      "slug": "minimal-cardholder",
+      "name": "Minimal Cardholder",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "accessories",
+      "category_name": "Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/minimal-cardholder/front.jpg",
+      "price_paise": 320000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "36956f61-5198-4444-be31-448ca77f9365",
+          "sku": "AUR-AC-005-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "73365a9a-2d06-4a0c-b7c7-4852b7a31e6e",
+          "sku": "AUR-AC-005-OXB-OS",
+          "color_name": "Oxblood",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "69ef2b96-92a7-463b-a001-260004100843",
+      "slug": "structured-wool-cap",
+      "name": "Structured Wool Cap",
+      "department_slug": "clothing",
+      "department_name": "AUREN Clothing",
+      "category_slug": "accessories",
+      "category_name": "Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/structured-wool-cap/front.jpg",
+      "price_paise": 310000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "93ecb17a-6efc-4c03-b043-457e216b05e1",
+          "sku": "AUR-AC-004-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "163d70d4-de66-46dc-98e5-7d0167983842",
+          "sku": "AUR-AC-004-CHA-OS",
+          "color_name": "Charcoal",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "d57b0b77-394f-4db5-aebf-494c3a49f47e",
+      "slug": "daily-facial-cleanser",
+      "name": "Daily Facial Cleanser",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "skincare",
+      "category_name": "Skincare",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/daily-facial-cleanser/front.jpg",
+      "price_paise": 140000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "dc184827-0481-4295-8074-04ff2aff9a73",
+          "sku": "AUR-RIT-SKN-001-MAT-150ML",
+          "color_name": "Matte Stone",
+          "size": "150ml",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "83ec7051-57f6-4975-bbcf-b055ff092a84",
+          "sku": "AUR-RIT-SKN-001-MAT-300ML",
+          "color_name": "Matte Stone",
+          "size": "300ml",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "e6a9aed0-d175-45d0-ab98-8ba59183af77",
+      "slug": "exfoliating-facial-treatment",
+      "name": "Exfoliating Facial Treatment",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "skincare",
+      "category_name": "Skincare",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/exfoliating-facial-treatment/front.jpg",
+      "price_paise": 190000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "81d59488-a1ec-4eef-b8ad-7f24dbde2644",
+          "sku": "AUR-RIT-SKN-005-MAT-100ML",
+          "color_name": "Matte Stone",
+          "size": "100ml",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5040f689-e9f3-475b-8079-3636cd1091a5",
+          "sku": "AUR-RIT-SKN-005-MAT-50ML",
+          "color_name": "Matte Stone",
+          "size": "50ml",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "c575964f-2933-4544-aad1-3bc807f99faa",
+      "slug": "facial-serum",
+      "name": "Facial Serum",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "skincare",
+      "category_name": "Skincare",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/facial-serum/front.jpg",
+      "price_paise": 220000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "35244dc4-aad7-4bc1-9329-4588068ff579",
+          "sku": "AUR-RIT-SKN-003-MAT-30ML",
+          "color_name": "Matte Stone",
+          "size": "30ml",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "01d5b8cb-c331-4ac4-a756-50a87435ab30",
+          "sku": "AUR-RIT-SKN-003-MAT-50ML",
+          "color_name": "Matte Stone",
+          "size": "50ml",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "576a144a-59e5-48e6-a5a6-03fb32c628f0",
+      "slug": "hydrating-face-moisturiser",
+      "name": "Hydrating Face Moisturiser",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "skincare",
+      "category_name": "Skincare",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/hydrating-face-moisturiser/front.jpg",
+      "price_paise": 170000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "738fdf75-7408-42de-9a80-fcf4f5921038",
+          "sku": "AUR-RIT-SKN-002-MAT-100ML",
+          "color_name": "Matte Stone",
+          "size": "100ml",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "dba454de-0169-43ad-9af9-88133cf20080",
+          "sku": "AUR-RIT-SKN-002-MAT-50ML",
+          "color_name": "Matte Stone",
+          "size": "50ml",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "062448a5-503f-42f8-b3bd-233aef638bc4",
+      "slug": "matte-styling-clay",
+      "name": "Matte Styling Clay",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "hair-styling",
+      "category_name": "Hair Styling",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/matte-styling-clay/front.jpg",
+      "price_paise": 130000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "ee52cb8d-7c05-418e-ad43-24f53a062ae8",
+          "sku": "AUR-RIT-HAR-001-MAT-150G",
+          "color_name": "Matte Stone",
+          "size": "150g",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ba08e360-e1f2-4f20-b210-b433617d1b7a",
+          "sku": "AUR-RIT-HAR-001-MAT-75G",
+          "color_name": "Matte Stone",
+          "size": "75g",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "233ca92c-4a11-4e52-8141-403cac55dd21",
+      "slug": "precision-beard-trimmer",
+      "name": "Precision Beard Trimmer",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "grooming-tools",
+      "category_name": "Grooming Tools",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/precision-beard-trimmer/front.jpg",
+      "price_paise": 520000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "39cd53c2-781d-4c78-a19e-d439c2a5f9ea",
+          "sku": "AUR-RIT-TOL-001-MAT-STANDA",
+          "color_name": "Matte Black",
+          "size": "Standard Kit",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4ea19e1b-43df-461a-8402-e1adaae0fcff",
+          "sku": "AUR-RIT-TOL-001-MAT-TRAVEL",
+          "color_name": "Matte Black",
+          "size": "Travel Case Kit",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "c5699705-d0b7-4849-af7e-a58aea1b5b1d",
+      "slug": "anatomical-brief",
+      "name": "Anatomical Brief",
+      "department_slug": "form",
+      "department_name": "AUREN Form",
+      "category_slug": "underwear",
+      "category_name": "Underwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/anatomical-brief/front.jpg",
+      "price_paise": 140000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "8ea2385e-00e4-4d89-9dc4-f763ae4133bd",
+          "sku": "AUR-FRM-004-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "efe6f097-1536-4ae4-b435-2edda2665b47",
+          "sku": "AUR-FRM-004-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e29f5065-4616-47e3-8ef6-abbac90b488c",
+          "sku": "AUR-FRM-004-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a2cedd08-4337-4e80-880b-eda632235e6b",
+          "sku": "AUR-FRM-004-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9a6e6692-7357-4fd9-986b-57769bd94c34",
+          "sku": "AUR-FRM-004-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2d371611-85f4-4690-9237-872818fcf2b9",
+          "sku": "AUR-FRM-004-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a761b6a6-c300-424f-a3ea-43a379ae548f",
+          "sku": "AUR-FRM-004-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "3f4652c0-4264-4b13-b611-3ec801e656c1",
+          "sku": "AUR-FRM-004-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "2f87e2fa-d484-4f4d-9c5b-6fddeb760175",
+      "slug": "classic-woven-boxer",
+      "name": "Classic Woven Boxer",
+      "department_slug": "form",
+      "department_name": "AUREN Form",
+      "category_slug": "underwear",
+      "category_name": "Underwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/classic-woven-boxer/front.jpg",
+      "price_paise": 170000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "083b4fca-90cc-4742-b680-9a17183940ed",
+          "sku": "AUR-FRM-002-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "cc3334cb-2d5a-49d5-a56c-f86f487974f7",
+          "sku": "AUR-FRM-002-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "208cf00d-a208-4c28-89b8-ff563890d517",
+          "sku": "AUR-FRM-002-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7dcf995f-82bd-4a71-8138-f870917f2dd9",
+          "sku": "AUR-FRM-002-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7f31b45b-2796-486c-bf29-dad214635b2a",
+          "sku": "AUR-FRM-002-WAR-L",
+          "color_name": "Warm White",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "80be186d-1ca3-4035-9945-6014247a9e95",
+          "sku": "AUR-FRM-002-WAR-M",
+          "color_name": "Warm White",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "450fee2e-c22e-4e55-8fb1-9d810c630fc2",
+          "sku": "AUR-FRM-002-WAR-S",
+          "color_name": "Warm White",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1ffbb661-ed9c-46ff-996a-1382e0e7c73f",
+          "sku": "AUR-FRM-002-WAR-XL",
+          "color_name": "Warm White",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "acae58e6-4bdf-45f8-8f61-9566c57581c7",
+      "slug": "everyday-trunk",
+      "name": "Everyday Trunk",
+      "department_slug": "form",
+      "department_name": "AUREN Form",
+      "category_slug": "underwear",
+      "category_name": "Underwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/everyday-trunk/front.jpg",
+      "price_paise": 160000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "ddbbf58a-c654-4dfc-9d09-f7b6dfefd988",
+          "sku": "AUR-FRM-003-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "58a1f5e8-56de-4291-8e62-18088b0d226c",
+          "sku": "AUR-FRM-003-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0ad5aa55-bd35-4f15-afe5-3131a13223c7",
+          "sku": "AUR-FRM-003-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ddeaec35-fc07-4717-bce6-df2ee8f522c9",
+          "sku": "AUR-FRM-003-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "d7d6c685-b14b-407c-b3a4-847d8a67693e",
+          "sku": "AUR-FRM-003-MUT-L",
+          "color_name": "Muted Grey",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "88790828-53a7-4756-8d0f-bb253542510b",
+          "sku": "AUR-FRM-003-MUT-M",
+          "color_name": "Muted Grey",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "bf142c13-5f41-47be-bb7e-9c78bb8a99af",
+          "sku": "AUR-FRM-003-MUT-S",
+          "color_name": "Muted Grey",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9428ef08-0ec5-4740-88a9-766337dd5875",
+          "sku": "AUR-FRM-003-MUT-XL",
+          "color_name": "Muted Grey",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "f4c531e6-d96d-4e72-bf15-18a1d3b85231",
+      "slug": "premium-boxer-brief",
+      "name": "Premium Boxer Brief",
+      "department_slug": "form",
+      "department_name": "AUREN Form",
+      "category_slug": "underwear",
+      "category_name": "Underwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/premium-boxer-brief/front.jpg",
+      "price_paise": 160000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 12,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "621d59a7-2da8-4024-a2dc-45b96bc40b94",
+          "sku": "AUR-FRM-001-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e0fdc4d4-c142-4db4-a887-44e98dc4832e",
+          "sku": "AUR-FRM-001-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "bb2c3cd0-a944-4893-835d-ed4e0e6464dd",
+          "sku": "AUR-FRM-001-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "606d282e-99f1-441c-a51f-238cd6afe764",
+          "sku": "AUR-FRM-001-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c6db39ac-8b99-4dfa-addf-21dbcfd5a06f",
+          "sku": "AUR-FRM-001-CHA-L",
+          "color_name": "Charcoal",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9076f864-09d5-41a6-a045-2411d67f4b2c",
+          "sku": "AUR-FRM-001-CHA-M",
+          "color_name": "Charcoal",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5d16472f-a357-47ab-9b89-a1dc727bb264",
+          "sku": "AUR-FRM-001-CHA-S",
+          "color_name": "Charcoal",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fefafe4f-e17a-466a-ab15-f890a7de84cf",
+          "sku": "AUR-FRM-001-CHA-XL",
+          "color_name": "Charcoal",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "05bb9e19-8906-4b26-b125-f020407543ba",
+          "sku": "AUR-FRM-001-STO-L",
+          "color_name": "Stone",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "287efb0f-53ea-4adf-a6a7-fba3242cb1f3",
+          "sku": "AUR-FRM-001-STO-M",
+          "color_name": "Stone",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0aeb309b-7a25-493a-9f88-18f7807083dc",
+          "sku": "AUR-FRM-001-STO-S",
+          "color_name": "Stone",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "26021195-cd6e-42e9-bc54-de3b5a709e89",
+          "sku": "AUR-FRM-001-STO-XL",
+          "color_name": "Stone",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "aaa53a08-bd86-41bb-81ae-d8dad99f95b9",
+      "slug": "premium-cotton-undershirt",
+      "name": "Premium Cotton Undershirt",
+      "department_slug": "form",
+      "department_name": "AUREN Form",
+      "category_slug": "underwear",
+      "category_name": "Underwear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/premium-cotton-undershirt/front.jpg",
+      "price_paise": 180000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "d83eb25b-cc7e-43d0-9ba5-6a405dfb5d82",
+          "sku": "AUR-FRM-005-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "cdc76f8c-f12f-4fe0-b5d9-dcdeb27b8dd3",
+          "sku": "AUR-FRM-005-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "16c079ea-5052-46c9-9f6a-5e836c069379",
+          "sku": "AUR-FRM-005-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "201fb302-abab-4873-8666-6d374f149f92",
+          "sku": "AUR-FRM-005-BLA-XL",
+          "color_name": "Black",
+          "size": "XL",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "65f7d479-4b68-4885-814d-4b06bdda1fc8",
+          "sku": "AUR-FRM-005-WAR-L",
+          "color_name": "Warm White",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fb7d6512-8539-421c-b8c8-e2b9bf79899c",
+          "sku": "AUR-FRM-005-WAR-M",
+          "color_name": "Warm White",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f42fd432-0b0e-42f7-b078-e8b3296b2345",
+          "sku": "AUR-FRM-005-WAR-S",
+          "color_name": "Warm White",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "93142335-6ea8-4778-a516-1435375bf0c8",
+          "sku": "AUR-FRM-005-WAR-XL",
+          "color_name": "Warm White",
+          "size": "XL",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "c3681465-aa30-4914-95bd-b6033841a568",
+      "slug": "leather-low-top-sneaker",
+      "name": "Leather Low-Top Sneaker",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/leather-low-top-sneaker/front.jpg",
+      "price_paise": 1390000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "4071383b-9e18-4852-8c64-595bcd846b82",
+          "sku": "AUR-FW-SNK-004-BLA-UK10",
+          "color_name": "Black",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b7a8a679-6114-492a-914e-22d635f733c9",
+          "sku": "AUR-FW-SNK-004-BLA-UK11",
+          "color_name": "Black",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b10ea3b3-83fe-477d-8495-01803ca27e6e",
+          "sku": "AUR-FW-SNK-004-BLA-UK7",
+          "color_name": "Black",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7e05aaed-8e62-48b7-9d2f-c7ad546e3ff2",
+          "sku": "AUR-FW-SNK-004-BLA-UK8",
+          "color_name": "Black",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a26436b1-b170-4c41-a04e-f83ec4f75fa1",
+          "sku": "AUR-FW-SNK-004-BLA-UK9",
+          "color_name": "Black",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "08349ddc-fdc8-4e27-a282-ee05a55f4bac",
+          "sku": "AUR-FW-SNK-004-WAR-UK10",
+          "color_name": "Warm White",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1974f4fd-e1c9-4856-b4f1-a82d1de354dd",
+          "sku": "AUR-FW-SNK-004-WAR-UK11",
+          "color_name": "Warm White",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c4401132-ca10-4a89-999e-39ba23a6a61e",
+          "sku": "AUR-FW-SNK-004-WAR-UK7",
+          "color_name": "Warm White",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a3891eb4-3aaf-4c6e-a6eb-298cb9884a8d",
+          "sku": "AUR-FW-SNK-004-WAR-UK8",
+          "color_name": "Warm White",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "8fed75d6-99f9-4b8b-96fe-2709b9fb88ac",
+          "sku": "AUR-FW-SNK-004-WAR-UK9",
+          "color_name": "Warm White",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "7d39f8b4-811c-433b-81d0-3c99e103d1af",
+      "slug": "minimal-leather-sneaker",
+      "name": "Minimal Leather Sneaker",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/minimal-leather-sneaker/front.jpg",
+      "price_paise": 1450000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "e5e02ce9-fdd0-4aed-bb8c-31b6f4bd9b7e",
+          "sku": "AUR-FW-SNK-001-BLA-UK10",
+          "color_name": "Black",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2167a86f-d2e5-418d-a803-c146fc67252b",
+          "sku": "AUR-FW-SNK-001-BLA-UK11",
+          "color_name": "Black",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "758c045b-13a2-44ab-b5f0-7549086139ba",
+          "sku": "AUR-FW-SNK-001-BLA-UK7",
+          "color_name": "Black",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0a67793d-413b-446a-8100-676ce4ed7ad4",
+          "sku": "AUR-FW-SNK-001-BLA-UK8",
+          "color_name": "Black",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "8a76cfcf-a0b1-4e46-b2b7-a5db238bbea0",
+          "sku": "AUR-FW-SNK-001-BLA-UK9",
+          "color_name": "Black",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5b876a1d-f28a-4975-b4e9-10eeef69cdd4",
+          "sku": "AUR-FW-SNK-001-WAR-UK10",
+          "color_name": "Warm White",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a58bc0b9-d528-4521-a0b9-7d24f3f81d6a",
+          "sku": "AUR-FW-SNK-001-WAR-UK11",
+          "color_name": "Warm White",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "331de20f-99c3-48aa-8e5f-7282e23eafc3",
+          "sku": "AUR-FW-SNK-001-WAR-UK7",
+          "color_name": "Warm White",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b02215cb-04e7-43b1-88dc-9fb7a746a565",
+          "sku": "AUR-FW-SNK-001-WAR-UK8",
+          "color_name": "Warm White",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "948b85e2-8bc6-4e91-a310-3dbaca97fdbf",
+          "sku": "AUR-FW-SNK-001-WAR-UK9",
+          "color_name": "Warm White",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "f8a1aac8-016f-4b65-8f3a-ba6f07ef65d5",
+      "slug": "retro-runner-sneaker",
+      "name": "Retro Runner Sneaker",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/retro-runner-sneaker/front.jpg",
+      "price_paise": 1550000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "dfe871f2-ec59-4626-b50d-b2ff5ea425a3",
+          "sku": "AUR-FW-SNK-003-BLA-UK10",
+          "color_name": "Black",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "eafca6da-eab5-494a-8317-b28056474c32",
+          "sku": "AUR-FW-SNK-003-BLA-UK11",
+          "color_name": "Black",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c73cf109-0216-4766-9a86-4725e23432fe",
+          "sku": "AUR-FW-SNK-003-BLA-UK7",
+          "color_name": "Black",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9517542f-bebc-46d9-b334-cab0d2686495",
+          "sku": "AUR-FW-SNK-003-BLA-UK8",
+          "color_name": "Black",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "930535e8-c34d-4ee3-9cdc-b5f9b7bf8f29",
+          "sku": "AUR-FW-SNK-003-BLA-UK9",
+          "color_name": "Black",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f0424da4-bcf7-4b90-a79b-2768697a6113",
+          "sku": "AUR-FW-SNK-003-MUT-UK10",
+          "color_name": "Muted Grey",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c7d68db1-5b4a-4b50-97c2-4cf28b111d53",
+          "sku": "AUR-FW-SNK-003-MUT-UK11",
+          "color_name": "Muted Grey",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b25a97e2-bcb8-4001-ac28-d53c26535974",
+          "sku": "AUR-FW-SNK-003-MUT-UK7",
+          "color_name": "Muted Grey",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "64a55e0a-fda5-4c96-acb4-5705f9ed3e23",
+          "sku": "AUR-FW-SNK-003-MUT-UK8",
+          "color_name": "Muted Grey",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2fc9fdb0-7d53-4191-bde9-b576136c25b5",
+          "sku": "AUR-FW-SNK-003-MUT-UK9",
+          "color_name": "Muted Grey",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "114893d2-51cd-4bb5-a9e8-d718bb22b428",
+      "slug": "suede-court-sneaker",
+      "name": "Suede Court Sneaker",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "sneakers",
+      "category_name": "Sneakers",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/suede-court-sneaker/front.jpg",
+      "price_paise": 1490000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "0e1e4fb1-2f0b-4955-b80a-aaeded22de0d",
+          "sku": "AUR-FW-SNK-002-CHA-UK10",
+          "color_name": "Charcoal",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "001e441b-6001-406f-bac9-80a8a406f080",
+          "sku": "AUR-FW-SNK-002-CHA-UK11",
+          "color_name": "Charcoal",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e8d5f593-d8b9-4d38-b9b1-ad03df977659",
+          "sku": "AUR-FW-SNK-002-CHA-UK7",
+          "color_name": "Charcoal",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b4a8beae-ca75-411e-beea-1738d6d05194",
+          "sku": "AUR-FW-SNK-002-CHA-UK8",
+          "color_name": "Charcoal",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "8b016bac-e274-410a-b5cc-e56320695544",
+          "sku": "AUR-FW-SNK-002-CHA-UK9",
+          "color_name": "Charcoal",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "cdaec3e2-c70b-47df-b629-317cbd64e7b3",
+          "sku": "AUR-FW-SNK-002-STO-UK10",
+          "color_name": "Stone",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9ebcc4a0-128d-48e6-b0d2-8d85beab2ce4",
+          "sku": "AUR-FW-SNK-002-STO-UK11",
+          "color_name": "Stone",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "67f2ace5-5d96-409b-9a92-63e8e555fce9",
+          "sku": "AUR-FW-SNK-002-STO-UK7",
+          "color_name": "Stone",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "19bf87bc-33ce-431c-8ff0-df5082b31512",
+          "sku": "AUR-FW-SNK-002-STO-UK8",
+          "color_name": "Stone",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5cbf72e9-d760-427a-97fb-287f148d02f0",
+          "sku": "AUR-FW-SNK-002-STO-UK9",
+          "color_name": "Stone",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "24f355e3-0021-4de5-b5f0-5689c6829aad",
+      "slug": "minimal-derby-shoe",
+      "name": "Minimal Derby Shoe",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "loafers-and-derbies",
+      "category_name": "Loafers & Dress Shoes",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/minimal-derby-shoe/front.jpg",
+      "price_paise": 1950000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "fff263bf-0258-4c0d-8c93-03a7c4f8a7e7",
+          "sku": "AUR-FW-DRB-001-BLA-UK10",
+          "color_name": "Black",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9139b689-c034-4d6b-8153-d063317e96a6",
+          "sku": "AUR-FW-DRB-001-BLA-UK11",
+          "color_name": "Black",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "71322090-84fb-4346-b808-768d7205b38b",
+          "sku": "AUR-FW-DRB-001-BLA-UK7",
+          "color_name": "Black",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "29b019e8-e55c-4b81-ab44-abe695b4aded",
+          "sku": "AUR-FW-DRB-001-BLA-UK8",
+          "color_name": "Black",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f1220957-96f2-4692-b440-46668f1eddcf",
+          "sku": "AUR-FW-DRB-001-BLA-UK9",
+          "color_name": "Black",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "f6b87331-ac54-43eb-8ed3-223a78aadd86",
+          "sku": "AUR-FW-DRB-001-CHA-UK10",
+          "color_name": "Charcoal",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "289de485-0d49-4de0-b811-17c3241b6caf",
+          "sku": "AUR-FW-DRB-001-CHA-UK11",
+          "color_name": "Charcoal",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "65f6fd24-fa77-4b5e-b829-bb3d3e7acbe2",
+          "sku": "AUR-FW-DRB-001-CHA-UK7",
+          "color_name": "Charcoal",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "032fd7bc-2f43-4461-be2f-90bf777c0415",
+          "sku": "AUR-FW-DRB-001-CHA-UK8",
+          "color_name": "Charcoal",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "71dd4ff7-55bf-405c-b58e-de42e41c7fc1",
+          "sku": "AUR-FW-DRB-001-CHA-UK9",
+          "color_name": "Charcoal",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "b26338c7-b85e-4191-909a-95a27c25a106",
+      "slug": "penny-loafer",
+      "name": "Penny Loafer",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "loafers-and-derbies",
+      "category_name": "Loafers & Dress Shoes",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/penny-loafer/front.jpg",
+      "price_paise": 1850000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "365b11c1-aba5-4fb3-aa8c-7e374ad3cfeb",
+          "sku": "AUR-FW-LOF-001-BLA-UK10",
+          "color_name": "Black",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "37fb22cf-53e4-4ef8-9cfe-63a052c1e05c",
+          "sku": "AUR-FW-LOF-001-BLA-UK11",
+          "color_name": "Black",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fbf3c3c3-f36d-4792-b53e-18bf748475b8",
+          "sku": "AUR-FW-LOF-001-BLA-UK7",
+          "color_name": "Black",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a5f722ee-258e-4198-a287-6762ad696bed",
+          "sku": "AUR-FW-LOF-001-BLA-UK8",
+          "color_name": "Black",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e31f0144-a530-4920-a818-6257b4f66b1a",
+          "sku": "AUR-FW-LOF-001-BLA-UK9",
+          "color_name": "Black",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1f85a39a-fa5d-4370-8e91-d460e4b4dca7",
+          "sku": "AUR-FW-LOF-001-OXB-UK10",
+          "color_name": "Oxblood",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "6fe2ad4a-86cd-46e9-a446-ab30b218de95",
+          "sku": "AUR-FW-LOF-001-OXB-UK11",
+          "color_name": "Oxblood",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "dbef704b-234a-42a1-8a6b-8c68d42384de",
+          "sku": "AUR-FW-LOF-001-OXB-UK7",
+          "color_name": "Oxblood",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "01a434d8-8404-4bf4-9bc8-e8fc0e7d2400",
+          "sku": "AUR-FW-LOF-001-OXB-UK8",
+          "color_name": "Oxblood",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2f1db266-41f1-4758-a9c8-dcf0ec4c576a",
+          "sku": "AUR-FW-LOF-001-OXB-UK9",
+          "color_name": "Oxblood",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "00f9de07-10e6-4763-b6e1-673de8321e8a",
+      "slug": "suede-driving-loafer",
+      "name": "Suede Driving Loafer",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "loafers-and-derbies",
+      "category_name": "Loafers & Dress Shoes",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/suede-driving-loafer/front.jpg",
+      "price_paise": 1590000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "3993b93e-6b03-468d-a548-590c3f363b42",
+          "sku": "AUR-FW-LOF-002-ESP-UK10",
+          "color_name": "Espresso",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "60aeeb22-b818-4425-9c71-f096b06c7290",
+          "sku": "AUR-FW-LOF-002-ESP-UK11",
+          "color_name": "Espresso",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7575b373-3216-4df2-9452-6707065545c3",
+          "sku": "AUR-FW-LOF-002-ESP-UK7",
+          "color_name": "Espresso",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "84489622-09f1-4474-9e1d-aa0b1bfe3e96",
+          "sku": "AUR-FW-LOF-002-ESP-UK8",
+          "color_name": "Espresso",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "67b68de0-1923-4116-a541-24c6c14bca34",
+          "sku": "AUR-FW-LOF-002-ESP-UK9",
+          "color_name": "Espresso",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b583235b-71eb-49b7-938c-783aa2357f7e",
+          "sku": "AUR-FW-LOF-002-STO-UK10",
+          "color_name": "Stone",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a48b094b-3698-44c2-bdbc-fc968600f6a6",
+          "sku": "AUR-FW-LOF-002-STO-UK11",
+          "color_name": "Stone",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e111d1ed-72e5-49e0-bab7-523473effff0",
+          "sku": "AUR-FW-LOF-002-STO-UK7",
+          "color_name": "Stone",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "250fc1ac-3d8d-4673-955e-e1de0f2e7847",
+          "sku": "AUR-FW-LOF-002-STO-UK8",
+          "color_name": "Stone",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "95833ba3-2218-4e1b-ad6f-55fac32c5dee",
+          "sku": "AUR-FW-LOF-002-STO-UK9",
+          "color_name": "Stone",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "7cc1bb3b-332d-4b18-8a47-6ad313a256e1",
+      "slug": "leather-chelsea-boot",
+      "name": "Leather Chelsea Boot",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "boots-and-sandals",
+      "category_name": "Boots & Sandals",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/leather-chelsea-boot/front.jpg",
+      "price_paise": 2150000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "d6883e34-1e70-48c5-8fd1-2d83bef67592",
+          "sku": "AUR-FW-BOT-001-BLA-UK10",
+          "color_name": "Black",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "458d66da-e79b-47eb-b175-339a05b75fad",
+          "sku": "AUR-FW-BOT-001-BLA-UK11",
+          "color_name": "Black",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "50d894c9-59ab-4e83-92aa-0829d827349a",
+          "sku": "AUR-FW-BOT-001-BLA-UK7",
+          "color_name": "Black",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "076e55bb-3f86-4ab5-b293-193cd1443a7b",
+          "sku": "AUR-FW-BOT-001-BLA-UK8",
+          "color_name": "Black",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "8d905040-e221-4523-9479-92ec57ea0730",
+          "sku": "AUR-FW-BOT-001-BLA-UK9",
+          "color_name": "Black",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "33d12d6e-54fe-48e6-a5d6-fc6bb7488987",
+          "sku": "AUR-FW-BOT-001-ESP-UK10",
+          "color_name": "Espresso",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "df83e77e-e8a9-4323-a394-3f06e844e08b",
+          "sku": "AUR-FW-BOT-001-ESP-UK11",
+          "color_name": "Espresso",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "13c70afe-f9e2-4ca3-a3bc-a35262a90209",
+          "sku": "AUR-FW-BOT-001-ESP-UK7",
+          "color_name": "Espresso",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "878cc9ea-33b0-4ecb-b0d2-2562cfc66a77",
+          "sku": "AUR-FW-BOT-001-ESP-UK8",
+          "color_name": "Espresso",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "495c2e57-142a-456b-9127-15af9f99d34f",
+          "sku": "AUR-FW-BOT-001-ESP-UK9",
+          "color_name": "Espresso",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "e7a4ce4e-a24e-49ef-84d7-65b7a0553b1d",
+      "slug": "minimal-leather-sandal",
+      "name": "Minimal Leather Sandal",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "boots-and-sandals",
+      "category_name": "Boots & Sandals",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/minimal-leather-sandal/front.jpg",
+      "price_paise": 980000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "d6201416-c73f-42f4-9d66-bfbc17f09760",
+          "sku": "AUR-FW-SND-001-BLA-UK10",
+          "color_name": "Black",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "bcd2a676-7f1e-471c-b94b-e46a75e6e145",
+          "sku": "AUR-FW-SND-001-BLA-UK11",
+          "color_name": "Black",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "374581ca-0eba-4e78-a7c3-a56af9002533",
+          "sku": "AUR-FW-SND-001-BLA-UK7",
+          "color_name": "Black",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e662532d-d250-4da7-9441-d179d6a042a4",
+          "sku": "AUR-FW-SND-001-BLA-UK8",
+          "color_name": "Black",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "9e1af144-a620-4d6d-a4ba-a47d5e44136b",
+          "sku": "AUR-FW-SND-001-BLA-UK9",
+          "color_name": "Black",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "506fa6e9-9821-4bcf-8030-31fcdee76b99",
+          "sku": "AUR-FW-SND-001-ESP-UK10",
+          "color_name": "Espresso",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "e9c26330-6d81-476f-8da8-fd4516417a49",
+          "sku": "AUR-FW-SND-001-ESP-UK11",
+          "color_name": "Espresso",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "30548b36-949a-4e51-978f-d5267ac04aba",
+          "sku": "AUR-FW-SND-001-ESP-UK7",
+          "color_name": "Espresso",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "b3a8d9a7-b822-4d27-bdd1-42907b844e34",
+          "sku": "AUR-FW-SND-001-ESP-UK8",
+          "color_name": "Espresso",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "d5ca4177-c335-4256-9e1d-b749d30b7b5b",
+          "sku": "AUR-FW-SND-001-ESP-UK9",
+          "color_name": "Espresso",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "5ed5b260-4282-4918-b68a-de44a571c4ca",
+      "slug": "suede-chukka-boot",
+      "name": "Suede Chukka Boot",
+      "department_slug": "footwear",
+      "department_name": "AUREN Footwear",
+      "category_slug": "boots-and-sandals",
+      "category_name": "Boots & Sandals",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/suede-chukka-boot/front.jpg",
+      "price_paise": 1890000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 10,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "001c4e91-36be-4873-b4be-2bcad870bd3e",
+          "sku": "AUR-FW-BOT-002-CHA-UK10",
+          "color_name": "Charcoal",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "2710198b-8b13-4220-9fe0-037ce144332f",
+          "sku": "AUR-FW-BOT-002-CHA-UK11",
+          "color_name": "Charcoal",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "75d4376e-cc6a-424c-9ad5-78a890a4c493",
+          "sku": "AUR-FW-BOT-002-CHA-UK7",
+          "color_name": "Charcoal",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "29627f05-3858-49f4-9643-05a5667b4543",
+          "sku": "AUR-FW-BOT-002-CHA-UK8",
+          "color_name": "Charcoal",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ebb0e629-18c8-4646-811e-7f36589b4620",
+          "sku": "AUR-FW-BOT-002-CHA-UK9",
+          "color_name": "Charcoal",
+          "size": "UK 9",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "88490a0c-3bd2-498c-8664-689fec52caf9",
+          "sku": "AUR-FW-BOT-002-STO-UK10",
+          "color_name": "Stone",
+          "size": "UK 10",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "23962591-9c77-40aa-bd26-7f49577f9a11",
+          "sku": "AUR-FW-BOT-002-STO-UK11",
+          "color_name": "Stone",
+          "size": "UK 11",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "fbe1f9f6-6280-4638-a637-872149244106",
+          "sku": "AUR-FW-BOT-002-STO-UK7",
+          "color_name": "Stone",
+          "size": "UK 7",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "5d25205e-a923-4b5c-b34c-fad68d1cb2b6",
+          "sku": "AUR-FW-BOT-002-STO-UK8",
+          "color_name": "Stone",
+          "size": "UK 8",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "58a9384c-17fb-4b4f-b11d-ffc71861dc11",
+          "sku": "AUR-FW-BOT-002-STO-UK9",
+          "color_name": "Stone",
+          "size": "UK 9",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "82a31749-b0c5-4f3b-ba9e-c187a30248bb",
+      "slug": "compact-sling-bag",
+      "name": "Compact Sling Bag",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/compact-sling-bag/front.jpg",
+      "price_paise": 980000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "1b95fbaa-23c6-4b4d-a59a-dc625b9121b2",
+          "sku": "AUR-ACC-BAG-005-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c165125b-0928-4477-a3df-015750a6ad5c",
+          "sku": "AUR-ACC-BAG-005-MUT-OS",
+          "color_name": "Muted Grey",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "b7c65c92-f290-40eb-b451-f05d8f802aac",
+      "slug": "everyday-leather-backpack",
+      "name": "Everyday Leather Backpack",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/everyday-leather-backpack/front.jpg",
+      "price_paise": 2250000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "a1819055-4aa8-4813-b033-604b35451011",
+          "sku": "AUR-ACC-BAG-003-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "bca12406-494d-4207-ab24-6c60b5a872d3",
+          "sku": "AUR-ACC-BAG-003-CHA-OS",
+          "color_name": "Charcoal",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "83b176ce-4ab8-4da2-b98a-dc01532c4b58",
+      "slug": "minimal-crossbody-bag",
+      "name": "Minimal Crossbody Bag",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/minimal-crossbody-bag/front.jpg",
+      "price_paise": 1250000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "f7cbdfa0-8f8b-435a-8030-f1ff490515c7",
+          "sku": "AUR-ACC-BAG-002-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "3143e5a6-040a-47fa-9f62-66720ab78949",
+          "sku": "AUR-ACC-BAG-002-STO-OS",
+          "color_name": "Stone",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "8b1aa29b-eae7-416a-9404-741dfbcb3123",
+      "slug": "structured-leather-tote",
+      "name": "Structured Leather Tote",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/structured-leather-tote/front.jpg",
+      "price_paise": 1850000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "397ad54c-c099-472f-a6ad-87a214e2d3fa",
+          "sku": "AUR-ACC-BAG-001-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "70b60832-cd76-4ae3-a7c4-eaf399a79962",
+          "sku": "AUR-ACC-BAG-001-CHA-OS",
+          "color_name": "Charcoal",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "0e53f51b-5a79-48d8-b90f-3c36b0c41d43",
+      "slug": "travel-organiser-pouch",
+      "name": "Travel Organiser Pouch",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/travel-organiser-pouch/front.jpg",
+      "price_paise": 720000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "f5630531-6e2b-48a9-8225-619571dc61e6",
+          "sku": "AUR-ACC-BAG-006-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "428e3d06-2341-47b2-afe7-295636797f17",
+          "sku": "AUR-ACC-BAG-006-CHA-OS",
+          "color_name": "Charcoal",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "40b31aa1-11af-48ad-976b-1ce65ef62285",
+      "slug": "weekender-duffel",
+      "name": "Weekender Duffel",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "bags-and-carry",
+      "category_name": "Bags & Carry",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/weekender-duffel/front.jpg",
+      "price_paise": 2650000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "bcf1e275-9ce8-48fd-9f34-b9152c7113fd",
+          "sku": "AUR-ACC-BAG-004-BLA-OS",
+          "color_name": "Black",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "7e217ebc-034e-45df-bb02-abbc64a9d429",
+          "sku": "AUR-ACC-BAG-004-ESP-OS",
+          "color_name": "Espresso",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "a78acbe6-94a2-415f-a4c0-9f2d69614cd2",
+      "slug": "cashmere-blend-scarf",
+      "name": "Cashmere-Blend Scarf",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/cashmere-blend-scarf/front.jpg",
+      "price_paise": 780000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "8fa4f6e2-69a0-4053-93b8-32bb823c69c2",
+          "sku": "AUR-ACC-EVD-003-MUT-OS",
+          "color_name": "Muted Grey",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "0f60213d-0973-433e-9255-8c4a769aae56",
+          "sku": "AUR-ACC-EVD-003-OXB-OS",
+          "color_name": "Oxblood",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "24f9af22-b593-45d8-b54b-97970c22b1d2",
+      "slug": "leather-gloves",
+      "name": "Leather Gloves",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/leather-gloves/front.jpg",
+      "price_paise": 680000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 6,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "a648aa8a-71be-42ea-9561-880602c8b647",
+          "sku": "AUR-ACC-EVD-004-BLA-L",
+          "color_name": "Black",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "4906a966-d02f-4c13-9691-9e8b5998f6a0",
+          "sku": "AUR-ACC-EVD-004-BLA-M",
+          "color_name": "Black",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "a99177d4-7755-441b-a52f-b3dad07c6c5a",
+          "sku": "AUR-ACC-EVD-004-BLA-S",
+          "color_name": "Black",
+          "size": "S",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ba8eb28a-064e-4030-9714-7132d59acc22",
+          "sku": "AUR-ACC-EVD-004-ESP-L",
+          "color_name": "Espresso",
+          "size": "L",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "ccce813a-20fe-4d6c-9a6e-e5c734da0388",
+          "sku": "AUR-ACC-EVD-004-ESP-M",
+          "color_name": "Espresso",
+          "size": "M",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "1fdd72f9-a60a-4342-8145-46994844f553",
+          "sku": "AUR-ACC-EVD-004-ESP-S",
+          "color_name": "Espresso",
+          "size": "S",
+          "stock_quantity": 0
+        }
+      ]
+    },
+    {
+      "product_id": "69865d6f-adea-4f56-8740-fde2f4db1527",
+      "slug": "merino-wool-scarf",
+      "name": "Merino Wool Scarf",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "READY",
+      "primary_image_path": "/images/concepts/merino-wool-scarf/front.jpg",
+      "price_paise": 460000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0,
+      "group": "Group A \u2014 Approval and inventory required",
+      "blockers": [
+        "approval_status=COMING_SOON",
+        "zero_stock_across_all_active_variants"
+      ],
+      "recommended_onboarding_category": "INVENTORY REQUIRED",
+      "variants": [
+        {
+          "variant_id": "b7a46ad1-6252-4174-95ad-c85abcb396db",
+          "sku": "AUR-ACC-EVD-002-CHA-OS",
+          "color_name": "Charcoal",
+          "size": "OS",
+          "stock_quantity": 0
+        },
+        {
+          "variant_id": "c170116a-c198-4c55-a61d-4d5cd77b8306",
+          "sku": "AUR-ACC-EVD-002-STO-OS",
+          "color_name": "Stone",
+          "size": "OS",
+          "stock_quantity": 0
+        }
+      ]
+    }
+  ],
+  "coming_soon_products_35": [
+    {
+      "product_id": "3c670f64-8b79-481c-8f64-6e35e280c2ba",
+      "slug": "spf-facial-sunscreen",
+      "name": "SPF Facial Sunscreen",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "skincare",
+      "category_name": "Skincare",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 160000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "de60f114-7e9d-48d0-955b-84b08d214c13",
+      "slug": "finishing-pomade",
+      "name": "Finishing Pomade",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "hair-styling",
+      "category_name": "Hair Styling",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 120000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "4300de78-2d00-488c-a1a9-a71fc3d29d28",
+      "slug": "hair-styling-cream",
+      "name": "Hair Styling Cream",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "hair-styling",
+      "category_name": "Hair Styling",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 120000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "3fb58120-a2e9-4b9a-a05e-8218c0297628",
+      "slug": "texture-spray",
+      "name": "Texture Spray",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "hair-styling",
+      "category_name": "Hair Styling",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 130000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "03c7608e-aa61-4e1d-9f23-88bc1789fc48",
+      "slug": "multi-purpose-grooming-trimmer",
+      "name": "Multi-Purpose Grooming Trimmer",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "grooming-tools",
+      "category_name": "Grooming Tools",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 650000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "a621112d-ffda-48e6-89bf-fcf74bb26230",
+      "slug": "professional-hair-trimmer",
+      "name": "Professional Hair Trimmer",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "grooming-tools",
+      "category_name": "Grooming Tools",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 740000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "ca768b94-bbfd-454f-b3c8-312797646214",
+      "slug": "fresh-eau-de-parfum",
+      "name": "Fresh Eau de Parfum",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "fragrance",
+      "category_name": "Fragrance",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 500000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "a1d6571e-639f-4515-8029-633a84db6011",
+      "slug": "signature-eau-de-parfum",
+      "name": "Signature Eau de Parfum",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "fragrance",
+      "category_name": "Fragrance",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 500000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "7ad9bad0-050a-4ccd-91d7-5864c6479f65",
+      "slug": "travel-fragrance",
+      "name": "Travel Fragrance",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "fragrance",
+      "category_name": "Fragrance",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 220000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "22d6ba13-f83b-40c9-a570-e372f4c16c01",
+      "slug": "woody-eau-de-parfum",
+      "name": "Woody Eau de Parfum",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "fragrance",
+      "category_name": "Fragrance",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 520000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "028d3495-24c3-446c-b228-20d660360dd9",
+      "slug": "body-moisturiser",
+      "name": "Body Moisturiser",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "body-care",
+      "category_name": "Body Care",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 140000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "d5ac03d8-6286-414f-9da6-e542f27041a6",
+      "slug": "body-wash",
+      "name": "Body Wash",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "body-care",
+      "category_name": "Body Care",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 140000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "03374120-0ba6-4387-a9ba-846f598bd788",
+      "slug": "deodorant",
+      "name": "Deodorant",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "body-care",
+      "category_name": "Body Care",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 110000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "385f9639-77ce-49f9-acec-fecfdad9153d",
+      "slug": "hand-and-body-cleanser",
+      "name": "Hand and Body Cleanser",
+      "department_slug": "rituals",
+      "department_name": "AUREN Rituals",
+      "category_slug": "body-care",
+      "category_name": "Body Care",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 130000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "610a008c-1421-4311-a701-2dbc56b03155",
+      "slug": "box-chain-necklace",
+      "name": "Box Chain Necklace",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 680000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "d2c5adc7-ea8b-416c-87cb-3ccc4e378308",
+      "slug": "brushed-silver-band-ring",
+      "name": "Brushed Silver Band Ring",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 480000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 5,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "33c0fa76-a360-4453-9706-3a22801b133a",
+      "slug": "figaro-chain",
+      "name": "Figaro Chain",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 720000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "bc3d86c6-dff2-4c51-a716-a02233c0e18c",
+      "slug": "fine-curb-chain",
+      "name": "Fine Curb Chain",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 650000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "01208a23-4128-42d0-904a-3a03e7cdad06",
+      "slug": "link-bracelet",
+      "name": "Link Bracelet",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 790000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "2a628087-921c-467e-b28b-7e0e1d1b2e71",
+      "slug": "minimal-cuff-bracelet",
+      "name": "Minimal Cuff Bracelet",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 740000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "41e69874-b0f8-4d32-b43d-9a26d8f72152",
+      "slug": "minimal-signet-ring",
+      "name": "Minimal Signet Ring",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 590000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 5,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "4cb5e977-18c9-4301-863e-b656ad1d43b6",
+      "slug": "sculpted-ring",
+      "name": "Sculpted Ring",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "jewellery",
+      "category_name": "Jewellery",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 620000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 5,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "4313c696-500f-40e4-9057-c7dbb3c4518a",
+      "slug": "classic-acetate-sunglasses",
+      "name": "Classic Acetate Sunglasses",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 890000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "173cb08a-04cb-4a2d-8487-186c72441199",
+      "slug": "everyday-optical-frames",
+      "name": "Everyday Optical Frames",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 850000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "aeb67cbf-d205-447a-97ca-09c4ead91cf6",
+      "slug": "minimal-metal-sunglasses",
+      "name": "Minimal Metal Sunglasses",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 950000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "afc16f7d-269f-4530-adca-0b22b493fe8c",
+      "slug": "tortoiseshell-sunglasses",
+      "name": "Tortoiseshell Sunglasses",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "eyewear",
+      "category_name": "Eyewear",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 890000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "33d19736-f95e-448c-815a-e54cda081d97",
+      "slug": "leather-cardholder",
+      "name": "Leather Cardholder",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 340000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "10edc0a0-f79d-4b6c-8e60-6b1ec5550997",
+      "slug": "leather-key-organiser",
+      "name": "Leather Key Organiser",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 290000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "2280bfe1-e72c-4b0b-a246-69de414ff21d",
+      "slug": "minimal-money-clip",
+      "name": "Minimal Money Clip",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 320000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "953c9c22-53be-4aff-af9a-08f9f4ec8eeb",
+      "slug": "passport-holder",
+      "name": "Passport Holder",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 460000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "ca3bfa2b-d86b-428f-89e7-5f5dba8717c4",
+      "slug": "slim-leather-wallet",
+      "name": "Slim Leather Wallet",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "leather-objects",
+      "category_name": "Leather Objects",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 480000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "f0f6030b-b35e-4dbe-97c7-74fd2cca7487",
+      "slug": "minimal-tie-bar",
+      "name": "Minimal Tie Bar",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 350000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "0f9c3e92-83a5-41c9-b8f1-e687ef91583e",
+      "slug": "premium-cotton-cap",
+      "name": "Premium Cotton Cap",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 260000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 2,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "463239ac-8291-448a-a070-b2d4190cd697",
+      "slug": "reversible-leather-belt",
+      "name": "Reversible Leather Belt",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 540000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 8,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    },
+    {
+      "product_id": "c2731136-114f-415f-b7d6-f79be02e8766",
+      "slug": "sculpted-cufflinks",
+      "name": "Sculpted Cufflinks",
+      "department_slug": "accessories",
+      "department_name": "AUREN Accessories",
+      "category_slug": "everyday-accessories",
+      "category_name": "Everyday Accessories",
+      "approval_status": "COMING_SOON",
+      "availability_state": "UNAVAILABLE",
+      "is_purchasable": false,
+      "image_readiness": "COMING_SOON",
+      "primary_image_path": null,
+      "price_paise": 520000,
+      "currency": "INR",
+      "fulfillment_mode": "READY_TO_WEAR",
+      "required_membership_tier": "STANDARD",
+      "active_variant_count": 1,
+      "in_stock_variant_count": 0,
+      "total_stock": 0
+    }
+  ]
+}

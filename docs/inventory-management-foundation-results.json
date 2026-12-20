@@ -1,0 +1,70 @@
+{
+  "status": "IMPLEMENTATION_COMPLETE",
+  "date": "2026-12-20",
+  "migration": {
+    "version": "027_inventory_ledger",
+    "table": "inventory_movements",
+    "append_only_enforcement": [
+      "SQLite BEFORE UPDATE and BEFORE DELETE triggers raising ABORT",
+      "SQLAlchemy before_update and before_delete event listeners raising ValueError",
+      "Unique partial index ix_inventory_movements_idem on idempotency_key WHERE idempotency_key IS NOT NULL"
+    ]
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/inventory",
+      "authorization": "require_roles('CURATOR', 'ADMIN')",
+      "purpose": "Searchable variant inventory list with commercial state and recent movements"
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/admin/inventory/movements",
+      "authorization": "require_roles('CURATOR', 'ADMIN')",
+      "purpose": "List immutable stock movement ledger entries"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/admin/inventory/receive",
+      "authorization": "require_roles('CURATOR', 'ADMIN')",
+      "purpose": "Atomically increment ProductVariant.stock_quantity and append InventoryMovement with idempotency support"
+    }
+  ],
+  "frontend_routes": [
+    "/atelier/inventory"
+  ],
+  "files_created_or_updated": [
+    "backend/app/commerce/models/inventory.py",
+    "backend/app/commerce/models/__init__.py",
+    "backend/app/commerce/migrations/runner.py",
+    "backend/app/commerce/schemas/inventory.py",
+    "backend/app/commerce/services/inventory_service.py",
+    "backend/app/commerce/routers/inventory.py",
+    "backend/app/commerce/routers/__init__.py",
+    "backend/tests/test_inventory_foundation.py",
+    "frontend/types/commerce.ts",
+    "frontend/lib/api-client.ts",
+    "frontend/components/atelier/InventoryManagementWorkspace.tsx",
+    "frontend/app/atelier/inventory/page.tsx"
+  ],
+  "live_database_preserved": {
+    "integrity": "ok",
+    "products": 100,
+    "variants": 536,
+    "product_images": 105,
+    "total_stock": 1159,
+    "approved_products": 10,
+    "coming_soon_products": 90,
+    "inventory_movements": 0
+  },
+  "verification": {
+    "backend_pytest": {
+      "command": ".venv/bin/python -m pytest tests/test_inventory_foundation.py tests/test_catalogue_100.py tests/test_catalogue_60.py tests/test_commerce_api.py tests/test_merchandising_m17_1.py -q",
+      "passed": 17,
+      "failed": 0
+    },
+    "frontend_tsc": "passed",
+    "frontend_lint": "passed (0 errors, 13 pre-existing warnings)",
+    "frontend_build": "passed"
+  }
+}

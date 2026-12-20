@@ -1,0 +1,50 @@
+{
+  "correction_id": "auren-scarf-image-correction",
+  "product": {
+    "product_id": "fba32841-4613-4a08-a1ec-fdc1ff57507c",
+    "name": "Fine Merino Scarf",
+    "slug": "fine-merino-scarf",
+    "sku": "AUR-AC-003-CHA-OS",
+    "primary_colour": "Charcoal",
+    "material": "Brushed extra-fine merino"
+  },
+  "original_asset": {
+    "path": "frontend/public/images/concepts/fine-merino-scarf/front.jpg",
+    "preserved": true,
+    "format": "JPEG",
+    "dimensions": "864x1152",
+    "file_bytes": 551304,
+    "sha256": "9c3790af62514cb3aff462feda12857aea01603735b940360418035ae8a6f980",
+    "held_reasons": [
+      "Subtle tonal herringbone twill weave",
+      "Short micro-fringe ends instead of clean selvedge/hemmed finish"
+    ]
+  },
+  "candidate_asset": {
+    "path": "frontend/public/images/concepts/fine-merino-scarf/front-candidate.jpg",
+    "format": "JPEG",
+    "dimensions": "864x1152",
+    "file_bytes": 310137,
+    "sha256": "bbe0973554b79b8e7e8829ced1a2050738c002f02310e8b21225abffa070065e",
+    "status": "READY_FOR_INDEPENDENT_REVIEW"
+  },
+  "visual_inspection": {
+    "charcoal_colour_match": "pass",
+    "plain_weave_brushed_surface": "pass",
+    "no_herringbone_or_twill": "pass",
+    "clean_selvedge_and_hemmed_ends": "pass",
+    "no_fringe": "pass",
+    "proportions_and_drape": "pass",
+    "editorial_lighting_and_backdrop": "pass",
+    "no_text_branding_or_watermark": "pass"
+  },
+  "boundaries_verified": {
+    "database_modified": false,
+    "candidate_published": false,
+    "original_overwritten": false,
+    "seven_published_images_untouched": true,
+    "batch_02_started": false,
+    "total_product_images_in_db": 80,
+    "scarf_product_images_in_db": 0
+  }
+}

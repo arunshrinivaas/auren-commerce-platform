@@ -1,0 +1,95 @@
+{
+  "target_calibration_height_cm": 179.0,
+  "mediapipe_pose_summary": {
+    "total_frames": 88,
+    "sampled_frames": 8,
+    "valid_frames": 4,
+    "frames": [
+      {
+        "frame_idx": 0,
+        "lighting_score": 0.406,
+        "pose_detected": false,
+        "valid": false
+      },
+      {
+        "frame_idx": 12,
+        "lighting_score": 0.407,
+        "pose_detected": false,
+        "valid": false
+      },
+      {
+        "frame_idx": 24,
+        "lighting_score": 0.561,
+        "pose_detected": false,
+        "valid": false
+      },
+      {
+        "frame_idx": 37,
+        "lighting_score": 0.558,
+        "pose_detected": false,
+        "valid": false
+      },
+      {
+        "frame_idx": 49,
+        "lighting_score": 0.415,
+        "framing_score": 0.758,
+        "mean_visibility": 0.969,
+        "pose_detected": true,
+        "seg_chest_width_cm": 57.9,
+        "valid": true
+      },
+      {
+        "frame_idx": 62,
+        "lighting_score": 0.415,
+        "framing_score": 0.756,
+        "mean_visibility": 0.972,
+        "pose_detected": true,
+        "seg_chest_width_cm": 57.8,
+        "valid": true
+      },
+      {
+        "frame_idx": 74,
+        "lighting_score": 0.633,
+        "framing_score": 0.881,
+        "mean_visibility": 0.813,
+        "pose_detected": true,
+        "seg_chest_width_cm": 60.8,
+        "valid": true
+      },
+      {
+        "frame_idx": 87,
+        "lighting_score": 0.633,
+        "framing_score": 0.885,
+        "mean_visibility": 0.815,
+        "pose_detected": true,
+        "seg_chest_width_cm": 59.8,
+        "valid": true
+      }
+    ],
+    "median_estimates": {
+      "shoulder_joint_span_cm": 38.33,
+      "hip_joint_span_cm": 20.67,
+      "arm_length_cm": 60.08,
+      "inseam_cm": 77.55
+    }
+  },
+  "mhr_reconstruction": {
+    "model": "Meta MHR (facebookresearch/MHR, Apache 2.0)",
+    "lod": 1,
+    "vertices": 18439,
+    "faces": 36874,
+    "load_time_s": 2.735,
+    "fit_time_s": 0.975,
+    "glb_path": "/Users/arun/Documents/Projects/AUREN - ECommerce/experiments/digital-human-poc/output/mhr_reconstructed_human.glb",
+    "glb_size_bytes": 664736,
+    "measured_from_mesh_cm": {
+      "height_cm": 177.78,
+      "shoulder_width_cm": 43.53,
+      "chest_circumference_cm": 146.34,
+      "waist_circumference_cm": 131.97,
+      "hip_circumference_cm": 126.91,
+      "inseam_approx_cm": 80.0
+    },
+    "identity_coeffs_l2": 17.1823
+  }
+}

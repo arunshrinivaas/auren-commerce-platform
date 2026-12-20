@@ -1,0 +1,51 @@
+{
+  "upgrade_id": "auren-wide-desktop-storefront-layout",
+  "date": "2026-12-19",
+  "css_changes": {
+    "file": "frontend/app/globals.css",
+    "gutter_token": "clamp(16px, 2.25vw, 48px)",
+    "container_rules": ".auren-container, .auren-container-editorial { width: 100%; max-width: none; margin-inline: auto; padding-inline: var(--auren-gutter); }",
+    "ultrawide_grid_breakpoint": "@media (min-width: 2048px) { .auren-product-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }"
+  },
+  "measurements": [
+    { "viewport": "2560x1440", "gutter_px": 48, "container_width": 2560, "grid_width": 2464, "grid_cols": 6, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "2048x1280", "gutter_px": 46, "container_width": 2048, "grid_width": 1956, "grid_cols": 6, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "1920x1080", "gutter_px": 43, "container_width": 1920, "grid_width": 1834, "grid_cols": 5, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "1536x900", "gutter_px": 35, "container_width": 1536, "grid_width": 1467, "grid_cols": 5, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "1440x900", "gutter_px": 32, "container_width": 1440, "grid_width": 1375, "grid_cols": 4, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "1024x768", "gutter_px": 23, "container_width": 1024, "grid_width": 978, "grid_cols": 3, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "768x1024", "gutter_px": 17, "container_width": 768, "grid_width": 733, "grid_cols": 2, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "390x844", "gutter_px": 16, "container_width": 390, "grid_width": 358, "grid_cols": 1, "asymmetry_px": 0, "overflow_x": false },
+    { "viewport": "375x812", "gutter_px": 16, "container_width": 375, "grid_width": 343, "grid_cols": 1, "asymmetry_px": 0, "overflow_x": false }
+  ],
+  "tests": {
+    "frontend_typecheck": { "command": "npx tsc --noEmit", "exit_code": 0 },
+    "frontend_lint": { "command": "npm run lint", "errors": 0, "warnings": 13 },
+    "playwright_suites": {
+      "files": [
+        "frontend/e2e/responsive-storefront-alignment.spec.ts",
+        "frontend/e2e/storefront-visibility-and-layout.spec.ts"
+      ],
+      "passed": 14,
+      "failed": 0
+    }
+  },
+  "screenshots_before": [
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_before_2560_home.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_before_2560_footwear.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_before_2560_pdp.png"
+  ],
+  "screenshots_after": [
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_home.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_new_arrivals.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_clothing.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_footwear.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_accessories.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_rituals.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_form.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2560_pdp.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2048_home.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2048_footwear.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/wide_after_2048_pdp.png"
+  ]
+}

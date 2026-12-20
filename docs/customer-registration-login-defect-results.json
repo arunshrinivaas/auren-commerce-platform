@@ -1,0 +1,58 @@
+{
+  "defect_id": "auren-registration-to-login-auth-defect",
+  "date": "2026-12-19",
+  "customer_record_inspected": {
+    "customer_id": "6bfc88a0-a1ee-4093-b582-eac268abd88a",
+    "exists": true,
+    "role": "CUSTOMER",
+    "is_active": 1,
+    "created_at": "2026-12-19 19:17:41.369857",
+    "hash_algorithm": "Argon2id ($argon2id$v=19)",
+    "hash_length": 97,
+    "valid_argon2id_format": true,
+    "modified": false
+  },
+  "files_changed": [
+    "frontend/app/account/page.tsx",
+    "frontend/lib/api-client.ts"
+  ],
+  "prior_related_auth_fixes_verified": [
+    "frontend/app/api/commerce/[...path]/route.ts",
+    "backend/app/core/security.py"
+  ],
+  "database_changes": {
+    "migrations_added": 0,
+    "existing_customer_modified": false,
+    "ephemeral_test_customer_cleaned_up": true
+  },
+  "tests": {
+    "backend_pytest": {
+      "files": [
+        "tests/test_commerce_api.py",
+        "tests/test_order_privacy_m16_1.py",
+        "tests/test_tryon_m18_2.py",
+        "tests/test_digital_wardrobe_m13_1.py"
+      ],
+      "passed": 16,
+      "failed": 0
+    },
+    "frontend_typecheck": { "command": "npx tsc --noEmit", "exit_code": 0 },
+    "frontend_lint": { "command": "npm run lint", "errors": 0, "warnings": 13 },
+    "frontend_build": { "command": "npm run build", "exit_code": 0 },
+    "production_browser_e2e": {
+      "register_http_status": 201,
+      "register_confirmation_visible": true,
+      "tryon_body_model_status": 200,
+      "wardrobe_items_status": 200,
+      "after_logout_me_status": 401,
+      "duplicate_register_ui_error": "An account with this email already exists.",
+      "wrong_password_ui_error": "Invalid email or password.",
+      "login_http_status": 200,
+      "after_login_me_status": 200
+    }
+  },
+  "screenshots": [
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/auth_register_success.png",
+    "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/auth_login_success.png"
+  ]
+}

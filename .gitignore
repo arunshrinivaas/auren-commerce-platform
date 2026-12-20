@@ -1,0 +1,45 @@
+# Python & Virtual Environments
+.venv/
+venv/
+experiments/*/.venv/
+experiments/digital-human-poc/mhr_repo/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+backend/.env
+frontend/.env
+
+# Databases, Backups, Uploads & Logs
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sql
+*.log
+backend/backups/
+backups/
+backend/data/
+backend/uploads/
+uploads/
+
+# Frontend / Node / Playwright
+node_modules/
+.next/
+out/
+dist/
+playwright-report/
+test-results/
+frontend/playwright-report/
+frontend/test-results/
+
+# OS / IDE
+.DS_Store

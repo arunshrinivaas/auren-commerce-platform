@@ -1,0 +1,63 @@
+{
+  "verdict": "ACCEPTED_WITH_LIMITATIONS",
+  "date": "2026-12-20",
+  "deployment_parity_achieved": true,
+  "backups": {
+    "auren_pg_backup": "backend/backups/auren_pg_pre_parity_20261220.sql",
+    "recon_pg_backup": "backend/backups/recon_pg_pre_parity_20261220.sql"
+  },
+  "image_parity": {
+    "auren-backend": { "previous": "2ff2a76db6c7", "new": "9c5e0e16c5a7", "parity_check": "auren_shipment_retried=True" },
+    "auren-frontend": { "previous": "7ce94ad05d80", "new": "c605d5a4b48e", "parity_check": "/atelier/recovery route served" },
+    "recon-api": { "previous": "fc34f3312681", "new": "b1b882647ba1", "parity_check": "healthy" },
+    "recon-worker": { "previous": "fc34f3312681", "new": "b1b882647ba1", "parity_check": "recon_shipment_retried=True" }
+  },
+  "live_parity_validation": {
+    "shipment_retried_e2e": {
+      "status": "PASSED",
+      "merchant_reference": "AUR-2026-A9FEA4",
+      "correlation_id": "corr-parity-shp-a27bbde1",
+      "incident_id": "inc_e3de60e80aca",
+      "recovery_id": "rec_7082893817c6",
+      "execution_status": "COMPLETED",
+      "verification_status": "VERIFIED",
+      "projected_order_status": "SHIPPED",
+      "incident_status_after": "RESOLVED",
+      "outbox_events_published": 6,
+      "consumer_lag_after": 0
+    },
+    "auren_admin_status_api": {
+      "unauthenticated": 401,
+      "customer_role": 403,
+      "admin_role": 200,
+      "outbox_published_count": 196,
+      "recovery_records_count": 9,
+      "has_shipment_retried": true,
+      "has_AUR_2026_A9FEA4": true
+    },
+    "auren_atelier_recovery_ui": {
+      "url": "http://127.0.0.1:3000/atelier/recovery",
+      "has_outbox_published_196": true,
+      "has_shipment_retried": true,
+      "has_AUR_2026_A9FEA4": true,
+      "has_AUR_2026_675442": true,
+      "page_errors": [],
+      "screenshot": "/Users/arun/.gemini/antigravity/brain/5a01ee06-9860-49d2-ac38-39952347bbba/parity_auren_atelier_recovery.png"
+    }
+  },
+  "regression_suites": {
+    "auren_backend_default": { "passed": 21, "skipped": 1, "note": "1 real-Kafka host test timed out on 127.0.0.1:9092 after podman kafka stop/start; internal Podman kafka:9092 E2E passed." },
+    "recon_backend_default": { "passed": 28, "skipped": 4 },
+    "recon_sqlite_full_prior": { "passed": 104, "skipped": 9 },
+    "recon_pg_concurrency_isolated": { "passed": 4, "failed": 0 }
+  },
+  "llm_configuration": {
+    "llm_routing_enabled": false,
+    "openrouter_env_set": false,
+    "gemini_env_set": false,
+    "mode": "deterministic_fallback"
+  },
+  "remaining_limitations": [
+    "External LLM provider validation was not executed because RECON_LLM_ROUTING_ENABLED=false and no OPENROUTER_API_KEY or GEMINI_API_KEY is configured in the Podman deployment; deterministic fallback remains active."
+  ]
+}

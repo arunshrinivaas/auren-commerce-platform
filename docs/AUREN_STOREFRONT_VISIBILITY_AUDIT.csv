@@ -1,0 +1,101 @@
+slug,name,department,category,approval_status,availability_state,is_purchasable,price_paise,in_stock,primary_image_path
+reversible-leather-belt,Reversible Leather Belt,accessories,everyday-accessories,COMING_SOON,UNAVAILABLE,False,540000,False,
+sculpted-cufflinks,Sculpted Cufflinks,accessories,everyday-accessories,COMING_SOON,UNAVAILABLE,False,520000,False,
+minimal-tie-bar,Minimal Tie Bar,accessories,everyday-accessories,COMING_SOON,UNAVAILABLE,False,350000,False,
+leather-gloves,Leather Gloves,accessories,everyday-accessories,COMING_SOON,UNAVAILABLE,False,680000,False,
+cashmere-blend-scarf,Cashmere-Blend Scarf,accessories,everyday-accessories,COMING_SOON,UNAVAILABLE,False,780000,False,
+merino-wool-scarf,Merino Wool Scarf,accessories,everyday-accessories,COMING_SOON,UNAVAILABLE,False,460000,False,
+premium-cotton-cap,Premium Cotton Cap,accessories,everyday-accessories,COMING_SOON,UNAVAILABLE,False,260000,False,
+minimal-money-clip,Minimal Money Clip,accessories,leather-objects,COMING_SOON,UNAVAILABLE,False,320000,False,
+leather-key-organiser,Leather Key Organiser,accessories,leather-objects,COMING_SOON,UNAVAILABLE,False,290000,False,
+passport-holder,Passport Holder,accessories,leather-objects,COMING_SOON,UNAVAILABLE,False,460000,False,
+leather-cardholder,Leather Cardholder,accessories,leather-objects,COMING_SOON,UNAVAILABLE,False,340000,False,
+slim-leather-wallet,Slim Leather Wallet,accessories,leather-objects,COMING_SOON,UNAVAILABLE,False,480000,False,
+everyday-optical-frames,Everyday Optical Frames,accessories,eyewear,COMING_SOON,UNAVAILABLE,False,850000,False,
+minimal-metal-sunglasses,Minimal Metal Sunglasses,accessories,eyewear,COMING_SOON,UNAVAILABLE,False,950000,False,
+tortoiseshell-sunglasses,Tortoiseshell Sunglasses,accessories,eyewear,COMING_SOON,UNAVAILABLE,False,890000,False,
+classic-acetate-sunglasses,Classic Acetate Sunglasses,accessories,eyewear,COMING_SOON,UNAVAILABLE,False,890000,False,
+travel-organiser-pouch,Travel Organiser Pouch,accessories,bags-and-carry,COMING_SOON,UNAVAILABLE,False,720000,False,
+compact-sling-bag,Compact Sling Bag,accessories,bags-and-carry,COMING_SOON,UNAVAILABLE,False,980000,False,
+weekender-duffel,Weekender Duffel,accessories,bags-and-carry,COMING_SOON,UNAVAILABLE,False,2650000,False,
+everyday-leather-backpack,Everyday Leather Backpack,accessories,bags-and-carry,COMING_SOON,UNAVAILABLE,False,2250000,False,
+minimal-crossbody-bag,Minimal Crossbody Bag,accessories,bags-and-carry,COMING_SOON,UNAVAILABLE,False,1250000,False,
+structured-leather-tote,Structured Leather Tote,accessories,bags-and-carry,COMING_SOON,UNAVAILABLE,False,1850000,False,
+link-bracelet,Link Bracelet,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,790000,False,
+minimal-cuff-bracelet,Minimal Cuff Bracelet,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,740000,False,
+sculpted-ring,Sculpted Ring,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,620000,False,
+brushed-silver-band-ring,Brushed Silver Band Ring,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,480000,False,
+minimal-signet-ring,Minimal Signet Ring,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,590000,False,
+figaro-chain,Figaro Chain,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,720000,False,
+box-chain-necklace,Box Chain Necklace,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,680000,False,
+fine-curb-chain,Fine Curb Chain,accessories,jewellery,COMING_SOON,UNAVAILABLE,False,650000,False,
+minimal-leather-sandal,Minimal Leather Sandal,footwear,boots-and-sandals,COMING_SOON,UNAVAILABLE,False,980000,False,
+suede-chukka-boot,Suede Chukka Boot,footwear,boots-and-sandals,COMING_SOON,UNAVAILABLE,False,1890000,False,
+leather-chelsea-boot,Leather Chelsea Boot,footwear,boots-and-sandals,COMING_SOON,UNAVAILABLE,False,2150000,False,
+minimal-derby-shoe,Minimal Derby Shoe,footwear,loafers-and-derbies,COMING_SOON,UNAVAILABLE,False,1950000,False,
+suede-driving-loafer,Suede Driving Loafer,footwear,loafers-and-derbies,COMING_SOON,UNAVAILABLE,False,1590000,False,
+penny-loafer,Penny Loafer,footwear,loafers-and-derbies,COMING_SOON,UNAVAILABLE,False,1850000,False,
+leather-low-top-sneaker,Leather Low-Top Sneaker,footwear,sneakers,COMING_SOON,UNAVAILABLE,False,1390000,False,
+retro-runner-sneaker,Retro Runner Sneaker,footwear,sneakers,COMING_SOON,UNAVAILABLE,False,1550000,False,
+suede-court-sneaker,Suede Court Sneaker,footwear,sneakers,COMING_SOON,UNAVAILABLE,False,1490000,False,
+minimal-leather-sneaker,Minimal Leather Sneaker,footwear,sneakers,COMING_SOON,UNAVAILABLE,False,1450000,False,
+hand-and-body-cleanser,Hand and Body Cleanser,rituals,body-care,COMING_SOON,UNAVAILABLE,False,130000,False,
+deodorant,Deodorant,rituals,body-care,COMING_SOON,UNAVAILABLE,False,110000,False,
+body-moisturiser,Body Moisturiser,rituals,body-care,COMING_SOON,UNAVAILABLE,False,140000,False,
+body-wash,Body Wash,rituals,body-care,COMING_SOON,UNAVAILABLE,False,140000,False,
+travel-fragrance,Travel Fragrance,rituals,fragrance,COMING_SOON,UNAVAILABLE,False,220000,False,
+fresh-eau-de-parfum,Fresh Eau de Parfum,rituals,fragrance,COMING_SOON,UNAVAILABLE,False,500000,False,
+woody-eau-de-parfum,Woody Eau de Parfum,rituals,fragrance,COMING_SOON,UNAVAILABLE,False,520000,False,
+signature-eau-de-parfum,Signature Eau de Parfum,rituals,fragrance,COMING_SOON,UNAVAILABLE,False,500000,False,
+professional-hair-trimmer,Professional Hair Trimmer,rituals,grooming-tools,COMING_SOON,UNAVAILABLE,False,740000,False,
+multi-purpose-grooming-trimmer,Multi-Purpose Grooming Trimmer,rituals,grooming-tools,COMING_SOON,UNAVAILABLE,False,650000,False,
+precision-beard-trimmer,Precision Beard Trimmer,rituals,grooming-tools,COMING_SOON,UNAVAILABLE,False,520000,False,/images/concepts/precision-beard-trimmer/front.jpg
+finishing-pomade,Finishing Pomade,rituals,hair-styling,COMING_SOON,UNAVAILABLE,False,120000,False,
+texture-spray,Texture Spray,rituals,hair-styling,COMING_SOON,UNAVAILABLE,False,130000,False,
+hair-styling-cream,Hair Styling Cream,rituals,hair-styling,COMING_SOON,UNAVAILABLE,False,120000,False,
+matte-styling-clay,Matte Styling Clay,rituals,hair-styling,COMING_SOON,UNAVAILABLE,False,130000,False,/images/concepts/matte-styling-clay/front.jpg
+exfoliating-facial-treatment,Exfoliating Facial Treatment,rituals,skincare,COMING_SOON,UNAVAILABLE,False,190000,False,/images/concepts/exfoliating-facial-treatment/front.jpg
+spf-facial-sunscreen,SPF Facial Sunscreen,rituals,skincare,COMING_SOON,UNAVAILABLE,False,160000,False,
+facial-serum,Facial Serum,rituals,skincare,COMING_SOON,UNAVAILABLE,False,220000,False,/images/concepts/facial-serum/front.jpg
+hydrating-face-moisturiser,Hydrating Face Moisturiser,rituals,skincare,COMING_SOON,UNAVAILABLE,False,170000,False,/images/concepts/hydrating-face-moisturiser/front.jpg
+daily-facial-cleanser,Daily Facial Cleanser,rituals,skincare,COMING_SOON,UNAVAILABLE,False,140000,False,/images/concepts/daily-facial-cleanser/front.jpg
+premium-cotton-undershirt,Premium Cotton Undershirt,form,underwear,COMING_SOON,UNAVAILABLE,False,180000,False,/images/concepts/premium-cotton-undershirt/front.jpg
+anatomical-brief,Anatomical Brief,form,underwear,COMING_SOON,UNAVAILABLE,False,140000,False,/images/concepts/anatomical-brief/front.jpg
+everyday-trunk,Everyday Trunk,form,underwear,COMING_SOON,UNAVAILABLE,False,160000,False,/images/concepts/everyday-trunk/front.jpg
+classic-woven-boxer,Classic Woven Boxer,form,underwear,COMING_SOON,UNAVAILABLE,False,170000,False,/images/concepts/classic-woven-boxer/front.jpg
+premium-boxer-brief,Premium Boxer Brief,form,underwear,COMING_SOON,UNAVAILABLE,False,160000,False,/images/concepts/premium-boxer-brief/front.jpg
+minimal-cardholder,Minimal Cardholder,clothing,accessories,COMING_SOON,UNAVAILABLE,False,320000,False,
+structured-wool-cap,Structured Wool Cap,clothing,accessories,COMING_SOON,UNAVAILABLE,False,310000,False,
+fine-merino-scarf,Fine Merino Scarf,clothing,accessories,COMING_SOON,UNAVAILABLE,False,470000,False,
+architectural-leather-tote,Architectural Leather Tote,clothing,accessories,COMING_SOON,UNAVAILABLE,False,1780000,False,
+cashmere-blend-polo-knit,Cashmere-Blend Polo Knit,clothing,knitwear,COMING_SOON,UNAVAILABLE,False,1250000,False,
+merino-sleeveless-vest,Merino Sleeveless Vest,clothing,knitwear,COMING_SOON,UNAVAILABLE,False,720000,False,
+ribbed-fisherman-rollneck,Ribbed Fisherman Rollneck,clothing,knitwear,COMING_SOON,UNAVAILABLE,False,1150000,False,
+fine-merino-cardigan,Fine Merino Cardigan,clothing,knitwear,COMING_SOON,UNAVAILABLE,False,1060000,False,
+unstructured-wool-blazer,Unstructured Wool Blazer,clothing,outerwear,COMING_SOON,UNAVAILABLE,False,1800000,False,
+technical-waxed-field-jacket,Technical Waxed Field Jacket,clothing,outerwear,COMING_SOON,UNAVAILABLE,False,1600000,False,
+double-breasted-wool-overcoat,Double-Breasted Wool Overcoat,clothing,outerwear,COMING_SOON,UNAVAILABLE,False,2600000,False,
+raw-rinse-cropped-jean,Raw Rinse Cropped Jean,clothing,denim,COMING_SOON,UNAVAILABLE,False,840000,False,
+pleated-wide-denim-trouser,Pleated Wide Denim Trouser,clothing,denim,COMING_SOON,UNAVAILABLE,False,920000,False,
+ecru-bull-denim-jean,Ecru Bull Denim Jean,clothing,denim,COMING_SOON,UNAVAILABLE,False,840000,False,
+relaxed-tapered-selvedge-denim,Relaxed Tapered Selvedge Denim,clothing,denim,COMING_SOON,UNAVAILABLE,False,1010000,False,
+relaxed-chino-trouser,Relaxed Chino Trouser,clothing,trousers,COMING_SOON,UNAVAILABLE,False,630000,False,
+tailored-cavalry-twill-trouser,Tailored Cavalry Twill Trouser,clothing,trousers,COMING_SOON,UNAVAILABLE,False,1020000,False,
+wide-leg-linen-trouser,Wide-Leg Linen Trouser,clothing,trousers,COMING_SOON,UNAVAILABLE,False,850000,False,
+relaxed-pocket-tee,Relaxed Pocket Tee,clothing,t-shirts,COMING_SOON,UNAVAILABLE,False,330000,False,
+pique-polo-shirt,Pique Polo Shirt,clothing,t-shirts,COMING_SOON,UNAVAILABLE,False,460000,False,
+mercerised-cotton-mock-neck,Mercerised Cotton Mock Neck,clothing,t-shirts,COMING_SOON,UNAVAILABLE,False,420000,False,
+long-sleeve-heavy-jersey-tee,Long-Sleeve Heavy Jersey Tee,clothing,t-shirts,COMING_SOON,UNAVAILABLE,False,390000,False,
+relaxed-linen-camp-shirt,Relaxed Linen Camp Shirt,clothing,shirts,COMING_SOON,UNAVAILABLE,False,520000,False,
+brushed-flannel-work-shirt,Brushed Flannel Work Shirt,clothing,shirts,COMING_SOON,UNAVAILABLE,False,570000,False,
+crisp-broadcloth-dress-shirt,Crisp Broadcloth Dress Shirt,clothing,shirts,COMING_SOON,UNAVAILABLE,False,540000,False,
+minimal-leather-belt,Minimal Leather Belt,clothing,accessories,APPROVED,AVAILABLE,True,450000,True,/images/products/minimal-leather-belt/front.jpg
+fine-merino-crewneck,Fine Merino Crewneck,clothing,knitwear,APPROVED,AVAILABLE,True,920000,True,/images/products/fine-merino-crewneck/front.jpg
+cropped-wool-blouson,Cropped Wool Blouson,clothing,outerwear,APPROVED,AVAILABLE,True,1890000,True,/images/products/cropped-wool-blouson/front.jpg
+unlined-architectural-mac,Unlined Architectural Mac,clothing,outerwear,APPROVED,AVAILABLE,True,2250000,True,/images/products/unlined-architectural-mac/front.jpg
+selvedge-straight-denim,Selvedge Straight Denim,clothing,denim,APPROVED,AVAILABLE,True,980000,True,/images/products/selvedge-straight-denim/front.jpg
+cropped-drawstring-trouser,Cropped Drawstring Trouser,clothing,trousers,APPROVED,AVAILABLE,True,840000,True,/images/products/cropped-drawstring-trouser/front.jpg
+double-pleated-wool-trouser,Double-Pleated Wool Trouser,clothing,trousers,APPROVED,AVAILABLE,True,1150000,True,/images/products/double-pleated-wool-trouser/front.jpg
+heavyweight-jersey-tee,Heavyweight Jersey Tee,clothing,t-shirts,APPROVED,AVAILABLE,True,320000,True,/images/products/heavyweight-jersey-tee/front.jpg
+stand-collar-twill-shirt,Stand Collar Twill Shirt,clothing,shirts,APPROVED,AVAILABLE,True,590000,True,/images/products/stand-collar-twill-shirt/front.jpg
+boxy-poplin-overshirt,Boxy Poplin Overshirt,clothing,shirts,APPROVED,AVAILABLE,True,680000,True,/images/products/boxy-poplin-overshirt/front.jpg

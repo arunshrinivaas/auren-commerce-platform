@@ -1,0 +1,92 @@
+{
+  "status": "AUDIT_AND_REMEDIATION_COMPLETE",
+  "date": "2026-12-20",
+  "repositories": {
+    "auren": "/Users/arun/Documents/Projects/AUREN - ECommerce",
+    "recon": "/Users/arun/Documents/E-Commerce Recovery Agent"
+  },
+  "architecture": {
+    "service_boundaries": "Separated REST + Kafka integration; zero shared DB credentials or cross-database writes",
+    "auren_internal_api": "/api/v1/internal/recovery/* (X-Service-Token + X-Idempotency-Key)",
+    "kafka_topics": [
+      "recon.transactions.events",
+      "recon.orders.events",
+      "recon.recoveries.events",
+      "recon.dlq.events"
+    ],
+    "schema_version": "1.0"
+  },
+  "defects_identified_and_remediated": [
+    {
+      "id": "INT-01",
+      "severity": "HIGH",
+      "description": "AUREN retry-shipment recovery mutated Order.status='SHIPPED' without emitting an outbox event to Kafka, leaving RECON's projected Order state stale.",
+      "remediation": [
+        "Added 'shipment.retried' to SUPPORTED_EVENT_TYPES and _DEFAULT_STATUS_BY_EVENT_TYPE in AUREN outbox_service.py.",
+        "Enqueued 'shipment.retried' outbox event inside retry_shipment() in AUREN internal_recovery.py.",
+        "Added 'shipment.retried' to SUPPORTED_AUREN_EVENT_TYPES and project_auren_event() in RECON auren_projector.py to update Order.order_status='SHIPPED' and resolve open FULFILMENT_FAILURE incidents."
+      ]
+    },
+    {
+      "id": "INT-02",
+      "severity": "MEDIUM",
+      "description": "AUREN frontend lacked operational visibility into outbox event delivery and RECON-authorised recovery executions.",
+      "remediation": [
+        "Added GET /api/v1/internal/recovery/admin-status protected by require_roles('ADMIN', 'CURATOR', 'ATELIER_STAFF').",
+        "Added /atelier/recovery operational page (RecoveryOperationsWorkspace.tsx) displaying outbox counts, recovery executions, and recent PII-free outbox events."
+      ]
+    },
+    {
+      "id": "INT-03",
+      "severity": "MEDIUM",
+      "description": "RECON test_real_kafka_end_to_end_pipeline_and_no_duplicates used a hardcoded transaction_id ('txn_e2e_k1') with auto_offset_reset='earliest', causing cross-run collisions on a shared Kafka broker.",
+      "remediation": [
+        "Scoped transaction_id and merchant_reference per run_id in RECON backend/tests/test_kafka_consumers.py."
+      ]
+    }
+  ],
+  "verification_evidence": {
+    "auren_backend_pytest": {
+      "mode": "live_kafka_and_isolated_sqlite",
+      "command": "RECON_RUN_KAFKA_TESTS=1 .venv/bin/python -m pytest tests/test_milestone1_outbox_kafka.py tests/test_milestone2_internal_recovery.py tests/test_milestone4_8_1_event_contract.py tests/test_inventory_foundation.py tests/test_commerce_api.py tests/test_order_privacy_m16_1.py -q",
+      "passed": 22,
+      "failed": 0
+    },
+    "recon_backend_full_sqlite_pytest": {
+      "mode": "isolated_sqlite_with_deterministic_simulation",
+      "command": "backend/.venv/bin/python -m pytest -q",
+      "passed": 104,
+      "skipped": 9,
+      "skipped_reason": "5 tests require RECON_RUN_KAFKA_TESTS=1; 4 tests require PostgreSQL role 'recon' via RECON_TEST_DATABASE_URL"
+    },
+    "recon_backend_live_kafka_and_security_pytest": {
+      "mode": "live_kafka_and_isolated_sqlite",
+      "command": "RECON_RUN_KAFKA_TESTS=1 backend/.venv/bin/python -m pytest backend/tests/test_auren_integration_milestone2.py backend/tests/test_milestone_4_8_1_event_contract.py backend/tests/test_milestone_4_8_3_recovery_lifecycle.py backend/tests/test_kafka_consumers.py backend/tests/test_kafka_consumer_hardening.py backend/tests/test_kafka_producer.py backend/tests/test_security_auth_rbac.py -q",
+      "passed": 32,
+      "failed": 0
+    },
+    "auren_frontend": {
+      "tsc": "passed",
+      "lint": "passed (0 errors, 13 pre-existing warnings)",
+      "build": "passed"
+    },
+    "recon_frontend": {
+      "build": "passed (tsc -b && vite build)"
+    },
+    "live_podman_containers_observed": [
+      "e-commercerecoveryagent_postgres_1 (healthy)",
+      "e-commercerecoveryagent_kafka_1 (healthy, 9092/tcp)",
+      "e-commercerecoveryagent_recon-api_1 (healthy)",
+      "e-commercerecoveryagent_recon-worker_1 (up)",
+      "e-commercerecoveryagent_recon-frontend_1 (0.0.0.0:8080->8080)",
+      "auren-ecommerce_postgres_1 (healthy)",
+      "auren-ecommerce_redis_1 (healthy)",
+      "auren-backend (127.0.0.1:18000->8000)",
+      "auren-frontend (127.0.0.1:3000->3000)"
+    ]
+  },
+  "remaining_limitations": [
+    "RECON test_pg_concurrency.py (4 tests) errored with FATAL: role 'recon' does not exist when targeting 127.0.0.1:5432 directly from host because Podman PostgreSQL is not exposed with host role 'recon' without container-network credentials.",
+    "LLM calls in automated suites run in deterministic fallback mode (0 external LLM quota consumed)."
+  ]
+}

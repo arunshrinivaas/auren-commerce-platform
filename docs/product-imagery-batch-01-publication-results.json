@@ -1,0 +1,135 @@
+{
+  "publication_id": "auren-batch-01-controlled-publication",
+  "executed_at_utc": "2026-12-19T12:53:58Z",
+  "backup_path": "backend/backups/auren_commerce_pre_batch01_pub_20261219_125358.db",
+  "backup_integrity_check": "ok",
+  "counts_before": {
+    "products": 100,
+    "product_variants": 536,
+    "product_images": 73,
+    "non_concept_images": 50,
+    "concept_images": 23,
+    "scarf_images": 0
+  },
+  "counts_after": {
+    "products": 100,
+    "product_variants": 536,
+    "product_images": 80,
+    "non_concept_images": 50,
+    "concept_images": 30,
+    "scarf_images": 0
+  },
+  "inserted_count": 7,
+  "skipped_count": 0,
+  "excluded_items": [
+    {
+      "slug": "fine-merino-scarf",
+      "sku": "AUR-AC-003-CHA-OS",
+      "product_id": "fba32841-4613-4a08-a1ec-fdc1ff57507c",
+      "qa_status": "GENERATED_PENDING_REVIEW",
+      "product_images_rows_after": 0,
+      "api_primary_image": null
+    }
+  ],
+  "inserted_rows": [
+    {
+      "id": "ed32a045-3554-4ddc-9e7d-066bdd705ff4",
+      "product_id": "7d73cd58-067c-4050-a60a-24b26f269665",
+      "slug": "architectural-leather-tote",
+      "sku": "AUR-AC-002-BLA-OS",
+      "image_path": "/images/concepts/architectural-leather-tote/front.jpg",
+      "color_name": "Black",
+      "display_order": 0,
+      "is_primary": true,
+      "alt_text": "AUREN Architectural Leather Tote in Black — Front view"
+    },
+    {
+      "id": "898b77dd-ceaa-4a63-9628-8b06489bb0e7",
+      "product_id": "d6b3888d-d6e0-41ef-aacf-0c660f5ce7c0",
+      "slug": "minimal-cardholder",
+      "sku": "AUR-AC-005-BLA-OS",
+      "image_path": "/images/concepts/minimal-cardholder/front.jpg",
+      "color_name": "Black",
+      "display_order": 0,
+      "is_primary": true,
+      "alt_text": "AUREN Minimal Cardholder in Black — Front view"
+    },
+    {
+      "id": "86b6f729-6c40-4fe1-950b-f05733d3b460",
+      "product_id": "69ef2b96-92a7-463b-a001-260004100843",
+      "slug": "structured-wool-cap",
+      "sku": "AUR-AC-004-BLA-OS",
+      "image_path": "/images/concepts/structured-wool-cap/front.jpg",
+      "color_name": "Black",
+      "display_order": 0,
+      "is_primary": true,
+      "alt_text": "AUREN Structured Wool Cap in Black — Front view"
+    },
+    {
+      "id": "7eece301-b1b3-4c88-95cc-613777d83ade",
+      "product_id": "1fd68d32-2129-4efd-9040-ba266843357f",
+      "slug": "ecru-bull-denim-jean",
+      "sku": "AUR-DN-003-STO-28",
+      "image_path": "/images/concepts/ecru-bull-denim-jean/front.jpg",
+      "color_name": "Stone",
+      "display_order": 0,
+      "is_primary": true,
+      "alt_text": "AUREN Ecru Bull Denim Jean in Stone — Front view"
+    },
+    {
+      "id": "d0d99274-3540-428a-8498-014a67643da9",
+      "product_id": "bac10b81-b2eb-4988-8ff6-242a2da97b9e",
+      "slug": "pleated-wide-denim-trouser",
+      "sku": "AUR-DN-004-BLA-28",
+      "image_path": "/images/concepts/pleated-wide-denim-trouser/front.jpg",
+      "color_name": "Black",
+      "display_order": 0,
+      "is_primary": true,
+      "alt_text": "AUREN Pleated Wide Denim Trouser in Black — Front view"
+    },
+    {
+      "id": "98c6d303-ea07-4c19-8b82-bfa43d8a7b94",
+      "product_id": "813d3503-f339-4633-bebe-c290e6a775cc",
+      "slug": "raw-rinse-cropped-jean",
+      "sku": "AUR-DN-005-BLA-28",
+      "image_path": "/images/concepts/raw-rinse-cropped-jean/front.jpg",
+      "color_name": "Black",
+      "display_order": 0,
+      "is_primary": true,
+      "alt_text": "AUREN Raw Rinse Cropped Jean in Black — Front view"
+    },
+    {
+      "id": "c1d59a48-1472-4571-9d8c-ae134f08c0ab",
+      "product_id": "9fafa400-da31-4451-8105-8c447916642a",
+      "slug": "cashmere-blend-polo-knit",
+      "sku": "AUR-KN-005-BLA-L",
+      "image_path": "/images/concepts/cashmere-blend-polo-knit/front.jpg",
+      "color_name": "Black",
+      "display_order": 0,
+      "is_primary": true,
+      "alt_text": "AUREN Cashmere-Blend Polo Knit in Black — Front view"
+    }
+  ],
+  "verification": {
+    "sqlite_integrity_check": "ok",
+    "sqlite_foreign_key_issues": 0,
+    "duplicate_product_image_paths": 0,
+    "multiple_primary_images_per_product": 0,
+    "api_products_verified": 7,
+    "api_scarf_primary_image_is_null": true,
+    "backend_pytest": {
+      "files": [
+        "tests/test_catalogue_100.py",
+        "tests/test_catalogue_60.py",
+        "tests/test_commerce_api.py",
+        "tests/test_merchandising_m17_1.py"
+      ],
+      "passed": 13,
+      "failed": 0
+    },
+    "frontend_typecheck": {
+      "command": "npx tsc --noEmit",
+      "exit_code": 0
+    }
+  }
+}
